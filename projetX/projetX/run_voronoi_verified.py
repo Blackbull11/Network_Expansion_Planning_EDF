@@ -14,6 +14,10 @@ avec un rapport compact. Tout est écrit dans output/voronoi_verified/ :
   charts/*.png          graphiques de synthèse
   report.md             tableaux et graphiques (aperçu Markdown de VS Code)
 
+Deux verdicts de verify.py : faisable (modèle actuel, celui de la PLNE) et
+faisable au sens du modèle complet (en plus : puissance sur chaque ligne et
+P×L par nœud, définition A2). P×L A1 est seulement enregistré.
+
 Temps mesuré : Voronoi + Steiner (+ ajustement des poids pour la distance
 variable), sans la vérification ni le dessin.
 
@@ -64,7 +68,8 @@ INSTANCE_DIRS = (VERIFIED_DIR, HERE / "verified_instances", HERE / "data" / "ver
 DEFAULT_DIR = next((d for d in INSTANCE_DIRS if any(d.glob("*.json"))), VERIFIED_DIR)
 NAME_RE = re.compile(r"^(?P<classe>[^_]+)_N(?P<N>\d+)_S(?P<S>\d+)_(?P<ratio>[\d.]+)_(?P<saison>[^_ ]+)")
 CONSTRAINTS = {'L': "L_max départ", 'P': "P_max départ", 'source': "capacité source",
-               'n': "nb départs", 'errors': "structure"}
+               'n': "nb départs", 'errors': "structure", 'ligne': "P_max ligne", 'PL': "P×L nœud"}
+FULL_KEYS = ('ligne', 'PL')   # contraintes du modèle complet seulement (violations_full de verify.py)
 LOAD_LABELS = ('Conso', 'Prod')
 
 
@@ -103,8 +108,12 @@ def run_instance(path: Path, figures_dir: Path = None) -> dict:
         solve(graph, method)
         seconds = time.perf_counter() - t0
         ev = evaluate(graph)
-        rec['methods'][method] = {'J': ev['J'], 'PD': ev['PD'], 'feasible': ev['feasible'], 'time': seconds,
+        rec['methods'][method] = {'J': ev['J'], 'PD': ev['PD'], 'feasible': ev['feasible'],
+                                  'feasible_full': ev['feasible_full'], 'time': seconds,
                                   'violations': {k: list(v) for k, v in ev['violations'].items()},
+                                  'violations_full': {k: list(v) for k, v in ev['violations_full'].items()},
+                                  'P_line_max': ev['P_line_max'], 'PL_max': ev['PL_max'],
+                                  'PL_abs_max': ev['PL_abs_max'],
                                   'errors': [str(e) for e in ev['errors']]}
         snaps[method] = snapshot(graph, ev, seconds)
     if figures_dir:
@@ -115,7 +124,16 @@ def run_instance(path: Path, figures_dir: Path = None) -> dict:
 
 
 def n_violations(m: dict) -> int:
+    """Violations du modèle actuel (structure comprise)."""
     return sum(v[0] for v in m['violations'].values()) + len(m['errors'])
+
+
+def n_violated(m: dict, k: str) -> int:
+    """Nombre de violations de la contrainte k de CONSTRAINTS (0 si absente de l'enregistrement)."""
+    if k == 'errors':
+        return len(m['errors'])
+    source = m.get('violations_full', {}) if k in FULL_KEYS else m['violations']
+    return source.get(k, [0])[0]
 
 
 # ---------------------------------------------------------------- figure par instance
@@ -129,7 +147,7 @@ def snapshot(graph, ev: dict, seconds: float) -> dict:
     return {'cells': {k: set(v) for k, v in graph.cells.items()},
             'edge_cells': {k: list(v) for k, v in graph.edge_cells.items() if k != 'split'},
             'pos': dict(graph.G_split.nodes('pos')), 'trees': graph.steiner_edges,
-            'J': ev['J'], 'feasible': ev['feasible'], 'time': seconds,
+            'J': ev['J'], 'feasible': ev['feasible'], 'feasible_full': ev['feasible_full'], 'time': seconds,
             'n_violations': sum(v[0] for v in ev['violations'].values()) + len(ev['errors'])}
 
 
@@ -225,6 +243,8 @@ def draw_instance(graph, snaps: dict, name: str, filepath: Path):
     for ax, (method, snap) in zip(axes.ravel(), snaps.items()):
         draw_panel(ax, G, snap, colors, area, sizes, 8 if len(sources) <= 6 else 6)
         verdict = "faisable" if snap['feasible'] else f"infaisable ({snap['n_violations']} violations)"
+        if snap['feasible']:
+            verdict += ", modèle complet " + ("OK" if snap['feasible_full'] else "KO")
         ax.set_title(f"{WEIGHTING_NAMES[method]}\nJ = {snap['J']:.1f} km  ·  {snap['time']:.2f} s  ·  {verdict}",
                      fontsize=11, color=GREEN if snap['feasible'] else RED, loc='left')
     legend = [Line2D([], [], marker='s', ls='', mfc='w', mec=INK, ms=9, label="source (capacité en MW)"),
@@ -350,11 +370,11 @@ def write_charts(recs: list, charts_dir: Path) -> list:
         " moyenne par classe.",
         lambda p: grouped_bars(classes, gaps, "Écart moyen de J à la meilleure distance", "écart (%)", p,
                                lambda v: f"{v:.1f}"))
-    viol = {m: [100 * np.mean([(r['methods'][m]['violations'].get(k, [0])[0] if k != 'errors'
-                                else len(r['methods'][m]['errors'])) > 0 for r in recs]) for k in CONSTRAINTS]
+    viol = {m: [100 * np.mean([n_violated(r['methods'][m], k) > 0 for r in recs]) for k in CONSTRAINTS]
             for m in METHODS}
     add("violations", "Contraintes violées",
-        "Part des instances où au moins une contrainte du type est violée (structure = arbre invalide).",
+        "Part des instances où au moins une contrainte du type est violée (structure = arbre invalide ;"
+        " P_max ligne et P×L nœud : modèle complet seulement).",
         lambda p: grouped_bars(list(CONSTRAINTS.values()), viol, "Instances avec au moins une violation, par type",
                                "instances (%)", p, pct, 105))
     add("temps", "Temps de calcul",
@@ -370,15 +390,16 @@ def gap_J(rec: dict, m: str) -> float:
     return 100 * (rec['methods'][m]['J'] - J_min) / J_min if J_min > 0 else 0.0
 
 
-def best_feasible(rec: dict):
-    """Distance de plus petit J parmi les solutions faisables (None si aucune)."""
-    ok = [m for m in METHODS if rec['methods'][m]['feasible']]
+def best_feasible(rec: dict, key: str = 'feasible'):
+    """Distance de plus petit J parmi les solutions faisables (`key` : 'feasible' ou 'feasible_full'), None si aucune."""
+    ok = [m for m in METHODS if rec['methods'][m].get(key)]
     return min(ok, key=lambda m: rec['methods'][m]['J']) if ok else None
 
 
 def write_csv(recs: list, path: Path):
     cols = ['instance', 'classe', 'n_nodes', 'n_edges', 'n_sources', 'S_nom', 'ratio', 'saison', 'n_loads',
-            'n_prod', 'distance', 'J', 'PD', 'time_s', 'feasible', 'n_violations'] + [f"viol_{k}" for k in CONSTRAINTS]
+            'n_prod', 'distance', 'J', 'PD', 'time_s', 'feasible', 'n_violations', 'feasible_full',
+            'P_line_max', 'PL_max_A2', 'PL_max_A1'] + [f"viol_{k}" for k in CONSTRAINTS]
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter=";")
         w.writerow(cols)
@@ -386,9 +407,9 @@ def write_csv(recs: list, path: Path):
             for m in METHODS:
                 x = r['methods'][m]
                 w.writerow([r[c] for c in cols[:10]] + [m, f"{x['J']:.3f}", f"{x['PD']:.3f}", f"{x['time']:.4f}",
-                            x['feasible'], n_violations(x)]
-                           + [x['violations'].get(k, [0])[0] if k != 'errors' else len(x['errors'])
-                              for k in CONSTRAINTS])
+                            x['feasible'], n_violations(x), x.get('feasible_full', ''),
+                            *(f"{x[c]:.3f}" if c in x else '' for c in ('P_line_max', 'PL_max', 'PL_abs_max'))]
+                           + [n_violated(x, k) for k in CONSTRAINTS])
 
 
 def write_report(recs: list, errors: list, out_dir: Path) -> Path:
@@ -400,23 +421,31 @@ def write_report(recs: list, errors: list, out_dir: Path) -> Path:
           + ", ".join(md_weighting(m) for m in METHODS) + ".", "",
           "J = L_tot, longueur totale des arbres (km), à minimiser. Une solution est faisable si les arbres forment"
           " un réseau radial valide couvrant toutes les charges et respectent L_max et P_max par départ, la capacité"
-          " des sources et le nombre de départs (verify.py). Temps = Voronoi + Steiner (+ ajustement des poids pour"
-          " la distance variable).", "",
+          " des sources et le nombre de départs (verify.py, modèle actuel, celui de la PLNE). Le modèle complet"
+          " ajoute |P| ≤ puissance_max_ligne sur chaque ligne et |P×L| ≤ PL_max_noeud en chaque nœud (somme avec"
+          " signe de P × longueur sur le chemin depuis la source). Temps = Voronoi + Steiner (+ ajustement des"
+          " poids pour la distance variable).", "",
           "## Synthèse", "",
-          "| Distance | Faisables | Meilleure solution faisable | Écart moyen de J (%) | Temps moyen (s)"
-          " | Temps médian (s) | Temps max (s) |", "|---|---|---|---|---|---|---|"]
+          "| Distance | Faisables | Faisables (modèle complet) | Meilleure solution faisable | Écart moyen de J (%)"
+          " | Temps moyen (s) | Temps médian (s) | Temps max (s) |", "|---|---|---|---|---|---|---|---|"]
     best = {r['instance']: best_feasible(r) for r in recs}
+    best_full = {r['instance']: best_feasible(r, 'feasible_full') for r in recs}
     for m in METHODS:
         t = [r['methods'][m]['time'] for r in recs]
         k = sum(r['methods'][m]['feasible'] for r in recs)
-        md.append(f"| {md_weighting(m)} | {k}/{n} ({100 * k / n:.0f} %) | {sum(b == m for b in best.values())}"
+        kf = sum(bool(r['methods'][m].get('feasible_full')) for r in recs)
+        md.append(f"| {md_weighting(m)} | {k}/{n} ({100 * k / n:.0f} %) | {kf}/{n} ({100 * kf / n:.0f} %)"
+                  f" | {sum(b == m for b in best.values())}"
                   f" | {np.mean([gap_J(r, m) for r in recs]):.1f} | {np.mean(t):.2f} | {np.median(t):.2f}"
                   f" | {max(t):.2f} |")
     any_ok = sum(b is not None for b in best.values())
+    any_full = sum(b is not None for b in best_full.values())
     proven = sum(bool(r['proofs']) for r in recs)
-    md += ["", f"Au moins une distance faisable : **{any_ok}/{n}** instances. "
+    md += ["", f"Au moins une distance faisable : **{any_ok}/{n}** instances, **{any_full}/{n}** au sens du"
+           " modèle complet. "
            f"Instances prouvées infaisables (conditions nécessaires de verify.py) : {proven}.", "",
            "### Par classe de taille", "",
+           "Cases : faisables (modèle actuel) / faisables (modèle complet) / instances.", "",
            "| Classe | Instances | Nœuds | " + " | ".join(f"Faisables {md_weighting(m)}" for m in METHODS)
            + " | Temps moyen variable (s) |", "|---|---|---|" + "---|" * len(METHODS) + "---|"]
     for c in SIZE_CLASSES:
@@ -425,13 +454,16 @@ def write_report(recs: list, errors: list, out_dir: Path) -> Path:
             continue
         sizes = sorted({r['n_nodes'] for r in rc})
         md.append(f"| {c} | {len(rc)} | {', '.join(map(str, sizes))} | "
-                  + " | ".join(f"{sum(r['methods'][m]['feasible'] for r in rc)}/{len(rc)}" for m in METHODS)
+                  + " | ".join(f"{sum(r['methods'][m]['feasible'] for r in rc)}"
+                               f" / {sum(bool(r['methods'][m].get('feasible_full')) for r in rc)} / {len(rc)}"
+                               for m in METHODS)
                   + f" | {np.mean([r['methods']['variable']['time'] for r in rc]):.2f} |")
     md += [""] + write_charts(recs, out_dir / "charts")
 
     md += ["## Détail par instance", "",
            f"J (km) et temps (s) de chaque distance : {colored('vert', GREEN)} = faisable, {colored('rouge', RED)}"
-           " = infaisable, gras = plus petit J des 4. Le nom renvoie à l'image de l'instance.", "",
+           " = infaisable, gras = plus petit J des 4, † = faisable mais pas au sens du modèle complet."
+           " Le nom renvoie à l'image de l'instance.", "",
            "| Instance | Nœuds | Sources | Charges (prod) | " + " | ".join(md_weighting(m) for m in METHODS)
            + " | Meilleure faisable |", "|---|---|---|---|" + "---|" * len(METHODS) + "---|"]
     for r in recs:
@@ -439,8 +471,9 @@ def write_report(recs: list, errors: list, out_dir: Path) -> Path:
         cells = []
         for m in METHODS:
             x = r['methods'][m]
+            dagger = " †" if x['feasible'] and not x.get('feasible_full') else ""
             cells.append(colored(f"{x['J']:.1f}", GREEN if x['feasible'] else RED, bold=x['J'] == J_min)
-                         + f" ({x['time']:.2f} s)")
+                         + f"{dagger} ({x['time']:.2f} s)")
         name = f"[{r['instance']}]({r['figure'].replace(' ', '%20')})" if r.get('figure') else r['instance']
         b = best[r['instance']]
         md.append(f"| {name} | {r['n_nodes']} | {r['n_sources']} | {r['n_loads']} ({r['n_prod']}) | "

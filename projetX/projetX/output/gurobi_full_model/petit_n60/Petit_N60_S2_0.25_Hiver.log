@@ -1,0 +1,112 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:43:47 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S2_0.25_Hiver.log"
+Set parameter BestObjStop to value 136.67325
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  136.67325
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 23986 rows, 14264 columns and 132228 nonzeros (Min)
+Model fingerprint: 0xc0226b83
+Model has 1670 linear objective coefficients
+Variable types: 8504 continuous, 5760 integer (5760 binary)
+Coefficient statistics:
+  Matrix range     [7e-01, 6e+02]
+  Objective range  [7e-01, 3e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 4024 rows and 420 columns
+Presolve time: 0.36s
+Presolved: 19962 rows, 13844 columns, 119450 nonzeros
+Variable types: 8354 continuous, 5490 integer (5490 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.220387e+02, 9974 iterations, 2.18 seconds (1.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  122.03867    0  238          -  122.03867      -     -    3s
+     0     0  122.03888    0  202          -  122.03888      -     -    4s
+     0     0  122.03888    0  202          -  122.03888      -     -    5s
+     0     0  122.03888    0  219          -  122.03888      -     -    5s
+     0     0  122.03888    0  223          -  122.03888      -     -    6s
+     0     0  122.03905    0  217          -  122.03905      -     -    6s
+     0     0  122.03905    0  217          -  122.03905      -     -    6s
+     0     0  122.03905    0  217          -  122.03905      -     -    7s
+     0     0  122.03905    0  217          -  122.03905      -     -    7s
+     0     0  122.03905    0  248          -  122.03905      -     -    7s
+     0     0  122.03905    0  232          -  122.03905      -     -    8s
+     0     0  122.03905    0  232          -  122.03905      -     -    8s
+     0     0  122.03905    0  232          -  122.03905      -     -    8s
+     0     0  122.03905    0  232          -  122.03905      -     -    8s
+     0     0  122.03905    0  232          -  122.03905      -     -   10s
+     0     0  122.03905    0  232          -  122.03905      -     -   10s
+     0     2  122.03952    0  153          -  122.03952      -     -   12s
+     7    12  122.04625    3  235          -  122.04297      -   945   15s
+    31    37  122.19883    7  207          -  122.04297      -   908   20s
+    64    68  122.36534   10  198          -  122.04297      -  1036   26s
+    83    84  122.68924   13  223          -  122.04297      -  1071   30s
+H   91    87                     155.3716000  122.04297  21.5%  1119   33s
+H   99    95                     154.6706000  122.04297  21.1%  1065   34s
+   100    99  122.89137   15  266  154.67060  122.04297  21.1%  1070   35s
+H  111   105                     154.2584000  122.04297  20.9%  1120   37s
+   119   110  122.89544   18  424  154.25840  122.04297  20.9%  1095   41s
+   131   118  122.91124   20  489  154.25840  122.04297  20.9%  1110   45s
+H  132   118                     153.6149000  122.04297  20.6%  1102   45s
+   143   130  123.02513   23  445  153.61490  122.04297  20.6%  1148   50s
+   154   135  123.03241   24  395  153.61490  122.04297  20.6%  1151   55s
+H  159   139                     153.2181000  122.04297  20.3%  1143   56s
+   174   166  123.22188   31  493  153.21810  122.04297  20.3%  1140   61s
+   195   174  124.76020   35  366  153.21810  122.04297  20.3%  1142   68s
+H  199   182                     153.0347000  122.04297  20.3%  1169   69s
+   207   202  123.39216   37  544  153.03470  122.04297  20.3%  1150   73s
+   228   215  123.48228   42  609  153.03470  122.04297  20.3%  1121   75s
+   262   234  123.65701   50  358  153.03470  122.06125  20.2%  1067   81s
+   280   259  124.44422   56  131  153.03470  122.06125  20.2%  1036   86s
+H  302   267                     146.8240000  122.06125  16.9%   997   88s
+   313   293  123.96456   62  709  146.82400  122.06125  16.9%   975   91s
+   355   329  124.09915   75  550  146.82400  122.06125  16.9%   934   96s
+   377   352  124.77090   78  577  146.82400  122.06125  16.9%   917  100s
+H  400   368                     145.4220000  122.06125  16.1%   900  103s
+H  405   361                     144.4230000  122.06125  15.5%   897  103s
+   424   371  125.31106   87  174  144.42300  122.06125  15.5%   877  105s
+H  485   345                     139.9040000  122.06125  12.8%   832  114s
+   498   362  125.95580  103  834  139.90400  122.06125  12.8%   845  117s
+   532   385  126.08686  108  684  139.90400  122.06125  12.8%   823  123s
+   558   398  126.47109  115  638  139.90400  122.06125  12.8%   831  126s
+   571   402  126.59285  122  593  139.90400  122.06125  12.8%   824  130s
+   579   410  126.62008  124  590  139.90400  122.06125  12.8%   818  138s
+   583   414  126.64130  125  622  139.90400  122.06125  12.8%   815  141s
+   587   418  126.66041  126  593  139.90400  122.06125  12.8%   811  145s
+   591   423  126.66285  127  587  139.90400  122.06125  12.8%   811  150s
+H  598   390                     136.6732000  122.06125  10.7%   806  154s
+
+Cutting planes:
+  Lift-and-project: 1
+  Implied bound: 16
+  MIR: 19
+  Flow cover: 10
+
+Explored 603 nodes (500680 simplex iterations) in 154.85 seconds (82.22 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 10: 136.673 139.904 144.423 ... 154.671
+
+Optimization achieved user objective limit
+Best objective 1.366732000000e+02, best bound 1.220612466765e+02, gap 10.6912%

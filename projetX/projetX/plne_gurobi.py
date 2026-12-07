@@ -28,6 +28,12 @@ Usage :
   python plne_gurobi.py verified --prefix Petit_N60_S1_0.20_Ete --log
   python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start
 
+Modèle complet (par défaut) : en plus du modèle de verify.py 'feasible',
+|puissance| <= puissance_max_ligne sur chaque ligne et |P×L| <= PL_max_noeud en
+chaque nœud (P×L = somme avec signe de puissance x longueur sur le chemin depuis
+la source), comme 'feasible_full' de verify.py (voir add_full_model).
+--current-model revient au modèle des Experiments 2 à 7 et 9, sans ces deux limites.
+
 --tighten renforce le modèle sans perdre de solution optimale. --dp-stop calcule
 la borne inférieure de subset_dp.py (jusqu'à 20 charges) et arrête Gurobi dès
 qu'il trouve une solution de cette valeur : une solution faisable à une borne
@@ -48,12 +54,12 @@ import networkx as nx
 from plne_reseau import check, make_instance, plot
 from run_plne_verified import NO_PD, SUMMARY_COLS, heuristic_trees, instance_from_graph, warm_start_values
 from src.instances import SIZE_CLASSES, instance_size, is_instance, load_instance
-from verify import check_solution
+from verify import check_solution, source_limits
 
 HERE = Path(__file__).resolve().parent
 INSTANCE_DIR = HERE / "data" / "verified_instances"
 OUT_DIR = HERE / "output" / "plne_gurobi"
-COLS = tuple(c for c in SUMMARY_COLS if c != 'highs_status')
+COLS = tuple(c for c in SUMMARY_COLS if c != 'highs_status') + ('feasible_full', 'P_line_max', 'PL_max', 'PL_abs_max')
 STATUS_NAMES = {getattr(GRB.Status, n): n for n in dir(GRB.Status) if n.isupper()}
 LICENSE_ERRORS = (GRB.Error.NO_LICENSE, GRB.Error.SIZE_LIMIT_EXCEEDED)
 LICENSE_HELP = ("Licence Gurobi absente ou insuffisante pour ce modèle. La licence incluse dans pip est limitée à "
@@ -206,6 +212,48 @@ def tighten_model(m, var, inst) -> None:
                             - gp.quicksum(g[(j, v)] for j in G.neighbors(v) if (j, v) in g) == (-1 if v == t else 0))
 
 
+def add_full_model(m, var, inst) -> dict:
+    """
+    Limites du modèle complet (verify.py, feasible_full), sur le réseau formé par
+    tous les feeders ; ils sont disjoints en nœuds (disjoint=True), donc une seule
+    variable par arc et par nœud suffit :
+      - p[i, j] : puissance qui transite de i vers j, avec son signe (Prod < 0) ;
+        conservation en chaque nœud hors source : entrée - sortie = demande ;
+        |p| <= Pline x (arc ouvert), donc p = 0 sur un arc fermé ;
+      - u[i] : P×L au nœud i (définition A2), u = 0 aux sources ;
+        u[j] = u[i] + longueur(i, j) x p[i, j] sur un arc ouvert (big-M) ;
+        |u| <= PLmax.
+    Une limite infinie (instances sans ces champs) n'est pas imposée.
+    Renvoie {'p': ..., 'u': ...}.
+    """
+    G, D, x, K = inst["G"], inst["D"], var["x"], inst["feeders"]
+    sources = set(inst["sources"])
+    arcs = [(i, j) for (i, j) in var["E"]] + [(j, i) for (i, j) in var["E"]]
+    Pb = inst["Pline"] if inst["Pline"] < GRB.INFINITY else sum(abs(d) for d in D.values())
+    is_open = {a: gp.quicksum(x[a, k] for k in K) for a in arcs}
+    p = {a: m.addVar(lb=-Pb, ub=Pb, name=f"p_{n}") for n, a in enumerate(arcs)}
+    for a in arcs:
+        m.addConstr(p[a] <= Pb * is_open[a])
+        m.addConstr(p[a] >= -Pb * is_open[a])
+    for i in G.nodes:
+        if i not in sources:
+            m.addConstr(gp.quicksum(p[(j, i)] for j in G.neighbors(i))
+                        - gp.quicksum(p[(i, j)] for j in G.neighbors(i)) == D.get(i, 0.0), name=f"pflow_{i}")
+    u = {}
+    PL = inst["PLmax"]
+    if PL < GRB.INFINITY:
+        u = {i: m.addVar(lb=-PL, ub=PL, name=f"u_{i}") for i in G.nodes if i not in sources}
+        for (i, j) in arcs:
+            if j in sources:
+                continue
+            Lij = var["L"][tuple(sorted((i, j)))]
+            M = 2 * PL + Pb * Lij
+            ui = 0.0 if i in sources else u[i]
+            m.addConstr(u[j] - ui - Lij * p[(i, j)] <= M * (1 - is_open[(i, j)]))
+            m.addConstr(u[j] - ui - Lij * p[(i, j)] >= -M * (1 - is_open[(i, j)]))
+    return {'p': p, 'u': u}
+
+
 def limit_feeders(inst) -> None:
     """Garde au plus deg(s) feeders par source s : chaque feeder non vide a son propre voisin de s."""
     G, sources = inst["G"], set(inst["sources"])
@@ -220,9 +268,14 @@ def limit_feeders(inst) -> None:
 
 
 def certify_with_bound(res: dict, cert: dict) -> None:
-    """Passe res['status'] à OPTIMAL_BY_DP si la solution vérifiée atteint la borne de la programmation dynamique."""
+    """
+    Passe res['status'] à OPTIMAL_BY_DP si la solution vérifiée atteint la borne de la
+    programmation dynamique. La borne vaut pour les deux modèles (le modèle complet est
+    plus contraint) ; la solution doit être faisable au sens du modèle résolu.
+    """
     lb = res.get('dp_bound')
-    if lb is not None and cert['feasible'] and cert['J'] <= lb + DP_TOL:
+    ok = cert['feasible_full'] if res.get('full_model', True) else cert['feasible']
+    if lb is not None and ok and cert['J'] <= lb + DP_TOL:
         res.update(status='OPTIMAL_BY_DP', bound=lb, gap=0.0)
 
 
@@ -264,13 +317,18 @@ def solve(inst, lmax_mode="tree", disjoint=False, time_limit=300, console=False)
 
 
 def solve_graph(graph, time_limit: float, max_feeders=None, threads=None, warm: bool = True,
-                log_file=None, console=False, tighten: bool = False, dp_bound=None, params=None) -> tuple:
+                log_file=None, console=False, tighten: bool = False, dp_bound=None, params=None,
+                full_model: bool = True) -> tuple:
     """
     Équivalent de run_plne_verified.solve_graph : (résultats, arbres {source: arêtes} ou None).
     tighten : modèle renforcé (tighten_model). dp_bound : borne inférieure de subset_dp ; Gurobi
     s'arrête dès qu'il trouve une solution de cette valeur, ce qui prouve son optimalité.
+    full_model : limites de puissance par ligne et de P×L (add_full_model).
     """
     inst = instance_from_graph(graph, max_feeders)
+    lims = [source_limits(graph, s) for s in inst["sources"]]
+    inst["Pline"] = min(l['p_max_ligne'] for l in lims)
+    inst["PLmax"] = min(l['pl_max_noeud'] for l in lims)
     if tighten:
         limit_feeders(inst)
     t0 = time.time()
@@ -278,13 +336,17 @@ def solve_graph(graph, time_limit: float, max_feeders=None, threads=None, warm: 
     align_with_verify(m, var, inst)
     if tighten:
         tighten_model(m, var, inst)
+    if full_model:
+        add_full_model(m, var, inst)
     m.update()
-    res = dict(n_loads=len(inst["prosumers"]), n_feeders=len(inst["feeders"]), n_vars=m.NumVars,
+    res = dict(full_model=full_model, n_loads=len(inst["prosumers"]), n_feeders=len(inst["feeders"]), n_vars=m.NumVars,
                n_cons=m.NumConstrs, time_build=time.time() - t0, time_limit=time_limit,
                J_warm=None, time_warm=None, feasible=None, J_verify=None)
     if warm:
         t0 = time.time()
         trees0, res['J_warm'] = heuristic_trees(graph)
+        if trees0 is not None and full_model and not check_solution(graph, trees0)['feasible_full']:
+            trees0, res['J_warm'] = None, None   # solution de départ hors du modèle complet
         start = warm_start_values(graph, inst, var, var["f"], trees0) if trees0 is not None else None
         for v, val in (start or {}).items():
             v.Start = val
@@ -460,7 +522,7 @@ def plot_solution(graph, trees: dict, cert: dict, res: dict, out: Path) -> None:
 
 
 def solve_instance(path: Path, a) -> dict:
-    """Résout le fichier `path` ; dictionnaire écrit dans OUT_DIR/<instance>.json."""
+    """Résout le fichier `path` ; dictionnaire écrit dans a.out/<instance>.json."""
     graph = load_instance(path)
     dp_bound, t_dp = None, None
     n_loads = sum(lab in ('Conso', 'Prod') for _, lab in graph.G.nodes('label'))
@@ -472,17 +534,19 @@ def solve_instance(path: Path, a) -> dict:
     if dp_bound == float('inf'):   # relaxation infaisable : l'instance l'est aussi
         return dict(instance=path.stem, status='INFEASIBLE_BY_DP', time_dp=t_dp)
     res, trees = solve_graph(graph, a.time_limit, a.max_feeders, a.threads, not a.no_warm_start,
-                             OUT_DIR / f"{path.stem.replace('è', 'e')}.log", a.log,   # Gurobi déforme le è
-                             tighten=a.tighten, dp_bound=dp_bound)
+                             a.out / f"{path.stem.replace('è', 'e')}.log", a.log,   # Gurobi déforme le è
+                             tighten=a.tighten, dp_bound=dp_bound, full_model=not a.current_model)
     n_nodes, n_edges, n_src = instance_size(path)
     res = dict(instance=path.stem, n_nodes=n_nodes, n_edges=n_edges, n_sources=n_src, time_dp=t_dp, **res)
     if trees is not None:
         cert = check_solution(graph, trees)
         res.update(feasible=cert['feasible'], J_verify=cert['J'], errors=cert['errors'],
-                   violations=cert['violations'], trees={str(r): es for r, es in trees.items()})
+                   violations=cert['violations'], trees={str(r): es for r, es in trees.items()},
+                   feasible_full=cert['feasible_full'], violations_full=cert['violations_full'],
+                   P_line_max=cert['P_line_max'], PL_max=cert['PL_max'], PL_abs_max=cert['PL_abs_max'])
         certify_with_bound(res, cert)
         try:
-            plot_solution(graph, trees, cert, res, OUT_DIR / f"{path.stem}.png")
+            plot_solution(graph, trees, cert, res, a.out / f"{path.stem}.png")
         except Exception as exc:   # une image ratée ne doit pas faire perdre le résultat
             res['plot_error'] = repr(exc)
             print(f"    image non écrite : {exc!r}", flush=True)
@@ -497,7 +561,7 @@ def run_verified(a) -> None:
         files = [f for f in files if instance_size(f)[0] <= a.max_nodes]
     if a.n:
         files = files[:a.n]
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    a.out.mkdir(parents=True, exist_ok=True)
     print(f"{len(files)} instances, limite {a.time_limit:.0f} s chacune", flush=True)
     rows = []
     for i, f in enumerate(files, 1):
@@ -510,13 +574,14 @@ def run_verified(a) -> None:
             res = dict(instance=f.stem, status=f"error: {exc!r}")
         except Exception as exc:   # une instance qui plante ne doit pas arrêter la campagne
             res = dict(instance=f.stem, status=f"error: {exc!r}")
-        with open(OUT_DIR / f"{f.stem}.json", "w", encoding="utf-8") as fh:
+        with open(a.out / f"{f.stem}.json", "w", encoding="utf-8") as fh:
             json.dump(res, fh, indent=1, default=str)
         print(f"    statut={res['status']} J={res.get('obj')} borne={res.get('bound')} gap={res.get('gap')} "
               f"J_heuristique={res.get('J_warm')} faisable(verify)={res.get('feasible')} "
+              f"modèle complet={res.get('feasible_full')} "
               f"t={res.get('time_solve') or 0:.0f}s", flush=True)
         rows.append(res)
-        with open(OUT_DIR / "summary.csv", "w", newline="", encoding="utf-8") as fh:
+        with open(a.out / "summary.csv", "w", newline="", encoding="utf-8") as fh:
             wr = csv.DictWriter(fh, fieldnames=COLS, extrasaction='ignore')
             wr.writeheader()
             wr.writerows(rows)
@@ -561,6 +626,10 @@ def main():
     ver.add_argument("--time-limit", type=float, default=600)
     ver.add_argument("--max-feeders", type=int, help="nombre maximal de feeders par source dans le modèle")
     ver.add_argument("--threads", type=int)
+    ver.add_argument("--current-model", action="store_true",
+                     help="modèle sans limites de puissance par ligne ni de P×L (Experiments 2 à 7 et 9)")
+    ver.add_argument("--out", type=Path, default=OUT_DIR,
+                     help=f"dossier des résultats (défaut : {OUT_DIR}) ; summary.csv y est réécrit à chaque lancement")
     ver.add_argument("--no-warm-start", action="store_true", help="ne pas donner la solution de l'heuristique")
     ver.add_argument("--log", action="store_true", help="afficher le journal de Gurobi")
     ver.add_argument("--tighten", action="store_true", help="modèle renforcé (inégalités valides, voir tighten_model)")

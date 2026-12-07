@@ -15,21 +15,23 @@ For the project history, results and open problems, see [CLAUDE.md](CLAUDE.md). 
 
 ## Setup
 
-All commands run from `projetX/projetX`.
+All commands run from `projetX/projetX`. The virtual environment lives at the repository root (`.venv`, ignored by git).
 
 ```powershell
 cd projetX\projetX
-..\..\..\.venv\Scripts\Activate.ps1   # the existing environment, next to the repository
-$env:PYTHONUTF8 = "1"                 # required: instance names contain "è"
+..\..\.venv\Scripts\Activate.ps1   # the environment at the repository root
+$env:PYTHONUTF8 = "1"              # required: instance names contain "è"
 ```
 
-To build a new environment instead (tested on Python 3.14):
+To build the environment on a new machine (tested on Python 3.14.10), from the repository root:
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install networkx geopandas pulp highspy gurobipy matplotlib scipy
+pip install -r requirements.txt
 ```
+
+In VS Code, `.vscode/settings.json` selects this interpreter, sets `PYTHONUTF8=1` and opens terminals in `projetX/projetX`.
 
 **Gurobi needs a full licence for the verified instances.** The licence bundled with `pip install gurobipy` stops at 2,000 variables and 2,000 constraints, and the smallest verified instance has about 7,000 variables. The bundled licence is enough for `plne_gurobi.py demo --n 10`.
 
@@ -67,7 +69,8 @@ Verified names follow `<Class>_N<nodes>_S<sources>_<ratio>_<season>`, for exampl
 ### Exact methods
 
 ```powershell
-# Gurobi, one instance or a whole class
+# Gurobi, one instance or a whole class. The full model (line power and P×L, as feasible_full in verify.py)
+# is the default; --current-model drops these two limits, as in Experiments 2 to 7 and 9.
 python plne_gurobi.py verified --prefix Petit_N60_S1_0.25_Hiver --log
 python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200
 
@@ -139,7 +142,7 @@ python TDA.py e10 --labels output/tda/<run>_grid/results.csv
 | `grid` | Full ablation of init, distance, feeders and local search |
 | `all` | `e1` to `e9`, `grid`, then `e10` |
 
-Select instances with `--petites`, `--grandes` or name motifs. Results go to `output/tda/<date>_<experiment>[_label]/`. `--set verified` does not work yet, see [Known problems](#known-problems).
+Select instances with `--petites`, `--grandes` or name motifs. Results go to `output/tda/<date>_<experiment>[_label]/`. Use `--set verified --prefix Petit --max-nodes 60` for the verified instances.
 
 ### Other tools
 
@@ -158,18 +161,23 @@ python plot_demands.py Petit_ Moyen_                        # demand maps, in da
 | Experiment | Command | Notes |
 |---|---|---|
 | [1. Voronoi on 40 graphs](projetX/projetX/experiments/experiment_1.md) | `python data/generate_instances.py`, then `python main.py --petites --label petites_variable` and `python main.py --grandes --label grandes_variable` | |
-| [2. Gurobi vs HiGHS](projetX/projetX/experiments/experiment_2_plne_gurobi_vs_highs.md) | `python plne_gurobi.py verified --prefix Petit_N60_S1_0.25_Hiver`, then the `run_plne_verified.py --single` command above | |
+| [2. Gurobi vs HiGHS](projetX/projetX/experiments/experiment_2_plne_gurobi_vs_highs.md) | `python plne_gurobi.py verified --prefix Petit_N60_S1_0.25_Hiver --current-model`, then the `run_plne_verified.py --single` command above | |
 | [3. Infeasible instances](projetX/projetX/experiments/experiment_3_unfeasible_instances.md) | Call `verify.necessary_conditions(load_instance(path))` on each file | The sweep itself was a temporary script |
 | [4. Lower bounds](projetX/projetX/experiments/experiment_4_lower_bounds.md) | `TDA_algos.bounds.lower_bound(graph)` and `subset_dp.lower_bound(graph)` | The moat bound script is not in the repository |
-| [5. Gurobi vs bounds, Petit_N60](projetX/projetX/experiments/experiment_5_gurobi_lower_bounds_petit_n60.md) | `python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200` | `--dp-stop` ends earlier than the reported run. The dual bound is not in the repository |
-| [6. Gurobi campaign, Petit and Moyen](projetX/projetX/experiments/experiment_6_gurobi_campaign_petit_moyen.md) | `python run_gurobi_campaign.py --workers 3 --threads 5 --time-limit 1200 --seed 2026` | Skips the runs already saved |
+| [5. Gurobi vs bounds, Petit_N60](projetX/projetX/experiments/experiment_5_gurobi_lower_bounds_petit_n60.md) | `python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200 --current-model` | `--dp-stop` ends earlier than the reported run. The dual bound is not in the repository |
+| [6. Gurobi campaign, Petit and Moyen](projetX/projetX/experiments/experiment_6_gurobi_campaign_petit_moyen.md) | `python run_gurobi_campaign.py --workers 3 --threads 5 --time-limit 1200 --seed 2026 --current-model` | Skips the runs already saved |
 | [7. TDA heuristics and PLNE](projetX/projetX/experiments/experiment_7_tda_heuristics_and_plne.md) | `python run_tda_plne.py heuristics`, `exact --work-limit 120 --workers 2`, then `report` | |
+| [8. Voronoi on the 190 instances](projetX/projetX/experiments/experiment_8_voronoi_verified.md) | `python run_voronoi_verified.py --out output\voronoi_verified_190` | Resumes from `results.jsonl` |
+| [9. Gurobi networks vs the full model](projetX/projetX/experiments/experiment_9_full_model_check.md) | `python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200 --out output\gurobi_n60_full --current-model` | |
+| [10. PLNE in the full model](projetX/projetX/experiments/experiment_10_full_model_plne.md) | `python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200 --out output\gurobi_full_model\petit_n60` | One launch per Experiment 6 instance; each rewrites `summary.csv` |
+| [11. Merge tree on the 190 instances](projetX/projetX/experiments/experiment_11_mergetree_verified.md) | `python run_heuristics_verified.py --budget 600 --workers 4` | Resumes from `results.jsonl` |
 
 ## Results on disk
 
 | Script | Output in `output/` | On a rerun |
 |---|---|---|
 | `plne_gurobi.py verified` | `plne_gurobi/<instance>.json`, `.png`, `.log`, `summary.csv` | Replaces |
+| `run_heuristics_verified.py` | `heuristics_verified/results.jsonl` (with trees), `results.csv`, `report.md` | Resumes, skips instances done |
 | `run_plne_verified.py` | `plne_verified/<instance>.json`, `summary.csv` | Replaces |
 | `run_voronoi_verified.py` | `voronoi_verified/` or `--out`: `results.jsonl`, `results.csv`, `report.md`, `charts/`, `figures/` | Resumes |
 | `run_gurobi_campaign.py` | `gurobi_campaign/progress.log`, `summary.csv`, `runs/` | Resumes |
@@ -180,5 +188,4 @@ python plot_demands.py Petit_ Moyen_                        # demand maps, in da
 
 ## Known problems
 
-- **Wrong path for the verified instances.** `src/instances.py` looks in `verified_instances/` and the files are in `data/verified_instances/`. Until `VERIFIED_DIR` is fixed, `main.py --verified`, `TDA.py --set verified` and the batch mode of `run_plne_verified.py` find no instance. `run_plne_verified.py --single <path>` is not affected, and the other runners read the correct folder.
-- **`verify.py` and the PLNE do not enforce everything in the instance files.** Power is checked only at the head of each feeder, and P×L is not checked. So the reported optima are optimal for the repository's model, which can differ from the file's full limits (see Experiment 5).
+- **Two models of the limits.** `verify.py` reports both verdicts: `feasible` (power only at the head of each feeder) and `feasible_full` (plus |power| ≤ `puissance_max_ligne` on every line and |P×L| ≤ `PL_max_noeud` at every node, with P×L the signed sum of power × length along the path from the source). `plne_gurobi.py` and `run_gurobi_campaign.py` solve the full model by default since Experiment 10. The optima of Experiments 2 to 7 are optimal in the first model only; the HiGHS PLNE (`plne_reseau.py`), `run_tda_plne.py`, the dynamic program and the dual bound still use it. The P×L definition is not confirmed by the EDF tutors.

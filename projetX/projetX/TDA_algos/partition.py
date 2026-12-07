@@ -13,6 +13,7 @@ clusters of the loads (clustering.py) assigned to each source by a
 transportation LP (clusters are not cut, capacities are respected).
 """
 import math
+import time
 
 import numpy as np
 from scipy.optimize import linprog
@@ -62,8 +63,11 @@ def cell_adjacency(G, cells: dict) -> dict:
 
 
 def variable_distance(graph, init_weights: dict, tree_builder=steiner_builder, weight: str = "weight",
-                      n_iter: int = 60, step: float = 0.5, decay: float = 0.95, grow: bool = False) -> dict:
+                      n_iter: int = 60, step: float = 0.5, decay: float = 0.95, grow: bool = False,
+                      full: bool = False, time_limit: float = math.inf) -> dict:
     """
+    full=True: stop on, and rank by, the full model (verify.feasible_full,
+    solution_key(full=True)). time_limit (s): no new iteration after it.
     Variable-distance loop (see module docstring). Returns the best solution
     met: {weights, cells, trees, cert, iteration, n_iter, history: list of
     (feasible, number of violations, J) per iteration}.
@@ -72,14 +76,18 @@ def variable_distance(graph, init_weights: dict, tree_builder=steiner_builder, w
     sources = sources_of(G)
     w = dict(init_weights)
     best, history = None, []
+    t0 = time.perf_counter()
     for k in range(n_iter):
+        if k and time.perf_counter() - t0 > time_limit:
+            k -= 1
+            break
         _, cells, _ = voronoi_cells_SB(G, sources, weight=weight, weighting=w)
         trees = tree_builder(graph, cells)
         cert = check_solution(graph, trees)
         history.append((cert['feasible'], sum(v[0] for v in cert['violations'].values()), cert['J']))
-        if best is None or solution_key(cert) < solution_key(best['cert']):
+        if best is None or solution_key(cert, full) < solution_key(best['cert'], full):
             best = {'weights': dict(w), 'cells': cells, 'trees': trees, 'cert': cert, 'iteration': k}
-        if cert['feasible']:
+        if cert['feasible_full' if full else 'feasible']:
             break
         ratios = {s: load_ratio(src) for s, src in cert['sources'].items()}
         over = {s: r for s, r in ratios.items() if r > 1}
@@ -104,7 +112,8 @@ def best_of(graph, inits: dict, **kwargs) -> dict:
     for name, w in inits.items():
         runs[name] = variable_distance(graph, w, **kwargs)
         runs[name]['init'] = name
-    best = min(runs.values(), key=lambda r: solution_key(r['cert']))
+    full = kwargs.get('full', False)
+    best = min(runs.values(), key=lambda r: solution_key(r['cert'], full))
     return {**best, 'runs': runs}
 
 

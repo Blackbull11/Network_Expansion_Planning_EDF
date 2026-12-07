@@ -84,7 +84,7 @@ Gurobi found the optimal 136.67 km after about 40 s. The remaining time went to 
 The tightened Gurobi model and the DP bound are in the repository since this experiment. From `projetX/projetX`:
 
 ```powershell
-python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200
+python plne_gurobi.py verified --prefix Petit_N60 --tighten --dp-stop --no-warm-start --threads 4 --time-limit 1200 --current-model
 ```
 
 `--dp-stop` is the improved stop rule, so this command ends earlier than the run reported here on the instances the DP solves. Without it, the command repeats the setup reported above, one instance at a time.

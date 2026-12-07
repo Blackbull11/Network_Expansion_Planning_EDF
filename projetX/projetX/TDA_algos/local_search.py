@@ -2,7 +2,9 @@
 Local search on a solution {source: tree edges}, every move being accepted
 only if it improves the score of the sources it touches, lexicographically
 (number of violated constraints, total relative excess, length) - the order
-of verify.solution_key, source by source.
+of verify.solution_key, source by source. With full=True (the default), the
+score is that of the full model: line power and P×L (verify.feasible_full)
+count as violations too; full=False gives the current model (Experiment 7).
 
 Moves
   insert   : add an edge e = (u, v) of the graph between two nodes of the same
@@ -36,8 +38,9 @@ LOAD_LABELS = ('Conso', 'Prod')
 EPS = 1e-9
 
 
-def source_score(graph, s, T: nx.Graph) -> tuple:
-    """(violations, excess, length) of the tree T of source s, as in verify.check_solution."""
+def source_score(graph, s, T: nx.Graph, full: bool = True) -> tuple:
+    """(violations, excess, length) of the tree T of source s, as in verify.check_solution
+    (full model: + line power and P×L of each départ, as in excess_full)."""
     G = graph.G
     lim = source_limits(graph, s)
     edges = list(T.edges)
@@ -48,6 +51,10 @@ def source_score(graph, s, T: nx.Graph) -> tuple:
         n_viol += (e_L > 0) + (e_P > 0)
         exc += e_L + e_P
         length += d['length']
+        if full:
+            e_line, e_PL = excess(d['p_line'], lim['p_max_ligne']), excess(d['pl'], lim['pl_max_noeud'])
+            n_viol += (e_line > 0) + (e_PL > 0)
+            exc += e_line + e_PL
     power = sum(G.nodes[n]['conso_ete'] for n in T if n != s)
     e_src, e_n = excess(abs(power), lim['capacity']), excess(len(departs), lim['n_departs_max'])
     n_viol += (e_src > 0) + (e_n > 0)
@@ -69,8 +76,8 @@ def _better(new, old) -> bool:
 
 class Forest:
 
-    def __init__(self, graph, trees: dict):
-        self.graph, self.G = graph, graph.G
+    def __init__(self, graph, trees: dict, full: bool = True):
+        self.graph, self.G, self.full = graph, graph.G, full
         self.loads = {v for v, lab in self.G.nodes('label') if lab in LOAD_LABELS}
         self.sources = {v for v, lab in self.G.nodes('label') if lab == 'Source'}
         self.T = {}
@@ -80,7 +87,7 @@ class Forest:
             T.add_edges_from(edges)
             self.T[s] = T
         self.owner = {v: s for s, T in self.T.items() for v in T}
-        self.score = {s: source_score(graph, s, T) for s, T in self.T.items()}
+        self.score = {s: source_score(graph, s, T, full) for s, T in self.T.items()}
 
     def trees(self) -> dict:
         return {s: sorted((min(u, v), max(u, v)) for u, v in T.edges) for s, T in self.T.items()}
@@ -119,7 +126,7 @@ class Forest:
         T2.add_edge(u, v)
         if not nx.is_tree(T2):
             return False
-        score = source_score(self.graph, s, T2)
+        score = source_score(self.graph, s, T2, self.full)
         if _better(score, self.score[s]):
             self._commit(s, T2, score)
             return True
@@ -169,7 +176,7 @@ class Forest:
                     dist[y], prev[y] = nd, x
                     heapq.heappush(heap, (nd, str(y), y))
         old = self.score[s]
-        base_s = source_score(self.graph, s, T_s)
+        base_s = source_score(self.graph, s, T_s, self.full)
         for t, a in hit.items():
             path = [a]
             while path[-1] != v:
@@ -179,7 +186,7 @@ class Forest:
                 T_t.add_edges_from(zip(path, path[1:]))
                 if not nx.is_tree(T_t):
                     continue
-                score = source_score(self.graph, s, T_t)
+                score = source_score(self.graph, s, T_t, self.full)
                 if _better(score, old):
                     self._commit(s, T_t, score)
                     return True
@@ -188,7 +195,7 @@ class Forest:
                 T_t.add_edges_from(zip(path, path[1:]))
                 if not nx.is_tree(T_t):
                     continue
-                score_t = source_score(self.graph, t, T_t)
+                score_t = source_score(self.graph, t, T_t, self.full)
                 if _better(_add(base_s, score_t), _add(old, self.score[t])):
                     self._commit(s, T_s, base_s)
                     self._commit(t, T_t, score_t)
@@ -236,13 +243,14 @@ def candidate_relocations(graph, quantile: float = None) -> list:
 
 
 def local_search(graph, trees: dict, insert_edges=None, relocate_loads=None, max_rounds: int = 20,
-                 time_limit: float = 120.0, cutoff: float = math.inf) -> tuple:
+                 time_limit: float = 120.0, cutoff: float = math.inf, full: bool = True) -> tuple:
     """
     Apply the moves until no move improves or the limits are reached.
+    full: score on the full model (default) or the current model (full=False).
     `insert_edges` / `relocate_loads`: candidates (None: move not used).
     Returns (trees, stats {rounds, tried, accepted_insert, accepted_relocate, time}).
     """
-    F = Forest(graph, trees)
+    F = Forest(graph, trees, full)
     t0 = time.time()
     stats = {'rounds': 0, 'tried': 0, 'accepted_insert': 0, 'accepted_relocate': 0}
     for _ in range(max_rounds):

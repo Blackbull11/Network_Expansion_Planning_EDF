@@ -1,0 +1,53 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:39:22 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S2_0.15_Ete.log"
+Set parameter BestObjStop to value 91.19045
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  91.19045
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 26236 rows, 14573 columns and 130062 nonzeros (Min)
+Model fingerprint: 0x96006d8f
+Model has 2158 linear objective coefficients
+Variable types: 7215 continuous, 7358 integer (7358 binary)
+Coefficient statistics:
+  Matrix range     [8e-01, 7e+02]
+  Objective range  [8e-01, 3e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 7e+02]
+
+Presolve removed 5463 rows and 701 columns
+Presolve time: 0.34s
+Presolved: 20773 rows, 13872 columns, 112864 nonzeros
+Variable types: 6962 continuous, 6910 integer (6910 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 9.119040e+01, 11410 iterations, 2.29 seconds (1.22 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      91.1904000   91.19040  0.00%     -    2s
+     0     0   91.19040    0   12   91.19040   91.19040  0.00%     -    2s
+
+Explored 1 nodes (11410 simplex iterations) in 2.71 seconds (1.66 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 1: 91.1904 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.119040000000e+01, best bound 9.119040000000e+01, gap 0.0000%

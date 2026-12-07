@@ -21,7 +21,7 @@ The realistic target is a **valid network on every feasible instance, with a cer
 | Gurobi PLNE | The model has `feeders × (5·edges + nodes + loads)` variables: **3.1 to 9.3 million** on TrèsGrand, and **6.7 to 33 million** with the tightening. The smallest instance today has about 7,000. In 20 minutes, Gurobi already proves only 1 of 8 Moyen_N150 instances ([Experiment 6](../experiments/experiment_6_gurobi_campaign_petit_moyen.md)). |
 | Dynamic program | About 3^(loads) operations. It is limited to about 20 loads, and TrèsGrand has up to 1,000. |
 | Dual bound as implemented | One column per allowed group of loads, so up to 2^(loads) per source. |
-| Voronoi + Steiner | Fast, but it rarely satisfies the feeder limits: valid on **1 of 53** TrèsGrand instances tested (variable distance), 0 of 52 Grand, 5 of 54 Moyen. These counts predate the removal of the infeasible instances. |
+| Voronoi + Steiner | Fast, but it rarely satisfies the feeder limits: valid on **0 of 37** TrèsGrand and 0 of 49 Grand instances, 5 of 50 Moyen and 23 of 54 Petit (variable distance, [Experiment 8](../experiments/experiment_8_voronoi_verified.md)). |
 | ToMATo decomposition | On `TrèsGrand_N2000_S15_0.25_Hiver` (later proven infeasible, because of one unreachable load), the bootstrap finds only 1 significant density peak, and the best configuration still has 10 violations. Its regions hold up to 392 loads. |
 
 The last line matters: splitting by **load density** does not produce small regions, and there is no natural clustering to exploit. Any split has to follow **feeders**, not density.
@@ -77,7 +77,7 @@ A linear program over the pairs (load, source within 50 km) gives each source a 
 
 ### Step 2: build feeders
 
-Use `TDA_algos/departs.py` (merge tree) inside each source's area. It is valid on 50 of 54 Petit instances in 0.2 s, against 23 of 54 for Voronoi variable distance ([Experiment 7](../experiments/experiment_7_tda_heuristics_and_plne.md)). It remains to be tested at scale.
+Use `TDA_algos/departs.py` (merge tree) inside each source's area. It is valid on 50 of 54 Petit instances in 0.2 s, against 23 of 54 for Voronoi variable distance ([Experiment 7](../experiments/experiment_7_tda_heuristics_and_plne.md)). At scale, with Voronoi cells as areas and a local search, it is valid on 33 of 50 Moyen, 9 of 49 Grand and none of the 37 TrèsGrand ([Experiment 11](../experiments/experiment_11_mergetree_verified.md)): the areas must come from step 1, not from Voronoi cells.
 
 ### Step 3: large neighbourhood search
 
@@ -137,7 +137,7 @@ COLUMN_GENERATION:
 
 ### A side benefit: real constraints become easy
 
-The per-line power and P×L limits are not in `verify.py` or the PLNE, and the optimum of `S2_0.25_Ete` breaks both (Experiment 5). In a feeder-based method, a feeder is an explicit tree, so these limits are a simple check when a feeder is created. No new variables or big-M constraints are needed.
+The per-line power and P×L limits are now in `verify.py` and in the Gurobi PLNE, as big-M constraints (Experiment 10). In a feeder-based method, a feeder is an explicit tree, so these limits are a simple check when a feeder is created. No new variables or big-M constraints are needed.
 
 ## 4. Alternatives considered
 
@@ -165,7 +165,7 @@ Each stage has a measurable outcome, so a failure stops the work early.
 | Stage | Work | Test | Success criterion |
 |---|---|---|---|
 | 1 | LNS with `subset_dp` and Gurobi subproblems | Petit_N60 and N75, where the optimum is known | Within 1% of the optimum |
-| 2 | Feasibility phase (steps 0 to 2) | Moyen and Grand | Valid network on most instances, compared with 5 of 54 and 0 of 52 today |
+| 2 | Feasibility phase (steps 0 to 2) | Moyen and Grand | Valid network on most instances, compared with 33 of 50 and 9 of 49 today (Experiment 11) |
 | 3 | Feeder pool (step 4) | Same instances | Length reduced compared with stage 2 alone |
 | 4 | Scaling to TrèsGrand with parallel areas | The 37 TrèsGrand instances | Valid networks within 1 hour on 16 cores |
 | 5 | Column generation lower bound | Petit first (known optima), then TrèsGrand | Certified gap reported on each instance |

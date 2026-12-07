@@ -1,0 +1,14 @@
+# Tested with Python 3.14.10 on Windows.
+# gurobipy ships a size-limited licence: a full licence is needed for the verified instances (see README).
+geopandas==1.2.0
+gurobipy==14.0.0
+highspy==1.16.0
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+# pandas 3.1.2's pandas_parser DLL is blocked by Windows Smart App Control; 2.3.3 loads.
+pandas==2.3.3
+plotly==7.2.0
+PuLP==4.3.1
+scipy==1.18.1
+shapely==2.2.0

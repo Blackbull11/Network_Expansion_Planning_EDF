@@ -65,7 +65,7 @@ The rule triggered at the 6th Moyen run. The two runs still in progress then als
 From `projetX/projetX`, with the interpreter of the project's virtual environment and `PYTHONUTF8=1`:
 
 ```powershell
-python run_gurobi_campaign.py --workers 3 --threads 5 --time-limit 1200 --seed 2026
+python run_gurobi_campaign.py --workers 3 --threads 5 --time-limit 1200 --seed 2026 --current-model
 ```
 
 The script skips runs already saved in `output/gurobi_campaign/runs/`, so an interrupted campaign resumes.

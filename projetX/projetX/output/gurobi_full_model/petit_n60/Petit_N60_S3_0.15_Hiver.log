@@ -1,0 +1,54 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:42:00 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S3_0.15_Hiver.log"
+Set parameter BestObjStop to value 100.29445
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  100.29445
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 34955 rows, 19352 columns and 181175 nonzeros (Min)
+Model fingerprint: 0x86951ab9
+Model has 2988 linear objective coefficients
+Variable types: 9146 continuous, 10206 integer (10206 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+02]
+  Objective range  [1e+00, 3e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 7e+02]
+
+Presolve removed 8606 rows and 1706 columns
+Presolve time: 0.98s
+Presolved: 26349 rows, 17646 columns, 151830 nonzeros
+Variable types: 8519 continuous, 9127 integer (9127 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.002944e+02, 12180 iterations, 2.50 seconds (1.39 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  100.29440    0   63          -  100.29440      -     -    4s
+H    0     0                     100.2944000  100.29440  0.00%     -    4s
+     0     0  100.29440    0   63  100.29440  100.29440  0.00%     -    4s
+
+Explored 1 nodes (13071 simplex iterations) in 4.27 seconds (2.73 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 1: 100.294 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.002944000000e+02, best bound 1.002944000000e+02, gap 0.0000%

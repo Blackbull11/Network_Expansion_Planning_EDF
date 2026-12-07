@@ -20,7 +20,7 @@ A **feeder** (départ) is the sub-tree hanging from one neighbour of a source. E
 | Number of feeders | each source | ≤ 8 |
 | Absolute net power of the source | each source | ≤ 70 MW |
 
-These are the constraints checked by `verify.py`. The per-line power limit and the P×L limit in the instance files are not enforced by any of the three methods.
+These are the constraints of `feasible` in `verify.py`. The instance files add two more: at most 8 MW on every line, and |P×L| ≤ 200 MW·km at every node, where P×L is the signed sum of power × length along the path from the source. `verify.py` checks them in its second verdict, `feasible_full`. Since Experiment 10 the Gurobi PLNE enforces them by default (see "The full model" below); the dynamic program and the dual bound ignore them, so they remain lower bounds for the full model.
 
 ### The three methods at a glance
 
@@ -98,7 +98,7 @@ BRANCH_AND_BOUND(model, stop_value):
     lower_bound <- smallest LP value among open_nodes
 ```
 
-### Real code: the variables and objective ([plne_gurobi.py:73](../plne_gurobi.py#L73))
+### Real code: the variables and objective ([plne_gurobi.py:79](../plne_gurobi.py#L79))
 
 ```python
     m = gp.Model("network_planning")
@@ -158,7 +158,7 @@ Why each one is safe:
 
 The last family is the strong one. A fractional opening of arcs must now carry a full unit to each load, which removes the `1/59` effect.
 
-### Real code: the tightening ([plne_gurobi.py:180](../plne_gurobi.py#L180))
+### Real code: the tightening ([plne_gurobi.py:186](../plne_gurobi.py#L186))
 
 ```python
     G, x, w, f, K = inst["G"], var["x"], var["w"], var["f"], inst["feeders"]
@@ -181,11 +181,20 @@ The last family is the strong one. A fractional opening of arcs must now carry a
                             - gp.quicksum(g[(j, v)] for j in G.neighbors(v) if (j, v) in g) == (-1 if v == t else 0))
 ```
 
+### The full model ([plne_gurobi.py:215](../plne_gurobi.py#L215))
+
+By default the model also enforces the per-line power and P×L limits; `--current-model` turns them off. Feeders are node-disjoint, so the whole network needs only one variable per arc and per node:
+
+- `p[i, j]` is the signed power flowing from `i` to `j` (producers count negative). At every node except the sources, power in − power out = demand. On each arc, |p| ≤ 8 MW × (arc built), so a line not built carries nothing.
+- `u[i]` is P×L at node `i`. It is 0 at the sources, and on every built arc `u[j] = u[i] + L_ij × p[i, j]`. This equality holds only if the arc is built, so it is written with a big-M: |u[j] − u[i] − L_ij p[i, j]| ≤ M × (1 − arc built), with M = 2 × 200 + 8 × L_ij. Finally |u| ≤ 200.
+
+This adds about 390 variables on Petit_N60. On the 35 networks of Experiment 9, the model accepts exactly those that `verify.py` accepts ([Experiment 10](../experiments/experiment_10_full_model_plne.md)).
+
 ### Early stop at the dynamic-program bound
 
 A valid network whose length equals a lower bound is optimal, because no network can be shorter. So Gurobi can stop as soon as it finds such a network, without closing its own gap.
 
-`BestObjStop` tells Gurobi to stop as soon as the best network is at or below a value ([plne_gurobi.py:293](../plne_gurobi.py#L293)):
+`BestObjStop` tells Gurobi to stop as soon as the best network is at or below a value ([plne_gurobi.py:355](../plne_gurobi.py#L355)):
 
 ```python
     if dp_bound is not None:
@@ -194,11 +203,12 @@ A valid network whose length equals a lower bound is optimal, because no network
     res.update(optimize(m, time_limit, threads, log_file, console, params))
 ```
 
-The claim is only made after `verify.py` has accepted the network ([plne_gurobi.py:222](../plne_gurobi.py#L222)):
+The claim is only made after `verify.py` has accepted the network ([plne_gurobi.py:270](../plne_gurobi.py#L270)). In the full model, the network must pass `feasible_full`:
 
 ```python
     lb = res.get('dp_bound')
-    if lb is not None and cert['feasible'] and cert['J'] <= lb + DP_TOL:
+    ok = cert['feasible_full'] if res.get('full_model', True) else cert['feasible']
+    if lb is not None and ok and cert['J'] <= lb + DP_TOL:
         res.update(status='OPTIMAL_BY_DP', bound=lb, gap=0.0)
 ```
 

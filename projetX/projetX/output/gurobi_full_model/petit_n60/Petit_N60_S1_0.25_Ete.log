@@ -1,0 +1,84 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:42:24 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S1_0.25_Ete.log"
+Set parameter BestObjStop to value 91.94435
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  91.94435
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 19384 rows, 11921 columns and 101976 nonzeros (Min)
+Model fingerprint: 0x983e63ca
+Model has 1169 linear objective coefficients
+Variable types: 7882 continuous, 4039 integer (4039 binary)
+Coefficient statistics:
+  Matrix range     [5e-01, 6e+02]
+  Objective range  [5e-01, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 2613 rows and 154 columns
+Presolve time: 0.27s
+Presolved: 16771 rows, 11767 columns, 94314 nonzeros
+Variable types: 7833 continuous, 3934 integer (3934 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 8.697676e+01, 13445 iterations, 2.94 seconds (1.23 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   86.97676    0  253          -   86.97676      -     -    3s
+     0     0   86.97676    0  253          -   86.97676      -     -    4s
+     0     0   86.97676    0  253          -   86.97676      -     -    5s
+     0     0   86.97676    0  175          -   86.97676      -     -    5s
+H    0     0                      94.0700000   86.97676  7.54%     -    6s
+     0     0   86.97676    0  175   94.07000   86.97676  7.54%     -    6s
+     0     0   86.97676    0  175   94.07000   86.97676  7.54%     -    6s
+     0     0   87.03947    0  175   94.07000   87.03947  7.47%     -    6s
+     0     0   87.03947    0  175   94.07000   87.03947  7.47%     -    7s
+     0     0   87.03947    0  175   94.07000   87.03947  7.47%     -    7s
+     0     0   87.03947    0  175   94.07000   87.03947  7.47%     -    7s
+     0     2   87.03947    0  175   94.07000   87.03947  7.47%     -   10s
+    44    52   87.26613    8  530   94.07000   87.03947  7.47%   605   15s
+H   73    71                      93.9193000   87.03947  7.33%   524   16s
+H   88    85                      93.3777000   87.03947  6.79%   518   17s
+H  106   102                      92.8441000   87.03947  6.25%   504   19s
+   114   107   89.28886   20  352   92.84410   87.03947  6.25%   496   20s
+   189   158   88.74314   29  418   92.84410   87.14013  6.14%   527   25s
+   257   215     cutoff   40        92.84410   87.21437  6.06%   559   30s
+   331   261   90.16320    9  288   92.84410   87.27283  6.00%   540   35s
+   409   323   91.08526   16  380   92.84410   87.27540  6.00%   547   40s
+   460   344     cutoff   17        92.84410   87.31873  5.95%   570   45s
+   549   388   88.90156   15  366   92.84410   87.36065  5.91%   560   50s
+   633   416   90.57406    9  227   92.84410   87.40804  5.86%   558   56s
+   701   462   89.19533   19  496   92.84410   87.62325  5.62%   556   61s
+   776   488     cutoff   33        92.84410   87.68845  5.55%   538   65s
+H  777   484                      92.7700000   87.68845  5.48%   537   65s
+H  785   427                      91.9443000   87.69183  4.63%   534   69s
+
+Cutting planes:
+  Implied bound: 4
+  MIR: 8
+  Flow cover: 14
+
+Explored 814 nodes (454831 simplex iterations) in 69.51 seconds (38.73 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 6: 91.9443 92.77 92.8441 ... 94.07
+
+Optimization achieved user objective limit
+Best objective 9.194430000000e+01, best bound 8.776212873944e+01, gap 4.5486%

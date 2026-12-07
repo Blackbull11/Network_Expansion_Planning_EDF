@@ -1,0 +1,47 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:47:06 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S1_0.20_Hiver.log"
+Set parameter BestObjStop to value 73.61965
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  73.61965
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 16261 rows, 9763 columns and 78996 nonzeros (Min)
+Model fingerprint: 0xe509eeed
+Model has 1008 linear objective coefficients
+Variable types: 6307 continuous, 3456 integer (3456 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 5e+02]
+  Objective range  [6e-01, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 5e+02]
+
+Presolve removed 2228 rows and 114 columns
+Presolve time: 0.19s
+Presolved: 14033 rows, 9649 columns, 72502 nonzeros
+Variable types: 6271 continuous, 3378 integer (3378 binary)
+
+Root relaxation: objective 6.560013e+01, 9046 iterations, 1.05 seconds (0.78 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   65.60013    0  236          -   65.60013      -     -    1s
+H    0     0                      73.6196000   65.60013  10.9%     -    1s
+
+Explored 1 nodes (9668 simplex iterations) in 1.77 seconds (1.20 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 1: 73.6196 
+
+Optimization achieved user objective limit
+Best objective 7.361960000000e+01, best bound 6.560013333333e+01, gap 10.8931%

@@ -17,6 +17,19 @@ faisable si :
     - |P_source| <= capacité de la source ('demande'), P_source calculée sur les
       nœuds de l'arbre (pas sur la cellule de Voronoi)
     - nombre de départs <= n_departs_max
+  C'est le modèle actuel du dépôt, celui de la PLNE : 'feasible'.
+
+Modèle complet ('feasible_full') : le modèle actuel, plus les deux limites du
+bloc 'electrotechnique' des instances vérifiées (voir data/README.md) :
+    - ligne : |P_e| <= p_max_ligne sur chaque ligne e de l'arbre, où P_e est la
+      puissance qui transite sur e (somme des 'demande' en aval, avec signe :
+      Conso > 0, Prod < 0) ;
+    - PL (définition A2, retenue) : |PL(v)| <= pl_max_noeud en chaque nœud v, avec
+      PL(v) = somme, sur les lignes e du chemin source -> v, de P_e x longueur(e),
+      P_e avec son signe : la production compense la consommation (MW.km).
+  La variante A1, somme des |P_e| x longueur(e), n'est que calculée et affichée
+  (PL_abs) : A1 >= |A2|, donc A1 <= pl_max_noeud est plus strict.
+  Une limite absente de l'instance (data/instances/) vaut +inf.
 
 check_solution renvoie aussi l'objectif J = L_tot et PD, pour que la valeur
 annoncée d'une solution soit celle du certificat.
@@ -33,6 +46,8 @@ from nx_graph import GraphData
 TOL = 1e-6
 TERMINAL_LABELS = ('Conso', 'Prod')
 CONSTRAINTS = ('L', 'P', 'source', 'n')
+FULL_CONSTRAINTS = ('ligne', 'PL')   # en plus de CONSTRAINTS dans le modèle complet
+LIMIT_COLUMNS = ('p_max_depart', 'l_max_depart', 'n_departs_max', 'p_max_ligne', 'pl_max_noeud')
 
 
 def source_param(graph: GraphData, s, column: str) -> float:
@@ -43,9 +58,9 @@ def source_param(graph: GraphData, s, column: str) -> float:
 
 
 def source_limits(graph: GraphData, s) -> dict:
-    """{capacity, p_max_depart, l_max_depart, n_departs_max} of source s."""
+    """{capacity, p_max_depart, l_max_depart, n_departs_max, p_max_ligne, pl_max_noeud} of source s."""
     return {'capacity': float(graph.G.nodes[s]['conso_ete']),
-            **{c: source_param(graph, s, c) for c in ('p_max_depart', 'l_max_depart', 'n_departs_max')}}
+            **{c: source_param(graph, s, c) for c in LIMIT_COLUMNS}}
 
 
 def excess(value: float, limit: float) -> float:
@@ -58,12 +73,17 @@ def excess(value: float, limit: float) -> float:
 def departs_of_tree(G: nx.Graph, source, tree_edges: list) -> list:
     """
     Départs of the tree `tree_edges` rooted at `source`: one per neighbour of
-    the source in the tree. Returns a list of dicts {head, length, power, pd, n_nodes}.
+    the source in the tree. Returns a list of dicts
+    {head, length, power, pd, n_nodes, p_line, pl, pl_abs, pl_node}.
     The edges must form a tree containing `source` (see check_structure).
 
     The power flowing on an edge (parent, n) of the tree is the sum of the
-    demands of the subtree of n; pd = sum over the edges of the départ of
-    |power flowing on the edge| * length of the edge (MW.km).
+    demands of the subtree of n, with its sign; pd = sum over the edges of the
+    départ of |power flowing on the edge| * length of the edge (MW.km).
+    p_line = max over the edges of the départ of |power flowing on the edge|.
+    pl = max over the nodes v of the départ of |PL(v)|, PL(v) = sum over the
+    edges of the path source -> v of power * length (A2, signed); pl_node is
+    the node where it is reached. pl_abs = same with |power| (A1).
     """
     T = nx.Graph()
     T.add_weighted_edges_from((u, v, G[u][v]['weight']) for u, v in tree_edges)
@@ -74,6 +94,12 @@ def departs_of_tree(G: nx.Graph, source, tree_edges: list) -> list:
     for n in nx.dfs_postorder_nodes(T, source):
         if n != source:
             flow[n] = G.nodes[n]['conso_ete'] + sum(flow[c] for c in T.neighbors(n) if c != parent[n])
+    pl, pl_abs = {source: 0.0}, {source: 0.0}  # {n: PL(n)} along the path from the source
+    for n in nx.dfs_preorder_nodes(T, source):
+        if n != source:
+            w = G[parent[n]][n]['weight']
+            pl[n] = pl[parent[n]] + flow[n] * w
+            pl_abs[n] = pl_abs[parent[n]] + abs(flow[n]) * w
     heads = list(T.neighbors(source))
     T.remove_node(source)
     departs = []
@@ -81,8 +107,12 @@ def departs_of_tree(G: nx.Graph, source, tree_edges: list) -> list:
         nodes = nx.node_connected_component(T, head)
         length = G[source][head]['weight'] + T.subgraph(nodes).size(weight='weight')
         pd_ = sum(abs(flow[n]) * G[parent[n]][n]['weight'] for n in nodes)
+        pl_node = max(nodes, key=lambda n: abs(pl[n]))
         departs.append({'head': head, 'length': length, 'power': flow[head], 'pd': pd_,
-                        'n_nodes': len(nodes)})
+                        'n_nodes': len(nodes),
+                        'p_line': max(abs(flow[n]) for n in nodes),
+                        'pl': abs(pl[pl_node]), 'pl_node': pl_node,
+                        'pl_abs': max(pl_abs[n] for n in nodes)})
     return departs
 
 
@@ -137,21 +167,28 @@ def check_solution(graph: GraphData, trees: dict) -> dict:
     Returns
     -------
     dict with
-      feasible   : True iff no structural error and no violated constraint
+      feasible   : True iff no structural error and no violated constraint (current model)
+      feasible_full : feasible and no violated FULL_CONSTRAINTS (full model)
       errors     : structural errors (see check_structure), uncovered : loads in no tree
       sources    : {s: {capacity, power, departs, pd, n_departs, n_cell, source_ok, n_ok,
-                        p_max_depart, l_max_depart, n_departs_max}},
-                   each départ with {head, length, power, pd, n_nodes, L_ok, P_ok}
+                        p_max_depart, l_max_depart, n_departs_max, p_max_ligne, pl_max_noeud}},
+                   each départ with {head, length, power, pd, n_nodes, L_ok, P_ok,
+                                     p_line, pl, pl_abs, pl_node, ligne_ok, PL_ok}
       violations : {'L' | 'P' | 'source' | 'n': [violated, tested]}
-      excess     : sum of the relative excesses of the violated constraints
+      violations_full : {'ligne' | 'PL': [violated départs, tested départs]}
+      excess     : sum of the relative excesses of the violated constraints (current model)
+      excess_full : excess + relative excesses of the violated FULL_CONSTRAINTS (full model)
       L_tot = J, PD : objective and power x distance of the trees
+      P_line_max, PL_max, PL_abs_max : max over the départs of p_line, pl (A2), pl_abs (A1)
     The constraints of a structurally invalid tree are not evaluated (its
     source is missing from `sources`); the solution is infeasible anyway.
     """
     G = graph.G
     struct = check_structure(G, trees)
     viol = {c: [0, 0] for c in CONSTRAINTS}
-    sources, total_excess, L_tot, PD = {}, 0.0, 0.0, 0.0
+    viol_full = {c: [0, 0] for c in FULL_CONSTRAINTS}
+    maxima = {'P_line_max': 0.0, 'PL_max': 0.0, 'PL_abs_max': 0.0}
+    sources, total_excess, full_excess, L_tot, PD = {}, 0.0, 0.0, 0.0, 0.0
     for s, edges in trees.items():
         if not struct['valid'].get(s):
             continue
@@ -165,8 +202,17 @@ def check_solution(graph: GraphData, trees: dict) -> dict:
             total_excess += e_L + e_P
             L_tot += d['length']
             PD += d['pd']
+            d['ligne_ok'] = d['p_line'] <= lim['p_max_ligne'] + TOL
+            d['PL_ok'] = d['pl'] <= lim['pl_max_noeud'] + TOL
+            viol_full['ligne'][0] += not d['ligne_ok']
+            viol_full['PL'][0] += not d['PL_ok']
+            full_excess += excess(d['p_line'], lim['p_max_ligne']) + excess(d['pl'], lim['pl_max_noeud'])
+            for key, field in (('P_line_max', 'p_line'), ('PL_max', 'pl'), ('PL_abs_max', 'pl_abs')):
+                maxima[key] = max(maxima[key], d[field])
         viol['L'][1] += len(departs)
         viol['P'][1] += len(departs)
+        viol_full['ligne'][1] += len(departs)
+        viol_full['PL'][1] += len(departs)
         tree_nodes = {n for e in edges for n in e} - {s}
         power = sum(G.nodes[n]['conso_ete'] for n in tree_nodes)
         e_src, e_n = excess(abs(power), lim['capacity']), excess(len(departs), lim['n_departs_max'])
@@ -180,17 +226,24 @@ def check_solution(graph: GraphData, trees: dict) -> dict:
         viol['n'][1] += 1
         sources[s] = src
     feasible = not struct['errors'] and all(v[0] == 0 for v in viol.values())
-    return {'feasible': feasible, 'errors': struct['errors'], 'uncovered': struct['uncovered'],
-            'sources': sources, 'violations': viol, 'excess': total_excess,
-            'L_tot': L_tot, 'J': L_tot, 'PD': PD}
+    feasible_full = feasible and all(v[0] == 0 for v in viol_full.values())
+    return {'feasible': feasible, 'feasible_full': feasible_full,
+            'errors': struct['errors'], 'uncovered': struct['uncovered'],
+            'sources': sources, 'violations': viol, 'violations_full': viol_full, 'excess': total_excess,
+            'excess_full': total_excess + full_excess,
+            'L_tot': L_tot, 'J': L_tot, 'PD': PD, **maxima}
 
 
-def solution_key(cert: dict) -> tuple:
+def solution_key(cert: dict, full: bool = False) -> tuple:
     """
     Sort key of certificates: feasible solutions first (by J), then the
     infeasible ones by number of errors / violations, then total excess.
+    full=True ranks on the full model (violations_full and excess_full count too).
     """
     n_viol = sum(v[0] for v in cert['violations'].values())
+    if full:
+        n_viol += sum(v[0] for v in cert['violations_full'].values())
+        return (len(cert['errors']), n_viol, cert['excess_full'], cert['J'])
     return (len(cert['errors']), n_viol, cert['excess'], cert['J'])
 
 

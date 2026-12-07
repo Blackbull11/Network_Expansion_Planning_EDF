@@ -120,11 +120,11 @@ def heuristics(g, ls_time: float = LS_TIME) -> dict:
     t_h1 = time.perf_counter() - t
     t = time.perf_counter()
     tr, _ = local_search.local_search(g, mt['trees'], local_search.candidate_insert_edges(g, h1),
-                                      local_search.candidate_relocations(g, 0.3), time_limit=ls_time)
+                                      local_search.candidate_relocations(g, 0.3), time_limit=ls_time, full=False)
     add('mergetree+ls_tda', tr, out['departs_mergetree']['time'] + t_h1 + time.perf_counter() - t)
     t = time.perf_counter()
     tr, _ = local_search.local_search(g, mt['trees'], local_search.candidate_insert_edges(g),
-                                      local_search.candidate_relocations(g), time_limit=ls_time)
+                                      local_search.candidate_relocations(g), time_limit=ls_time, full=False)
     add('mergetree+ls_all', tr, out['departs_mergetree']['time'] + time.perf_counter() - t)
     best = min(out.values(), key=lambda r: solution_key(r['cert']))
     out['portfolio'] = {'cert': best['cert'], 'time': sum(r['time'] for r in out.values()), 'trees': best['trees']}

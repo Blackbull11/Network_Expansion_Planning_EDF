@@ -96,11 +96,13 @@ def run_job(stem: str, family: str, a: dict) -> dict:
         else:
             solved, trees = P.solve_graph(graph, a['time_limit'], threads=a['threads'], warm=False,
                                           log_file=RUNS_DIR / f"{stem}.gurobi.log", tighten=True,
-                                          dp_bound=res['dp_bound'], params=PARAMS)
+                                          dp_bound=res['dp_bound'], params=PARAMS,
+                                          full_model=not a.get('current_model', False))
             res.update(solved)
             if trees is not None:
                 cert = check_solution(graph, trees)
-                res.update(feasible=cert['feasible'], J_verify=cert['J'], errors=[str(e) for e in cert['errors']],
+                res.update(feasible=cert['feasible'], feasible_full=cert['feasible_full'],
+                           J_verify=cert['J'], errors=[str(e) for e in cert['errors']],
                            trees={str(r): es for r, es in trees.items()})
                 P.certify_with_bound(res, cert)
     except Exception as exc:
@@ -176,6 +178,8 @@ def main() -> None:
     p.add_argument("--threads", type=int, default=5, help="threads Gurobi par instance")
     p.add_argument("--time-limit", type=float, default=1200, help="limite de temps Gurobi par instance (s)")
     p.add_argument("--seed", type=int, default=2026, help="graine du tirage des instances Petit")
+    p.add_argument("--current-model", action="store_true",
+                   help="modèle sans limites de puissance par ligne ni de P×L (Experiment 6)")
     a = p.parse_args()
     RUNS_DIR.mkdir(parents=True, exist_ok=True)
     camp = Campaign(a)
@@ -195,7 +199,7 @@ def main() -> None:
     log(f"Moyen runs: smallest first, until {TIMEOUT_TARGET} reach the time or memory limit without a proven optimum.")
     log("Moyen has 22 to 62 loads: the DP bound is only computed up to 20 loads, so no Moyen run has a DP bound.")
     log(f"Already done and skipped: {len(camp.rows)}.")
-    args = dict(time_limit=a.time_limit, threads=a.threads)
+    args = dict(time_limit=a.time_limit, threads=a.threads, current_model=a.current_model)
     t_start = time.time()
     with ProcessPoolExecutor(max_workers=a.workers, max_tasks_per_child=1) as ex:
         while camp.queue or camp.running:

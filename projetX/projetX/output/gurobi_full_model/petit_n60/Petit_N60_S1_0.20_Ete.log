@@ -1,0 +1,53 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:42:05 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S1_0.20_Ete.log"
+Set parameter BestObjStop to value 68.72145
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  68.72145
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 17848 rows, 10601 columns and 88965 nonzeros (Min)
+Model fingerprint: 0x48391c78
+Model has 1169 linear objective coefficients
+Variable types: 6590 continuous, 4011 integer (4011 binary)
+Coefficient statistics:
+  Matrix range     [9e-01, 6e+02]
+  Objective range  [9e-01, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 6e+02]
+
+Presolve removed 2620 rows and 154 columns
+Presolve time: 0.19s
+Presolved: 15228 rows, 10447 columns, 81310 nonzeros
+Variable types: 6541 continuous, 3906 integer (3906 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 6.872140e+01, 6896 iterations, 0.86 seconds (0.51 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   68.72140    0    6          -   68.72140      -     -    1s
+H    0     0                      68.7214000   68.72140  0.00%     -    1s
+
+Explored 1 nodes (7381 simplex iterations) in 1.23 seconds (0.89 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 1: 68.7214 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.872140000000e+01, best bound 6.872140000000e+01, gap 0.0000%

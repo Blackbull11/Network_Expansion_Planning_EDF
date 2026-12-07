@@ -1,0 +1,92 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:47:37 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S3_0.20_Hiver.log"
+Set parameter BestObjStop to value 1.2826824999999997e+02
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  1.2826824999999997e+02
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 38528 rows, 21703 columns and 215939 nonzeros (Min)
+Model fingerprint: 0x0c49d1ce
+Model has 3230 linear objective coefficients
+Variable types: 10645 continuous, 11058 integer (11058 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 8e+02]
+  Objective range  [6e-01, 4e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 8e+02]
+
+Presolve removed 9683 rows and 2083 columns
+Presolve time: 1.13s
+Presolved: 28845 rows, 19620 columns, 180593 nonzeros
+Variable types: 9838 continuous, 9782 integer (9782 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   26181    1.9188280e+02   0.000000e+00   5.478144e+07      5s
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   14325    1.2483155e+02   0.000000e+00   0.000000e+00      5s
+
+Root relaxation: objective 1.248315e+02, 14325 iterations, 3.93 seconds (2.23 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  124.83155    0  156          -  124.83155      -     -    6s
+     0     0  124.83215    0  162          -  124.83215      -     -    7s
+     0     0  124.83215    0  182          -  124.83215      -     -    9s
+     0     0  124.83215    0  191          -  124.83215      -     -   10s
+     0     0  124.83215    0  191          -  124.83215      -     -   11s
+     0     0  124.83215    0  152          -  124.83215      -     -   11s
+H    0     0                     128.5567000  124.83215  2.90%     -   12s
+     0     0  124.83215    0  146  128.55670  124.83215  2.90%     -   12s
+     0     0  124.83215    0  173  128.55670  124.83215  2.90%     -   14s
+     0     0  124.83215    0  137  128.55670  124.83215  2.90%     -   14s
+     0     0  124.95859    0   93  128.55670  124.95859  2.80%     -   15s
+     0     0  124.95859    0  121  128.55670  124.95859  2.80%     -   15s
+     0     0  125.00652    0  121  128.55670  125.00652  2.76%     -   16s
+     0     0  125.00652    0  121  128.55670  125.00652  2.76%     -   16s
+     0     0  125.00652    0  121  128.55670  125.00652  2.76%     -   16s
+     0     0  125.00652    0  121  128.55670  125.00652  2.76%     -   16s
+     0     0  125.02653    0  121  128.55670  125.02653  2.75%     -   16s
+     0     0  125.02653    0  121  128.55670  125.02653  2.75%     -   16s
+     0     0  125.03354    0  121  128.55670  125.03354  2.74%     -   16s
+     0     0  125.22446    0  121  128.55670  125.22446  2.59%     -   17s
+     0     0  125.22446    0  121  128.55670  125.22446  2.59%     -   17s
+     0     0  125.22446    0  121  128.55670  125.22446  2.59%     -   17s
+     0     0  125.22446    0   86  128.55670  125.22446  2.59%     -   19s
+     0     0  125.22446    0   83  128.55670  125.22446  2.59%     -   20s
+H    0     0                     128.2682000  125.22446  2.37%     -   20s
+
+Cutting planes:
+  Gomory: 1
+  Lift-and-project: 3
+  MIR: 2
+  Relax-and-lift: 2
+
+Explored 1 nodes (33228 simplex iterations) in 20.18 seconds (11.46 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 2: 128.268 128.557 
+
+Optimization achieved user objective limit
+Best objective 1.282682000000e+02, best bound 1.252244646084e+02, gap 2.3729%

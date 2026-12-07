@@ -28,7 +28,10 @@ def format_evaluation(name: str, weighting: str, ev: dict, weights: dict = None)
     lines = [f"=== {name} | distance {WEIGHTING_NAMES[weighting]} ===",
              f"J = L_tot = {ev['J']:.1f} km"
              f"  PD = {ev['PD']:.1f} MW.km"
-             f"  -> {'toutes contraintes satisfaites' if ev['feasible'] else 'contraintes violées'}"]
+             f"  -> {'toutes contraintes satisfaites' if ev['feasible'] else 'contraintes violées'}",
+             f"Modèle complet : {'faisable' if ev['feasible_full'] else 'infaisable'}"
+             f"  (P ligne max = {ev['P_line_max']:.2f} MW, PL max A2 = {ev['PL_max']:.1f},"
+             f" PL max A1 = {ev['PL_abs_max']:.1f} MW.km)"]
     lines += [f"  ERREUR : {e}" for e in ev['errors']]
     for s, src in ev['sources'].items():
         lines.append(f"  Source {s}: P = {src['power']:7.2f} / {src['capacity']:6.2f} MW {ok(src['source_ok'])}"
@@ -39,7 +42,10 @@ def format_evaluation(name: str, weighting: str, ev: dict, weights: dict = None)
             lines.append(f"    départ {i} (tête {d['head']:3d}, {d['n_nodes']:3d} noeuds):"
                          f" L = {d['length']:6.1f} / {src['l_max_depart']:g} km {ok(d['L_ok'])}"
                          f" | P = {d['power']:6.2f} / {src['p_max_depart']:g} MW {ok(d['P_ok'])}"
-                         f" | PD = {d['pd']:7.1f} MW.km")
+                         f" | PD = {d['pd']:7.1f} MW.km"
+                         f" | P ligne = {d['p_line']:5.2f} / {src['p_max_ligne']:g} MW {ok(d['ligne_ok'])}"
+                         f" | PL A2 = {d['pl']:6.1f} / {src['pl_max_noeud']:g} {ok(d['PL_ok'])}"
+                         f" (A1 = {d['pl_abs']:6.1f})")
     return lines
 
 

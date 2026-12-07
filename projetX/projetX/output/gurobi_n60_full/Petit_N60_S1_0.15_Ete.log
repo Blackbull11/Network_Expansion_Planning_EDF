@@ -1,0 +1,73 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 00:44:10 2026
+
+Set parameter LogFile to value "output\gurobi_n60_full\Petit_N60_S1_0.15_Ete.log"
+Set parameter BestObjStop to value 76.30725
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  76.30725
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 11520 rows, 7067 columns and 47414 nonzeros (Min)
+Model fingerprint: 0xfe5bdbff
+Model has 830 linear objective coefficients
+Variable types: 4237 continuous, 2830 integer (2830 binary)
+Coefficient statistics:
+  Matrix range     [5e-01, 6e+01]
+  Objective range  [5e-01, 2e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 1802 rows and 75 columns
+Presolve time: 0.07s
+Presolved: 9718 rows, 6992 columns, 42359 nonzeros
+Variable types: 4217 continuous, 2775 integer (2775 binary)
+
+Root relaxation: objective 6.725150e+01, 4722 iterations, 0.23 seconds (0.28 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   67.25150    0  128          -   67.25150      -     -    0s
+     0     0   67.25150    0  192          -   67.25150      -     -    0s
+     0     0   67.25150    0  320          -   67.25150      -     -    0s
+     0     0   67.30583    0  330          -   67.30583      -     -    0s
+     0     0   67.30583    0  330          -   67.30583      -     -    0s
+     0     0   67.32854    0  331          -   67.32854      -     -    1s
+     0     0   67.33583    0  331          -   67.33583      -     -    1s
+     0     0   67.33597    0  331          -   67.33597      -     -    1s
+     0     0   67.33597    0  331          -   67.33597      -     -    1s
+     0     0   67.33597    0  331          -   67.33597      -     -    1s
+     0     2   67.34082    0  331          -   67.34082      -     -    2s
+H   49    52                      76.8353000   67.44679  12.2%   606    4s
+    51    54   68.43265   11  359   76.83530   67.44679  12.2%   593    5s
+H   77    61                      76.3173000   67.51260  11.5%   517    5s
+   259   161   71.94024   23  281   76.31730   68.13866  10.7%   403   10s
+   698   391   73.54071   16  204   76.31730   69.18565  9.34%   269   15s
+  1242   563   71.94392   25  370   76.31730   70.36513  7.80%   234   20s
+  1628   641     cutoff   22        76.31730   71.06946  6.88%   232   25s
+  1913   690   73.43523   13  306   76.31730   71.34200  6.52%   228   30s
+H 2127   707                      76.3072000   71.53924  6.25%   224   32s
+
+Cutting planes:
+  Gomory: 1
+  Lift-and-project: 5
+  MIR: 1
+  Flow cover: 3
+  Zero half: 1
+  Network: 3
+
+Explored 2200 nodes (498208 simplex iterations) in 32.26 seconds (27.14 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 3: 76.3072 76.3173 76.8353 
+
+Optimization achieved user objective limit
+Best objective 7.630720000000e+01, best bound 7.158760007115e+01, gap 6.1850%

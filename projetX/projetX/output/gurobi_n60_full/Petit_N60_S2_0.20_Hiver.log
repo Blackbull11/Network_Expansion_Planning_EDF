@@ -1,0 +1,66 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 00:48:40 2026
+
+Set parameter LogFile to value "output\gurobi_n60_full\Petit_N60_S2_0.20_Hiver.log"
+Set parameter BestObjStop to value 101.41885
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  101.41885
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 24708 rows, 14604 columns and 121014 nonzeros (Min)
+Model fingerprint: 0x020418d6
+Model has 1992 linear objective coefficients
+Variable types: 7764 continuous, 6840 integer (6840 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 6e+01]
+  Objective range  [6e-01, 3e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 4920 rows and 584 columns
+Presolve time: 0.17s
+Presolved: 19788 rows, 14020 columns, 105902 nonzeros
+Variable types: 7562 continuous, 6458 integer (6458 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.003955e+02, 9001 iterations, 0.98 seconds (0.87 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  100.39550    0  108          -  100.39550      -     -    1s
+H    0     0                     110.7272000  100.39550  9.33%     -    1s
+     0     0  100.39550    0   72  110.72720  100.39550  9.33%     -    1s
+     0     0  100.44296    0  180  110.72720  100.44296  9.29%     -    2s
+     0     0  100.44296    0  108  110.72720  100.44296  9.29%     -    2s
+     0     0  100.49049    0  108  110.72720  100.49049  9.24%     -    2s
+     0     0  100.49049    0  108  110.72720  100.49049  9.24%     -    2s
+H    0     2                     107.7448000  100.49049  6.73%     -    3s
+     0     2  100.49049    0  108  107.74480  100.49049  6.73%     -    3s
+H    7    12                     104.4395000  100.49049  3.78%   266    3s
+    43    29  103.37930    6  303  104.43950  100.57984  3.70%   244    5s
+H   44    29                     101.4188000  100.57984  0.83%   238    5s
+
+Cutting planes:
+  Lift-and-project: 3
+
+Explored 48 nodes (25204 simplex iterations) in 5.13 seconds (4.54 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 4: 101.419 104.44 107.745 110.727 
+
+Optimization achieved user objective limit
+Best objective 1.014188000000e+02, best bound 1.005798360731e+02, gap 0.8272%

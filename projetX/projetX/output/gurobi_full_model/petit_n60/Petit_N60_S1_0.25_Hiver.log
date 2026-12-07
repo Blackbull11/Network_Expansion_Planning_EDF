@@ -1,0 +1,62 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 10:39:18 2026
+
+Set parameter LogFile to value "output\gurobi_full_model\petit_n60\Petit_N60_S1_0.25_Hiver.log"
+Set parameter BestObjStop to value 8.5223750000000010e+01
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  8.5223750000000010e+01
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 17242 rows, 10639 columns and 86712 nonzeros (Min)
+Model fingerprint: 0x7606878e
+Model has 996 linear objective coefficients
+Variable types: 7201 continuous, 3438 integer (3438 binary)
+Coefficient statistics:
+  Matrix range     [5e-01, 5e+02]
+  Objective range  [5e-01, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 5e+02]
+
+Presolve removed 2205 rows and 115 columns
+Presolve time: 0.20s
+Presolved: 15037 rows, 10524 columns, 80338 nonzeros
+Variable types: 7165 continuous, 3359 integer (3359 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 7.957118e+01, 7639 iterations, 1.18 seconds (0.66 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   79.57118    0  290          -   79.57118      -     -    1s
+H    0     0                      85.5568000   79.57118  7.00%     -    1s
+     0     0   79.71062    0  275   85.55680   79.71062  6.83%     -    2s
+     0     0   79.71062    0  392   85.55680   79.71062  6.83%     -    2s
+     0     0   79.83631    0  386   85.55680   79.83631  6.69%     -    3s
+H    0     0                      85.2237000   79.83631  6.32%     -    3s
+
+Cutting planes:
+  Gomory: 4
+  MIR: 18
+  Flow cover: 1
+
+Explored 1 nodes (10542 simplex iterations) in 3.57 seconds (2.11 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 2: 85.2237 85.5568 
+
+Optimization achieved user objective limit
+Best objective 8.522370000000e+01, best bound 7.983630595238e+01, gap 6.3215%

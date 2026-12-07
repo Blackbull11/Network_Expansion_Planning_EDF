@@ -1,0 +1,53 @@
+
+Gurobi 14.0.0 (win64) logging started Mon Dec  7 00:48:50 2026
+
+Set parameter LogFile to value "output\gurobi_n60_full\Petit_N60_S1_0.20_Ete.log"
+Set parameter BestObjStop to value 68.72145
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows 11.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 226V, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 8 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  1200
+BestObjStop  68.72145
+LogToConsole  0
+Threads  4
+
+Academic license 2890284 - for non-commercial use only - registered to jo___@polytechnique.edu
+Optimize a model with 16467 rows, 10208 columns and 76441 nonzeros (Min)
+Model fingerprint: 0x3e0c6281
+Model has 1169 linear objective coefficients
+Variable types: 6197 continuous, 4011 integer (4011 binary)
+Coefficient statistics:
+  Matrix range     [9e-01, 6e+01]
+  Objective range  [9e-01, 2e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 2606 rows and 147 columns
+Presolve time: 0.10s
+Presolved: 13861 rows, 10061 columns, 68905 nonzeros
+Variable types: 6155 continuous, 3906 integer (3906 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root relaxation: objective 6.872140e+01, 5186 iterations, 0.41 seconds (0.33 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      68.7214000   68.72140  0.00%     -    0s
+     0     0   68.72140    0   57   68.72140   68.72140  0.00%     -    0s
+
+Explored 1 nodes (5186 simplex iterations) in 0.54 seconds (0.57 work units)
+Thread count was 4 (of 8 available processors)
+
+Solution count 1: 68.7214 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.872140000000e+01, best bound 6.872140000000e+01, gap 0.0000%

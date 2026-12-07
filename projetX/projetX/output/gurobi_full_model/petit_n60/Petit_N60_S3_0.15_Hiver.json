@@ -1,0 +1,129 @@
+{
+ "instance": "Petit_N60_S3_0.15_Hiver",
+ "n_nodes": 60,
+ "n_edges": 166,
+ "n_sources": 3,
+ "time_dp": 0.0877083000013954,
+ "full_model": true,
+ "n_loads": 9,
+ "n_feeders": 18,
+ "n_vars": 19352,
+ "n_cons": 34955,
+ "time_build": 0.5245668888092041,
+ "time_limit": 1200.0,
+ "J_warm": null,
+ "time_warm": null,
+ "feasible": true,
+ "J_verify": 100.2944,
+ "dp_bound": 100.2944,
+ "status": "OPTIMAL_BY_DP",
+ "time_solve": 4.254536867141724,
+ "obj": 100.29439999999997,
+ "bound": 100.2944,
+ "gap": 0.0,
+ "errors": [],
+ "violations": {
+  "L": [
+   0,
+   4
+  ],
+  "P": [
+   0,
+   4
+  ],
+  "source": [
+   0,
+   3
+  ],
+  "n": [
+   0,
+   3
+  ]
+ },
+ "trees": {
+  "0": [
+   [
+    0,
+    50
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    5,
+    50
+   ]
+  ],
+  "1": [
+   [
+    1,
+    29
+   ],
+   [
+    1,
+    48
+   ],
+   [
+    3,
+    48
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    4,
+    47
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    7,
+    48
+   ],
+   [
+    8,
+    52
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    17,
+    29
+   ],
+   [
+    17,
+    41
+   ],
+   [
+    41,
+    52
+   ]
+  ],
+  "2": [
+   [
+    2,
+    9
+   ]
+  ]
+ },
+ "feasible_full": true,
+ "violations_full": {
+  "ligne": [
+   0,
+   4
+  ],
+  "PL": [
+   0,
+   4
+  ]
+ },
+ "P_line_max": 3,
+ "PL_max": 112.4941,
+ "PL_abs_max": 112.4941
+}
