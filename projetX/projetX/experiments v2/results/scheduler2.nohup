@@ -1,0 +1,11 @@
+[11:39:06] ordonnanceur : 4 campagnes en attente, capacité 16 cœurs
+[11:39:06] lance E6_cp_strong (3 cœurs) ; occupés 6/16
+[11:39:06] lance E6_cp_strong_bl (4 cœurs) ; occupés 10/16
+[11:39:06] lance E4c (2 cœurs) ; occupés 12/16
+[11:39:06] externes ['E4_panel'] ; en cours ['E6_cp_strong', 'E6_cp_strong_bl', 'E4c'] ; en attente 1
+[11:47:36] externes [] ; en cours ['E6_cp_strong', 'E6_cp_strong_bl', 'E4c'] ; en attente 1
+[12:29:06] fin E6_cp_strong (code 0)
+[12:29:06] externes [] ; en cours ['E6_cp_strong_bl', 'E4c'] ; en attente 1
+[12:38:06] fin E6_cp_strong_bl (code 0)
+[12:38:06] lance E10 (13 cœurs) ; occupés 15/16
+[12:38:06] externes [] ; en cours ['E4c', 'E10'] ; en attente 0

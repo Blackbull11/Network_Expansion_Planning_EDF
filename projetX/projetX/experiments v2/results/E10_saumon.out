@@ -1,0 +1,33 @@
+=== E10 [saumon] : 12 instances non résolues
+workers = 4 (saumon, x86_64, Python 3.14.3)
+[11:04:57] start attack Grand_N700_S3_0.20_Ete
+[11:04:57] start attack TrèsGrand_N2000_S18_0.15_Hiver
+[11:04:57] start attack TrèsGrand_N3000_S18_0.15_Hiver
+[11:04:57] start attack TrèsGrand_N3000_S18_0.20_Ete
+[11:35:08] done  attack Grand_N700_S3_0.20_Ete: FEASIBLE J=500.725 LB=445.161 t=1809.2s failures=1
+[11:35:08] start attack TrèsGrand_N4000_S18_0.15_Hiver
+[11:35:14] done  attack TrèsGrand_N2000_S18_0.15_Hiver: FEASIBLE J=1890.516 LB=1761.378 t=1815.7s failures=2
+[11:35:15] start attack TrèsGrand_N4000_S18_0.25_Ete
+[11:35:34] done  attack TrèsGrand_N3000_S18_0.20_Ete: PARTIAL J=None LB=2380.739 t=1836.2s failures=3
+[11:35:35] start attack TrèsGrand_N4000_S15_0.15_Ete
+[11:35:40] done  attack TrèsGrand_N3000_S18_0.15_Hiver: PARTIAL J=None LB=2240.515 t=1841.2s failures=4
+[11:35:40] start attack TrèsGrand_N4000_S15_0.25_Ete
+[12:05:45] done  attack TrèsGrand_N4000_S15_0.25_Ete: PARTIAL J=None LB=2711.333 t=1803.7s failures=5
+[12:05:46] start attack TrèsGrand_N2000_S12_0.20_Ete
+=== E10 [saumon] : 12 instances non résolues
+workers = 4 (saumon, x86_64, Python 3.14.3)
+[12:11:53] start attack TrèsGrand_N4000_S18_0.15_Hiver
+[12:11:53] start attack TrèsGrand_N4000_S18_0.25_Ete
+[12:11:53] start attack TrèsGrand_N4000_S15_0.15_Ete
+[12:11:53] start attack TrèsGrand_N2000_S12_0.20_Ete
+[12:42:35] done  attack TrèsGrand_N2000_S12_0.20_Ete: PARTIAL J=None LB=1553.301 t=1840.2s failures=6
+[12:42:35] start attack TrèsGrand_N3000_S12_0.15_Hiver
+[12:47:26] done  attack TrèsGrand_N4000_S18_0.25_Ete: PARTIAL J=None LB=3059.051 t=2130.4s failures=7
+[12:47:27] start attack TrèsGrand_N4000_S12_0.15_Ete
+[12:50:34] done  attack TrèsGrand_N4000_S15_0.15_Ete: PARTIAL J=None LB=2025.292 t=2318.6s failures=8
+[12:50:34] start attack TrèsGrand_N4000_S12_0.25_Ete
+[12:51:23] done  attack TrèsGrand_N4000_S18_0.15_Hiver: KILLED J=None LB=None t=2370.3s failures=9
+[13:12:47] done  attack TrèsGrand_N3000_S12_0.15_Hiver: PARTIAL J=None LB=1825.065 t=1810.4s failures=10
+[13:21:26] done  attack TrèsGrand_N4000_S12_0.15_Ete: PARTIAL J=None LB=1776.299 t=2037.6s failures=11
+[13:25:29] done  attack TrèsGrand_N4000_S12_0.25_Ete: PARTIAL J=None LB=2408.995 t=2093.1s failures=12
+=== fin

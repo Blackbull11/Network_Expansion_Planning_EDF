@@ -1,0 +1,54 @@
+check,instance,expected,got,note,result
+1_optimum,Petit_N60_S1_0.15_Ete,76.3072,76.3072,status 2 0.8s,PASS
+3_bound,Petit_N60_S1_0.15_Ete,<= 76.3072,71.2839,,PASS
+1_optimum,Petit_N60_S1_0.15_Hiver,69.5966,69.5966,status 2 0.2s,PASS
+3_bound,Petit_N60_S1_0.15_Hiver,<= 69.5966,66.4679,,PASS
+1_optimum,Petit_N60_S1_0.20_Ete,68.7214,68.7214,status 2 0.0s,PASS
+3_bound,Petit_N60_S1_0.20_Ete,<= 68.7214,68.7214,,PASS
+1_optimum,Petit_N60_S1_0.20_Hiver,73.6196,73.6196,status 2 0.1s,PASS
+3_bound,Petit_N60_S1_0.20_Hiver,<= 73.6196,71.5715,,PASS
+1_optimum,Petit_N60_S1_0.25_Ete,91.9443,91.9443,status 2 0.8s,PASS
+3_bound,Petit_N60_S1_0.25_Ete,<= 91.9443,88.1453,,PASS
+1_optimum,Petit_N60_S1_0.25_Hiver,85.2237,85.2237,status 2 1.4s,PASS
+3_bound,Petit_N60_S1_0.25_Hiver,<= 85.2237,80.1656,,PASS
+1_optimum,Petit_N60_S2_0.15_Ete,91.1904,91.1904,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.15_Ete,<= 91.1904,91.1904,,PASS
+1_optimum,Petit_N60_S2_0.15_Hiver,95.7917,95.7917,status 2 0.3s,PASS
+3_bound,Petit_N60_S2_0.15_Hiver,<= 95.7917,88.7083,,PASS
+1_optimum,Petit_N60_S2_0.20_Ete,88.1263,88.1263,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.20_Ete,<= 88.1263,86.7465,,PASS
+1_optimum,Petit_N60_S2_0.20_Hiver,101.4188,101.4188,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.20_Hiver,<= 101.4188,100.5289,,PASS
+1_optimum,Petit_N60_S2_0.25_Ete,108.6486,108.6486,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.25_Ete,<= 108.6486,108.1835,,PASS
+1_optimum,Petit_N60_S2_0.25_Hiver,136.6732,136.6732,status 2 0.6s,PASS
+3_bound,Petit_N60_S2_0.25_Hiver,<= 136.6732,130.1281,,PASS
+1_optimum,Petit_N60_S3_0.15_Ete,70.5051,70.5051,status 2 0.0s,PASS
+3_bound,Petit_N60_S3_0.15_Ete,<= 70.5051,70.5051,,PASS
+1_optimum,Petit_N60_S3_0.15_Hiver,100.2944,100.2944,status 2 0.0s,PASS
+3_bound,Petit_N60_S3_0.15_Hiver,<= 100.2944,100.2944,,PASS
+1_optimum,Petit_N60_S3_0.20_Ete,138.8364,138.8364,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.20_Ete,<= 138.8364,138.6126,,PASS
+1_optimum,Petit_N60_S3_0.20_Hiver,128.2682,128.2682,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.20_Hiver,<= 128.2682,125.7743,,PASS
+1_optimum,Petit_N60_S3_0.25_Ete,136.8759,136.8759,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.25_Ete,<= 136.8759,136.8759,,PASS
+1_optimum,Petit_N60_S3_0.25_Hiver,152.1394,152.1394,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.25_Hiver,<= 152.1394,151.5397,,PASS
+2_reductions,g01,28.49,28.49,status reduced 2 loose 2,PASS
+3_bound,g01,<= 28.4900,28.49,root 27.4078 regional 28.4900,PASS
+2_reductions,g02,73.53,73.53,status reduced 2 loose 2,PASS
+3_bound,g02,<= 73.5300,71.1002,root 71.0665 regional 71.1002,PASS
+2_reductions,g06,21.41,21.41,status reduced 2 loose 2,PASS
+3_bound,g06,<= 21.4100,21.41,root 21.4100 regional 21.4100,PASS
+2_reductions,g07,44.11,44.11,status reduced 2 loose 2,PASS
+3_bound,g07,<= 44.1100,44.11,root 44.1100 regional 44.1100,PASS
+2_reductions,g08,114.19,114.19,status reduced 2 loose 2,PASS
+3_bound,g08,<= 114.1900,114.19,root 106.5604 regional 114.1900,PASS
+2_reductions,g10,131.89,131.89,status reduced 2 loose 2,PASS
+3_bound,g10,<= 131.8900,131.89,root 126.6354 regional 131.8900,PASS
+2_reductions,g13,332.35,332.35,status reduced 2 loose 2,PASS
+3_bound,g13,<= 332.3500,330.6643,root 330.3957 regional 330.6643,PASS
+2_reductions,g17,94.71,94.71,status reduced 2 loose 2,PASS
+3_bound,g17,<= 94.7100,94.71,root 91.9680 regional 94.7100,PASS
+4_infeasible,g05,INFEASIBLE,3,loose model,PASS

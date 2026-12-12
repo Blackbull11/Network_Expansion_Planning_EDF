@@ -1,0 +1,56 @@
+[2026-11-17 00:02:47] VALIDATE Petit_N60_S1_0.15_Ete (J* = 76.3072)
+[2026-11-17 00:02:50]   prep    60 nodes, 325 arcs, 1 sources, 8 loads
+[2026-11-17 00:02:57]   entry   29/29 load sets, 2 with at least 2 entries, 7 s
+[2026-11-17 00:02:58]   root    LP 54.51 -> 71.28 with 21 directed, 1 persistence and 1 entry cuts, 6 rounds, 0 s
+[2026-11-17 00:03:01]   lns     construction on 1 source regions: J 76.31, 0 loads unconnected, 1 s
+[2026-11-17 00:03:07]   network J 76.31 (0 loads unconnected), 1/6 region moves improved, stop: converged, 10 s
+[2026-11-17 00:03:11]   dual    one region: MILP bound 76.31 (0 not solved), 1 s
+[2026-11-17 00:03:12]   bound   root 71.28, regions at LP duals 76.31, after 0 bundle iterations 76.31 (1 regions), 5 s
+[2026-11-17 00:03:12]   PASS: J 76.31 (+0.00%), bounds root 71.28, regions 76.31 -> 76.31
+[2026-11-17 00:03:12] VALIDATE Petit_N60_S2_0.25_Hiver (J* = 136.6732)
+[2026-11-17 00:03:12]   prep    60 nodes, 320 arcs, 2 sources, 15 loads
+[2026-11-17 00:03:20]   entry   74/74 load sets, 42 with at least 2 entries, 8 s
+[2026-11-17 00:03:20]   root    LP 120.64 -> 135.63 with 14 directed, 15 persistence and 11 entry cuts, 4 rounds, 0 s
+[2026-11-17 00:03:23]   lns     construction on 1 source regions: J 136.67, 0 loads unconnected, 0 s
+[2026-11-17 00:03:23]   network J 136.67 (0 loads unconnected), 1/5 region moves improved, stop: converged, 3 s
+[2026-11-17 00:03:25]   dual    one region: MILP bound 136.67 (0 not solved), 0 s
+[2026-11-17 00:03:26]   bound   root 135.63, regions at LP duals 136.67, after 0 bundle iterations 136.67 (1 regions), 2 s
+[2026-11-17 00:03:26]   PASS: J 136.67 (+0.00%), bounds root 135.63, regions 136.67 -> 136.67
+[2026-11-17 00:03:26] VALIDATE Petit_N90_S3_0.25_Hiver (J* = 180.0914)
+[2026-11-17 00:03:26]   prep    90 nodes, 475 arcs, 3 sources, 22 loads
+[2026-11-17 00:03:42]   entry   150/150 load sets, 85 with at least 2 entries, 16 s
+[2026-11-17 00:03:43]   root    LP 153.34 -> 173.66 with 29 directed, 46 persistence and 13 entry cuts, 7 rounds, 1 s
+[2026-11-17 00:03:47]   lns     construction on 1 source regions: J 180.09, 0 loads unconnected, 2 s
+[2026-11-17 00:04:13]   network J 180.09 (0 loads unconnected), 1/13 region moves improved, stop: converged, 30 s
+[2026-11-17 00:04:19]   dual    one region: MILP bound 180.09 (0 not solved), 3 s
+[2026-11-17 00:04:19]   bound   root 173.66, regions at LP duals 180.09, after 0 bundle iterations 180.09 (1 regions), 6 s
+[2026-11-17 00:04:19]   PASS: J 180.09 (+0.00%), bounds root 173.66, regions 180.09 -> 180.09
+[2026-11-17 00:04:19] VALIDATE Petit_N90_S1_0.25_Hiver (J* = 101.4962)
+[2026-11-17 00:04:19]   prep    90 nodes, 503 arcs, 1 sources, 22 loads
+[2026-11-17 00:04:29]   entry   145/145 load sets, 84 with at least 2 entries, 10 s
+[2026-11-17 00:04:30]   root    LP 88.92 -> 95.79 with 24 directed, 27 persistence and 7 entry cuts, 5 rounds, 1 s
+[2026-11-17 00:04:35]   lns     construction on 1 source regions: J 101.50, 0 loads unconnected, 3 s
+[2026-11-17 00:05:07]   network J 101.50 (0 loads unconnected), 1/12 region moves improved, stop: converged, 37 s
+[2026-11-17 00:05:13]   dual    one region: MILP bound 101.50 (0 not solved), 3 s
+[2026-11-17 00:05:14]   bound   root 95.79, regions at LP duals 101.50, after 0 bundle iterations 101.50 (1 regions), 6 s
+[2026-11-17 00:05:14]   PASS: J 101.50 (+0.00%), bounds root 95.79, regions 101.50 -> 101.50
+[2026-11-17 00:05:14] VALIDATE Moyen_N150_S6_0.25_Ete (J* = 338.4263)
+[2026-11-17 00:05:14]   prep    150 nodes, 770 arcs, 6 sources, 38 loads
+[2026-11-17 00:05:38]   entry   297/340 load sets, 189 with at least 2 entries, 25 s
+[2026-11-17 00:05:41]   root    LP 279.48 -> 327.22 with 39 directed, 61 persistence and 53 entry cuts, 8 rounds, 2 s
+[2026-11-17 00:05:48]   lns     construction on 1 source regions: J 338.43, 0 loads unconnected, 5 s
+[2026-11-17 00:06:39]   network J 338.43 (0 loads unconnected), 1/24 region moves improved, stop: converged, 58 s
+[2026-11-17 00:06:44]   dual    one region: MILP bound 338.43 (0 not solved), 3 s
+[2026-11-17 00:06:44]   bound   root 327.22, regions at LP duals 338.43, after 0 bundle iterations 338.43 (1 regions), 5 s
+[2026-11-17 00:06:44]   PASS: J 338.43 (+0.00%), bounds root 327.22, regions 338.43 -> 338.43
+[2026-11-17 00:06:44] VALIDATE Moyen_N150_S2_0.15_Hiver (J* = 161.9089)
+[2026-11-17 00:06:44]   prep    150 nodes, 814 arcs, 2 sources, 22 loads
+[2026-11-17 00:07:03]   entry   158/158 load sets, 75 with at least 2 entries, 19 s
+[2026-11-17 00:07:06]   root    LP 130.35 -> 153.41 with 65 directed, 38 persistence and 13 entry cuts, 10 rounds, 2 s
+[2026-11-17 00:07:59]   lns     construction on 1 source regions: J 161.91, 0 loads unconnected, 51 s
+[2026-11-17 00:09:01]   lns     113 s: J 161.91, 0 unconnected, k 20, 1/4 moves improved, 3/22 seeds settled
+[2026-11-17 00:09:01]   network J 161.91 (0 loads unconnected), 1/4 region moves improved, stop: time, 116 s
+[2026-11-17 01:51:55]   dual    one region: MILP bound 159.60 (1 not solved), 6171 s
+[2026-11-17 01:51:55]   bound   root 153.41, regions at LP duals 159.60, after 0 bundle iterations 159.60 (1 regions), 6174 s
+[2026-11-17 01:51:55]   PASS: J 161.91 (+0.00%), bounds root 153.41, regions 159.60 -> 159.60
+[2026-11-17 01:51:55] VALIDATE Moyen_N200_S4_0.25_Ete (J* = 407.2314)

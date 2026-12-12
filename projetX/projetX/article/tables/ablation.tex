@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Ablation on the 8-instance frontier panel (5 Medium, 2 Large, 1 Very large; 300\,s, 3 threads).}
+\label{tab:ablation}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & Opt. & Full sol. & LB (\%) & Gap (\%) & Time (s) \\
+\midrule
+P1 alone & 2 & 7 & 98.8 & 1.2 & 300.8 \\
++ front cuts & 2 & 7 & 97.5 & 3.5 & 301.2 \\
++ front cuts + start & 1 & 7 & 97.3 & 2.7 & 300.1 \\
++ front and back cuts & 4 & 7 & 100.0 & 0.0 & 187.4 \\
++ F+B cuts + start + LNS loop & 4 & 7 & 100.0 & 0.0 & 208.8 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize LB: final bound in \% of the best known solution; Gap: own final gap (medians).}
+\end{table}

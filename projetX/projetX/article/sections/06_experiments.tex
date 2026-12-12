@@ -1,0 +1,131 @@
+\section{Computational study}\label{sec:experiments}
+
+\subsection{Benchmark and setup}
+The 216 instances (\cref{tab:instances}) were generated synthetically by EDF R\&D with a confidential generator;
+the instances themselves are public. They come in four size classes, three prosumer shares (15, 20 and 25\% of
+the nodes) and two seasons: in summer producers inject ($D_v<0$), in winter they are idle ($D_v=0$). All have
+$\Pmax=8$\,MW, $\Lmax=50$\,km, $n_s=8$, $K_s=70$\,MW and $PD=\PDmax$\,MW$\cdot$km. Earlier checks had moved 26
+instances, proved infeasible, out of the main set of \NbMain.
+
+\input{tables/instances}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\columnwidth]{figures/example.pdf}
+\caption{Optimal network of a small instance (\ExampleLoads prosumers, 2 sources, $J=\ExampleJ$\,km). Squares:
+sources; dots: prosumers (size $\propto|D_v|$, white if $D_v=0$); each colour is a feeder; grey: candidate
+lines.}\label{fig:example}
+\end{figure}
+
+All runs used one laptop (Intel Core Ultra X7 358H, 16 hybrid cores, 31\,GB of RAM, \todo{operating system},
+\todo{Python version}) and Gurobi~13.0.3 with default parameters, except the relative gap tolerance set to
+$10^{-6}$ so that ``optimal'' means proved, and \texttt{MIPFocus}=2 in the extension phase. Each instance runs
+in its own process. Up to 4 or 5 campaigns of 3 or 4 threads each shared the 16 cores, so all times are
+wall-clock times under load: comparable with each other, slightly longer than on a dedicated machine. A run
+interrupted by a standby of the machine was restarted and never recorded. Time limits are given with each
+result. Every network reported was accepted by an independent checker of conditions (i)--(iv).
+
+\subsection{Formulations}
+\Cref{tab:formulations} and \cref{fig:profile} run both models on the instances by increasing size, until 5
+time limits. \PC proves optimality on \FormCompactProved instances against \FormNaiveProved for \PO, up to
+\FormCompactLargest prosumers instead of \FormNaiveLargest, with a median proof time of \FormCompactTime\,s
+against \FormNaiveTime\,s. Starting either model from the Voronoi network changes neither the number of proofs
+nor the times (median ratio 1.05 for \PC): Gurobi finds good networks within seconds on its own, and a start
+does not raise the bound, which is what is missing. \PC stalls on instances with 2 sources and 30 to 38
+prosumers, where each source serves a large ball whose split into feeders is combinatorial; instances of the
+same size with 4 or 6 sources are solved in seconds.
+
+\input{tables/formulations}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/profile.pdf}
+\caption{Instances proved optimal over time (900\,s, 3 threads), with and without a Voronoi start.}
+\label{fig:profile}
+\end{figure}
+
+\subsection{Lower bounds}
+\Cref{tab:bounds} measures root bounds against proved optima. The LP of \PC alone is weak, around 56\%. Front
+directed cuts lift it to \RootMFront\% on medium instances, and front and back cuts to \RootMStrong\% in a
+median time of 1\,s. Back cuts matter because the front side of a minimum cut is often a large set whose
+entering arcs a fractional solution covers cheaply, whereas the back side encloses the prosumer tightly. The
+nodal Lagrangian bound (LR1) stays below the LP of \PC on all \NbMain instances, as predicted. Column generation
+over feeders reaches 100\% of the best known network on a medium instance when it converges, but on the
+frontier panel it converges on only 2 of 7 instances within 300\,s; optimising the same Lagrangian dual by
+subgradient yields unusable bounds.
+
+\input{tables/bounds}
+
+\subsection{Ablation and negative results}\label{sec:ablation}
+\Cref{tab:ablation} enriches \PC step by step on a panel of 8 hard instances. Front cuts and a heuristic start
+change nothing; the final bound even decreases slightly. Front and back cuts double the number of proofs (4
+instead of 2) and bring the median time from 300 to 187\,s. The LNS thread injected 6 improving networks; it
+improves the solutions on the largest instances but not the bound, hence not the proofs. Several other
+components did not pay off:
+\input{tables/ablation}
+
+\begin{itemize}
+\item \emph{Starting networks.} Without any start, Gurobi has a first network after 1.8\,s and is within 1\% of
+the best known one after 4.9\,s (median); the best start brings these to 0.8 and 3.4\,s. A start only matters on
+the largest panel instances, where it yields a complete network on 7 of 8 instances instead of 5.
+\item \emph{Topological clustering.} Merge-tree and ToMATo groupings are not better than classical vehicle
+routing heuristics (\cref{tab:heur}): they group prosumers by proximity, regardless of their power.
+\item \emph{Symmetry breaking in \PO.} Indexing feeders by their head nearly doubles the proofs on 12 small
+instances (7 instead of 4, \cref{tab:sym}), but remains far behind \PC.
+\item \emph{Branching.} A textbook branch-and-bound on the LP of \PC proves 1 of 12 small instances in 300\,s,
+Gurobi's branch-and-cut on the same model 12 in 1 to 11\,s: with a 56\% root bound almost nothing is pruned.
+A branch-and-price over feeder columns proves 11 of the 12, but spends 99\% of its time pricing and does not
+converge at the root beyond about 40 prosumers.
+\item \emph{Service-area decomposition.} On the panel, solving the areas separately gives a complete network on
+5 of 8 instances only, with a median gap of 5\%; re-optimising globally from their union gives 7 of 8, with a
+median gap of 0\% (\cref{tab:decomp}).
+\end{itemize}
+
+\subsection{Overall results}
+\Cref{tab:final} and \cref{fig:status} give the status of the \NbMain instances after \cref{alg:main}, then
+after the 30-minute extension on unsolved instances (\ExtAttacked of the \ExtTargets candidates attacked so
+far: \ExtAttM medium, \ExtAttL large, \ExtAttXL very large). All small instances are proved optimal (median
+9\,s). On medium instances, the extension adds \ExtProvedM proofs, for \OptM in total; the others are within
+2.3\%. On large instances, a complete certified network is found on \FullL of the \CandL instances not proved
+infeasible, and the median certified gap falls from \PipeGapL\% to \GapL\%, with a first optimality proof. On
+very large instances, two networks are complete; the others are partial networks without any violation that
+serve about 97\% of the prosumers.
+
+\input{tables/final}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/status.pdf}
+\caption{Status of the \NbMain instances per class, after the pipeline and after the extension.}
+\label{fig:status}
+\end{figure}
+
+\subsection{Power--distance budget}\label{sec:pd}
+\Cref{tab:pd} checks the power--distance budget of the reference model on the best complete networks. With the
+surrogate $\sum_v D_v\delta_v^\kappa$, no small network and \PDsurrM of \PDsolM medium networks exceed
+$PD=\PDmax$\,MW$\cdot$km; \PDoptOK of the \PDoptAll proved optima respect it and therefore remain optimal when
+the budget is added to (i)--(iv). The flow-based product $\sum_e|f_e|L_e$ along the feeder, closer to the
+voltage drop, is larger since tree paths are longer than shortest paths, and is exceeded more often, always by
+long feeders. In \PC this product fits as a third downstream flow $h_a\ge L_a|p_a|+h(\dout(j))$ bounded by $PD$
+on head arcs, a natural extension that we leave for future work.
+
+\input{tables/pd}
+
+\subsection{What remains hard}
+\Cref{fig:gaps} plots the certified gap of the \NbUnsolved instances still unsolved against the number of
+prosumers per source. Three regimes appear. (a)~Medium instances with 2 or 4 sources and 38 to 62 prosumers:
+the networks are stable across all methods and almost surely optimal, but the bound stalls around 97\% at the
+root, as branching must split 20 to 30 prosumers of a source among its feeders, a hidden bin-packing problem.
+(b)~Large instances: gaps grow when the number of sources decreases; 6 of the 7 instances without complete
+network have 3 sources, and the 3 winter ones are almost saturated (demand 85 to 99\% of the bound
+\eqref{eq:n1b}): they may be infeasible without any local certificate. (c)~Very large instances: the global root is not finished within
+the time limit; the available bound, the LP with cuts, is near 64\% of $J$, so the 34 to 38\% gaps measure the
+bound more than the networks.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/gaps.pdf}
+\caption{Certified gap of the unsolved instances with a complete network, versus prosumers per source
+(partial networks have no gap).}
+\label{fig:gaps}
+\end{figure}

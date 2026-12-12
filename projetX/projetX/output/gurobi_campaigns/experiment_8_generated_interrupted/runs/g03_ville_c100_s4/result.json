@@ -1,0 +1,8 @@
+{
+ "instance": "g03_ville_c100_s4",
+ "block": "generated",
+ "n_loads": 100,
+ "status": "ERROR",
+ "error": "exit code 1073807364",
+ "time_total": 493.21212339401245
+}

@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Infeasibility certificates, each level run alone on the 216 instances.}
+\label{tab:screen}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Level & Refuted & Known & New & Undecided & Mean t (s) \\
+\midrule
+N1 aggregate power & 7 & 7 & 0 & 0 & 0.000 \\
+N1b aggregate, feeders $\le$ degree & 17 & 9 & 8 & 0 & 0.000 \\
+N2 reach ($L$) & 19 & 19 & 0 & 0 & 0.035 \\
+N3 transport LP & 26 & 26 & 0 & 0 & 0.008 \\
+N3i integer assignment & 26 & 26 & 0 & 0 & 0.006 \\
+N3b node-capacitated flow & 17 & 9 & 8 & 108 & 0.077 \\
+N4 feeder bin packing & 21 & 21 & 0 & 9 & 11.639 \\
+N5 LP of (P1) & 34 & 26 & 8 & 0 & 1.428 \\
+\bottomrule
+\end{tabular}}
+\end{table}

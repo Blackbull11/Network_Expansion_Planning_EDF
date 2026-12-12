@@ -1,0 +1,111 @@
+[2026-11-09 15:26:03] ========================================================================================
+[2026-11-09 15:26:03] CAMPAIGN START: 176 instances in order (generated, Moyen, Grand, TrèsGrand), 6 arms of 2 threads, 1200 s race limit. Stop after 5 time limits.
+[2026-11-09 15:26:03] Validation passed: 53 checks (validation.csv). Already done and skipped: 0.
+[2026-11-09 15:26:03] LAUNCH  [1/176] g01_ville_c20_s2 (generated, 20 loads)
+[2026-11-09 15:26:05]   prep    37->36 nodes, 68->67 edges, 122 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:07]   starts  4/4 heuristic starts valid in 2.0 s (portfolio): A1=29.66, A2=29.96, A3=29.20, A4=28.98
+[2026-11-09 15:26:08]   bound   root 27.41, regional 28.49, 2 components solved exactly
+[2026-11-09 15:26:08]   race    skipped: optimal by source decomposition (Theorem 3), J = 28.49 km
+[2026-11-09 15:26:09] FINISH  g01_ville_c20_s2: OPTIMAL | J = 28.49 km | bound = 28.49 | rule = source_decomposition | best arm = None | race 0 s, total 0h00m04s
+[2026-11-09 15:26:09] STATUS  1/176 done | 1 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m13s
+[2026-11-09 15:26:09] LAUNCH  [2/176] g06_ville_c20_s3 (generated, 20 loads)
+[2026-11-09 15:26:10]   prep    35->33 nodes, 70->68 edges, 116 arcs, pendant blocks 1 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:12]   starts  4/4 heuristic starts valid in 1.6 s (portfolio): A1=22.55, A2=22.55, A3=21.54, A4=21.54
+[2026-11-09 15:26:12]   bound   LP 20.62 -> root 21.41 (17 directed, 4 feeder cuts), regional 21.41, best start 21.41, arcs eliminated 59, components 1
+[2026-11-09 15:26:14]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 21.41 km
+[2026-11-09 15:26:14] FINISH  g06_ville_c20_s3: OPTIMAL | J = 21.41 km | bound = 21.41 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m04s
+[2026-11-09 15:26:14] STATUS  2/176 done | 2 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m19s
+[2026-11-09 15:26:14] LAUNCH  [3/176] g07_montagne_c20_s2 (generated, 20 loads)
+[2026-11-09 15:26:16]   prep    72->51 nodes, 116->91 edges, 178 arcs, pendant blocks 4 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:17]   starts  4/4 heuristic starts valid in 1.6 s (portfolio): A1=44.64, A2=44.64, A3=44.11, A4=44.11
+[2026-11-09 15:26:18]   bound   LP 37.58 -> root 44.11 (81 directed, 0 feeder cuts), regional 44.11, best start 44.11, arcs eliminated 61, components 1
+[2026-11-09 15:26:19]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 44.11 km
+[2026-11-09 15:26:20] FINISH  g07_montagne_c20_s2: OPTIMAL | J = 44.11 km | bound = 44.11 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m04s
+[2026-11-09 15:26:20] STATUS  3/176 done | 3 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m24s
+[2026-11-09 15:26:20] LAUNCH  [4/176] g12_epars_c20_s2 (generated, 20 loads)
+[2026-11-09 15:26:21]   prep    37->33 nodes, 72->68 edges, 123 arcs, pendant blocks 2 (2 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:23]   starts  4/4 heuristic starts valid in 1.6 s (portfolio): A1=133.55, A2=133.55, A3=133.55, A4=133.55
+[2026-11-09 15:26:23]   bound   LP 124.66 -> root 129.56 (13 directed, 1 feeder cuts), regional 129.56, best start 129.56, arcs eliminated 66, components 1
+[2026-11-09 15:26:25]   race    optimal at 1.3 s by arm_proof, best arm A0, J = 129.56 km
+[2026-11-09 15:26:25] FINISH  g12_epars_c20_s2: OPTIMAL | J = 129.56 km | bound = 129.56 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m03s
+[2026-11-09 15:26:25] STATUS  4/176 done | 4 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m29s
+[2026-11-09 15:26:25] LAUNCH  [5/176] g17_mixte_c20_s3 (generated, 20 loads)
+[2026-11-09 15:26:27]   prep    38->36 nodes, 78->76 edges, 113 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:28]   starts  4/4 heuristic starts valid in 1.7 s (portfolio): A1=97.51, A2=97.51, A3=97.51, A4=97.51
+[2026-11-09 15:26:29]   bound   LP 91.90 -> root 91.97 (2 directed, 5 feeder cuts), regional 94.71, best start 94.71, arcs eliminated 30, components 1
+[2026-11-09 15:26:30]   race    optimal at 1.3 s by arm_proof, best arm A0, J = 94.71 km
+[2026-11-09 15:26:31] FINISH  g17_mixte_c20_s3: OPTIMAL | J = 94.71 km | bound = 94.71 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m04s
+[2026-11-09 15:26:31] STATUS  5/176 done | 5 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m35s
+[2026-11-09 15:26:31] LAUNCH  [6/176] g02_ville_c50_s3 (generated, 50 loads)
+[2026-11-09 15:26:33]   prep    88->84 nodes, 171->165 edges, 312 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:26:51]   starts  4/4 heuristic starts valid in 18.2 s (portfolio): A1=90.50, A2=90.17, A3=83.92, A4=83.92
+[2026-11-09 15:26:53]   bound   LP 69.49 -> root 71.07 (44 directed, 13 feeder cuts), regional 71.10, best start 74.70, arcs eliminated 13, components 1
+[2026-11-09 15:26:58]   race    optimal at 2.0 s by arm_proof, best arm A0, J = 73.53 km
+[2026-11-09 15:26:59] FINISH  g02_ville_c50_s3: OPTIMAL | J = 73.53 km | bound = 73.53 | rule = arm_proof | best arm = A0 | race 5 s, total 0h00m26s
+[2026-11-09 15:26:59] STATUS  6/176 done | 6 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m03s
+[2026-11-09 15:26:59] LAUNCH  [7/176] g05_ville_c50_s2_desequilibre (generated, 50 loads)
+[2026-11-09 15:27:01]   prep    82->75 nodes, 160->150 edges, 278 arcs, pendant blocks 1 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:27:29]   starts  0/4 heuristic starts valid in 28.6 s (portfolio): 
+[2026-11-09 15:27:31]   bound   LP 78.50 -> root 78.97 (27 directed, 11 feeder cuts), regional 80.04, best start none, arcs eliminated None, components 1
+[2026-11-09 15:27:35]   race    infeasible; check without reductions: confirmed
+[2026-11-09 15:27:36] FINISH  g05_ville_c50_s2_desequilibre: INFEASIBLE | J = none km | bound = 81.07 | rule = infeasible | best arm = None | race 2 s, total 0h00m35s
+[2026-11-09 15:27:36] STATUS  7/176 done | 6 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m40s
+[2026-11-09 15:27:36] LAUNCH  [8/176] g08_montagne_c50_s3 (generated, 50 loads)
+[2026-11-09 15:27:37]   prep    153->107 nodes, 250->192 edges, 374 arcs, pendant blocks 9 (14 loads absorbed), granularity 0.01 km
+[2026-11-09 15:27:51]   starts  4/4 heuristic starts valid in 13.9 s (portfolio): A1=122.45, A2=122.45, A3=120.33, A4=120.33
+[2026-11-09 15:27:53]   bound   LP 74.00 -> root 106.56 (133 directed, 1 feeder cuts), regional 114.19, best start 115.42, arcs eliminated 1, components 1
+[2026-11-09 15:27:56]   race    optimal at 1.3 s by external_bound, best arm A0, J = 114.19 km
+[2026-11-09 15:27:56] FINISH  g08_montagne_c50_s3: OPTIMAL | J = 114.19 km | bound = 114.19 | rule = external_bound | best arm = A0 | race 2 s, total 0h00m19s
+[2026-11-09 15:27:56] STATUS  8/176 done | 7 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m01s
+[2026-11-09 15:27:56] LAUNCH  [9/176] g10_montagne_c50_s5 (generated, 50 loads)
+[2026-11-09 15:27:58]   prep    155->114 nodes, 239->185 edges, 353 arcs, pendant blocks 5 (10 loads absorbed), granularity 0.01 km
+[2026-11-09 15:28:22]   starts  4/4 heuristic starts valid in 23.2 s (portfolio): A1=149.88, A2=149.88, A3=144.13, A4=144.13
+[2026-11-09 15:28:25]   bound   root 126.64, regional 131.89, 4 components solved exactly
+[2026-11-09 15:28:25]   race    skipped: optimal by source decomposition (Theorem 3), J = 131.89 km
+[2026-11-09 15:28:25] FINISH  g10_montagne_c50_s5: OPTIMAL | J = 131.89 km | bound = 131.89 | rule = source_decomposition | best arm = None | race 0 s, total 0h00m27s
+[2026-11-09 15:28:25] STATUS  9/176 done | 8 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m30s
+[2026-11-09 15:28:25] LAUNCH  [10/176] g13_epars_c50_s4 (generated, 50 loads)
+[2026-11-09 15:28:27]   prep    94->85 nodes, 180->170 edges, 313 arcs, pendant blocks 4 (4 loads absorbed), granularity 0.01 km
+[2026-11-09 15:28:38]   starts  4/4 heuristic starts valid in 10.3 s (portfolio): A1=362.71, A2=362.21, A3=341.00, A4=341.00
+[2026-11-09 15:28:39]   bound   LP 308.36 -> root 330.40 (42 directed, 34 feeder cuts), regional 330.66, best start 333.27, arcs eliminated 69, components 1
+[2026-11-09 15:28:41]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 332.35 km
+[2026-11-09 15:28:41] FINISH  g13_epars_c50_s4: OPTIMAL | J = 332.35 km | bound = 332.35 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m13s
+[2026-11-09 15:28:41] STATUS  10/176 done | 9 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m46s
+[2026-11-09 15:28:41] LAUNCH  [11/176] g16_epars_c50_s3 (generated, 50 loads)
+[2026-11-09 15:28:43]   prep    93->83 nodes, 164->151 edges, 282 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.01 km
+[2026-11-09 15:29:10]   starts  0/4 heuristic starts valid in 27.3 s (portfolio): 
+[2026-11-09 15:29:13]   bound   LP 393.98 -> root 405.04 (34 directed, 32 feeder cuts), regional 417.85, best start none, arcs eliminated None, components 1
+[2026-11-09 15:29:27]   race    optimal at 10.0 s by arm_proof, best arm A0, J = 438.42 km
+[2026-11-09 15:29:27] FINISH  g16_epars_c50_s3: OPTIMAL | J = 438.42 km | bound = 438.42 | rule = arm_proof | best arm = A0 | race 14 s, total 0h00m44s
+[2026-11-09 15:29:27] STATUS  11/176 done | 10 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m31s
+[2026-11-09 15:29:27] LAUNCH  [12/176] g18_mixte_c50_s3 (generated, 50 loads)
+[2026-11-09 15:29:28]   prep    88->83 nodes, 166->160 edges, 302 arcs, pendant blocks 2 (1 loads absorbed), granularity 0.01 km
+[2026-11-09 15:29:36]   starts  4/4 heuristic starts valid in 7.3 s (portfolio): A1=289.12, A2=295.91, A3=274.33, A4=274.33
+[2026-11-09 15:29:36]   bound   LP 262.44 -> root 274.33 (100 directed, 23 feeder cuts), regional 274.33, best start 274.33, arcs eliminated 153, components 1
+[2026-11-09 15:29:38]   race    optimal at 1.3 s by arm_proof, best arm A0, J = 274.33 km
+[2026-11-09 15:29:39] FINISH  g18_mixte_c50_s3: OPTIMAL | J = 274.33 km | bound = 274.33 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m10s
+[2026-11-09 15:29:39] STATUS  12/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m43s
+[2026-11-09 15:29:39] LAUNCH  [13/176] g03_ville_c100_s4 (generated, 100 loads)
+[2026-11-09 15:29:41]   prep    164->154 nodes, 326->313 edges, 603 arcs, pendant blocks 1 (1 loads absorbed), granularity 0.01 km
+[2026-11-09 15:30:30]   starts  3/4 heuristic starts valid in 49.2 s (portfolio): A1=137.05, A3=133.66, A4=133.66
+[2026-11-09 15:31:31]   bound   LP 112.81 -> root 116.39 (106 directed, 31 feeder cuts), regional 116.59, best start 125.82, arcs eliminated 0, components 1
+[2026-11-09 15:37:52]   ERROR   no result written for g03_ville_c100_s4 (exit code 1073807364), counted as an error
+[2026-11-09 15:37:52] FINISH  g03_ville_c100_s4: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h08m13s
+[2026-11-09 15:37:52] STATUS  13/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 1 errors | elapsed 0h11m56s
+[2026-11-09 15:37:52] LAUNCH  [14/176] g04_ville_c100_s6 (generated, 100 loads)
+[2026-11-09 15:37:52]   ERROR   no result written for g04_ville_c100_s6 (exit code 3221226091), counted as an error
+[2026-11-09 15:37:52] FINISH  g04_ville_c100_s6: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h00m00s
+[2026-11-09 15:37:52] STATUS  14/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 2 errors | elapsed 0h11m56s
+[2026-11-09 15:37:52] LAUNCH  [15/176] g09_montagne_c100_s4 (generated, 100 loads)
+[2026-11-09 15:37:52]   ERROR   no result written for g09_montagne_c100_s4 (exit code 3221226091), counted as an error
+[2026-11-09 15:37:52] FINISH  g09_montagne_c100_s4: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h00m00s
+[2026-11-09 15:37:52] STATUS  15/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 3 errors | elapsed 0h11m57s
+[2026-11-09 15:37:52] LAUNCH  [16/176] g11_montagne_c100_s8 (generated, 100 loads)
+[2026-11-09 15:37:52]   ERROR   no result written for g11_montagne_c100_s8 (exit code 3221226091), counted as an error
+[2026-11-09 15:37:52] FINISH  g11_montagne_c100_s8: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h00m00s
+[2026-11-09 15:37:52] STATUS  16/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 4 errors | elapsed 0h11m57s
+[2026-11-09 15:37:52] LAUNCH  [17/176] g14_epars_c100_s5 (generated, 100 loads)
+[2026-11-09 15:37:52]   ERROR   no result written for g14_epars_c100_s5 (exit code 3221226091), counted as an error
+[2026-11-09 15:37:52] FINISH  g14_epars_c100_s5: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h00m00s
+[2026-11-09 15:37:52] STATUS  17/176 done | 11 optimal | 1 infeasible | 0/5 time limits | 0 memory stops | 5 errors | elapsed 0h11m57s
+[2026-11-09 15:37:52] LAUNCH  [18/176] g15_epars_c100_s8 (generated, 100 loads)

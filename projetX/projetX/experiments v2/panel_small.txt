@@ -1,0 +1,8 @@
+Moyen_N150_S2_0.15_Ete
+Moyen_N150_S2_0.20_Ete
+Moyen_N150_S2_0.25_Ete
+Moyen_N200_S2_0.25_Hiver
+Moyen_N250_S6_0.25_Hiver
+Grand_N500_S3_0.15_Hiver
+Grand_N600_S6_0.20_Ete
+TrèsGrand_N2000_S12_0.15_Ete

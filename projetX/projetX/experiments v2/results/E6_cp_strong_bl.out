@@ -1,0 +1,21 @@
+=== cp_strong_start_bl: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'cuts': True, 'strong_cuts': True, 'lo': True, 'start': 'best_init', 'backloop': True}, workers=1, stop_after=None
+[11:58:55] start compact_plus Moyen_N150_S2_0.15_Ete
+[11:59:18] done  compact_plus Moyen_N150_S2_0.15_Ete: OPTIMAL J=164.307 LB=164.307 t=21.8s failures=0
+[11:59:35] start compact_plus Moyen_N150_S2_0.20_Ete
+[11:59:57] done  compact_plus Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=21.5s failures=0
+[11:59:58] start compact_plus Moyen_N150_S2_0.25_Ete
+[12:00:31] done  compact_plus Moyen_N150_S2_0.25_Ete: OPTIMAL J=191.144 LB=191.144 t=31.8s failures=0
+[12:01:54] start compact_plus Moyen_N200_S2_0.25_Hiver
+[12:03:52] done  compact_plus Moyen_N200_S2_0.25_Hiver: OPTIMAL J=236.646 LB=236.646 t=117.1s failures=0
+[12:07:33] start compact_plus Moyen_N250_S6_0.25_Hiver
+[12:10:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:10:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:12:35] done  compact_plus Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=450.637 t=300.9s failures=1
+[12:14:20] start compact_plus Grand_N500_S3_0.15_Hiver
+[12:19:21] done  compact_plus Grand_N500_S3_0.15_Hiver: FEASIBLE J=426.001 LB=397.447 t=300.6s failures=2
+[12:20:00] batterie 18 % (secteur) : aucun nouveau lancement
+[12:23:46] start compact_plus Grand_N600_S6_0.20_Ete
+[12:28:49] done  compact_plus Grand_N600_S6_0.20_Ete: FEASIBLE J=614.672 LB=592.69 t=302.1s failures=3
+[12:32:41] start compact_plus TrèsGrand_N2000_S12_0.15_Ete
+[12:37:57] done  compact_plus TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1344.988 t=313.5s failures=4
+=== fin

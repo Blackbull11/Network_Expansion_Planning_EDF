@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planification de réseau EDF · Étude v2</title>
+<style>
+:root {
+  color-scheme: light;
+  --surface-0: #f6f6f4; --surface-1: #ffffff; --surface-2: #f0f0ee; --border: #e2e2de;
+  --text-1: #191919; --text-2: #666666; --text-3: #8a8a8a; --accent: #257de0; --grid: #ececea;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --st-opt: #0aac23; --st-inf: #257de0; --st-pot: #00b894; --st-gap: #fbb315; --st-part: #f18a59; --st-viol: #dc3c3d;
+  --st-none: #9c9c9c; --st-na: #e4e4e0; --code-bg: #f4f4f1; --edge: #d9d9d4; --map-bg: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --surface-2: #222222; --border: #2e2e2e;
+    --text-1: #efefef; --text-2: #9c9c9c; --text-3: #777777; --accent: #338ced; --grid: #262626;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --st-inf: #338ced; --st-pot: #00a888; --st-na: #2c2c2c; --code-bg: #1f1f1f; --edge: #3a3a3a; --map-bg: #191919;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --surface-2: #222222; --border: #2e2e2e;
+  --text-1: #efefef; --text-2: #9c9c9c; --text-3: #777777; --accent: #338ced; --grid: #262626;
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  --st-inf: #338ced; --st-pot: #00a888; --st-na: #2c2c2c; --code-bg: #1f1f1f; --edge: #3a3a3a; --map-bg: #191919;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--surface-0); color: var(--text-1); }
+a { color: var(--accent); }
+code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 12.5px; background: var(--code-bg); padding: 1px 4px; border-radius: 4px; }
+.layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+nav.side { position: sticky; top: 0; height: 100vh; overflow: auto; background: var(--surface-1); border-right: 1px solid var(--border); padding: 20px 14px; }
+nav.side h1 { font-size: 15px; margin: 0 0 2px; line-height: 1.3; }
+nav.side .sub { color: var(--text-2); font-size: 12px; margin-bottom: 18px; }
+nav.side button.nav { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 8px 10px; border-radius: 6px; color: var(--text-1); font: inherit; cursor: pointer; }
+nav.side button.nav:hover { background: var(--surface-2); }
+nav.side button.nav.active { background: var(--surface-2); font-weight: 600; box-shadow: inset 3px 0 0 var(--accent); }
+nav.side .foot { margin-top: 22px; font-size: 12px; color: var(--text-3); }
+nav.side .theme { margin-top: 10px; font: inherit; font-size: 12px; background: var(--surface-2); color: var(--text-1); border: 1px solid var(--border); border-radius: 6px; padding: 5px 8px; cursor: pointer; }
+main { padding: 28px 36px 60px; max-width: 1320px; min-width: 0; }
+.card { min-width: 0; }
+main h2 { font-size: 22px; margin: 0 0 6px; }
+main h3 { font-size: 16px; margin: 26px 0 8px; }
+.lede { color: var(--text-2); max-width: 900px; margin: 0 0 18px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; margin: 14px 0; }
+.card h3 { margin-top: 0; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; }
+.kpi { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.kpi .v { font-size: 28px; font-weight: 650; line-height: 1.1; }
+.kpi .l { color: var(--text-2); font-size: 12.5px; margin-top: 4px; }
+.kpi .s { color: var(--text-3); font-size: 12px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-2); margin: 2px 12px 2px 0; }
+.sw { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.legend { margin: 6px 0 2px; }
+table.t { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+.tw { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; margin: 8px 0; }
+table.t th { position: sticky; top: 0; background: var(--surface-2); text-align: left; font-weight: 600; padding: 7px 9px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+table.t td:first-child { min-width: 190px; }
+table.t td { padding: 6px 9px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+table.t td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.t tr:hover td { background: var(--surface-2); }
+pre.code { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; font: 12.5px/1.5 ui-monospace, "Cascadia Code", Consolas, monospace; margin: 8px 0 0; }
+.algos { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+.tabs button { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-1); cursor: pointer; }
+.tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+ul.concl { margin: 8px 0 0 0; padding-left: 18px; }
+ul.concl li { margin: 4px 0; }
+.q { color: var(--text-2); font-style: italic; margin: 0 0 6px; }
+svg text { fill: var(--text-2); font-size: 11.5px; font-family: inherit; }
+svg .lbl { fill: var(--text-1); }
+svg .grid { stroke: var(--grid); }
+svg .axis { stroke: var(--border); }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-1); border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0,0,0,.14); border-radius: 8px; padding: 8px 10px; font-size: 12px; max-width: 340px; display: none; z-index: 9; }
+#tip b { font-weight: 650; }
+.maps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.mapbox { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+.mapbox select, .ctrl select { font: inherit; padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-1); max-width: 100%; }
+.mapbox canvas { width: 100%; height: 470px; display: block; background: var(--map-bg); border-radius: 6px; margin-top: 8px; }
+.stats { font-size: 12.5px; color: var(--text-2); margin-top: 6px; min-height: 38px; }
+.stats b { color: var(--text-1); }
+.ctrl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 6px 0 10px; }
+details.fiche { background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+details.fiche summary { cursor: pointer; font-weight: 600; }
+.badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 8px; border-radius: 999px; color: #fff; margin-left: 8px; }
+.muted { color: var(--text-3); }
+@media (max-width: 1000px) { .layout { grid-template-columns: 1fr; } nav.side { position: static; height: auto; } .maps { grid-template-columns: 1fr; } .algos { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="layout">
+  <nav class="side">
+    <h1>Planification de réseau EDF</h1>
+    <div class="sub">Étude v2 · méthodes et résultats</div>
+    <button class="nav" data-page="overview">Vue d'ensemble</button>
+    <button class="nav" data-page="method">Méthodologie</button>
+    <button class="nav" data-page="algos">Algorithmes</button>
+    <button class="nav" data-page="exps">Expériences E1 à E10</button>
+    <button class="nav" data-page="maps">Explorateur d'instances</button>
+    <button class="nav" data-page="hard">Instances difficiles</button>
+    <div class="foot" id="gen"></div>
+    <button class="theme" id="theme">Thème : auto</button>
+  </nav>
+  <main id="main"></main>
+</div>
+<div id="tip"></div>
+<script src="data.js?v=20261211185947"></script>
+<script src="content.js?v=20261211185947"></script>
+<script src="app.js?v=20261211185947"></script>
+</body>
+</html>

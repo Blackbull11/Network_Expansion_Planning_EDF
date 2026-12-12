@@ -1,0 +1,858 @@
+% Network Expansion Planning by Steiner Forests with Feeder Budgets
+% IEEE conference format. Compile with pdfLaTeX + BibTeX (Overleaf default).
+% Numbers, tables and figures were generated from the raw results by
+% article/make_assets.py in the project repository (snapshot of 12/12/2026).
+\documentclass[conference,10pt]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,multirow,xcolor,xspace,float}
+\xspaceaddexceptions{\%}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\usepackage[capitalise,nameinlink]{cleveref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% ---------------------------------------------------------------- pseudo-code
+\floatstyle{ruled}
+\newfloat{algorithm}{t}{loa}
+\floatstyle{plain}
+\floatname{algorithm}{Algorithm}
+\crefname{algorithm}{Algorithm}{Algorithms}
+\newcommand{\kw}[1]{\textbf{#1}}
+\newenvironment{algo}{\small\begin{tabbing}\hspace*{1.1em}\=\hspace*{1.1em}\=\hspace*{1.1em}\=\kill}{\end{tabbing}}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\Vs}{V^{s}}
+\newcommand{\Vc}{V^{c}}
+\newcommand{\Vt}{V^{t}}
+\newcommand{\Pmax}{P_{\max}}
+\newcommand{\Lmax}{L^{\mathrm{tree}}_{\max}}
+\newcommand{\din}{\delta^{-}}
+\newcommand{\dout}{\delta^{+}}
+\newcommand{\PO}{\textup{(P0)}\xspace}
+\newcommand{\PC}{\textup{(P1)}\xspace}
+
+% ---------------------------------------------------------------- results quoted in the text
+% (from make_assets.py; update them together with the tables after E10)
+\newcommand{\CandL}{46\xspace}
+\newcommand{\CandM}{50\xspace}
+\newcommand{\CandS}{54\xspace}
+\newcommand{\CandXL}{32\xspace}
+\newcommand{\ExampleFeeders}{5\xspace}
+\newcommand{\ExampleJ}{136.7\xspace}
+\newcommand{\ExampleLoads}{18\xspace}
+\newcommand{\ExampleName}{Petit\_N90\_S2\_0.20\_Hiver\xspace}
+\newcommand{\ExtAttL}{42\xspace}
+\newcommand{\ExtAttM}{16\xspace}
+\newcommand{\ExtAttXL}{0\xspace}
+\newcommand{\ExtAttacked}{58\xspace}
+\newcommand{\ExtProvedL}{1\xspace}
+\newcommand{\ExtProvedM}{10\xspace}
+\newcommand{\ExtTargets}{91\xspace}
+\newcommand{\FormCompactLargest}{38\xspace}
+\newcommand{\FormCompactProved}{74\xspace}
+\newcommand{\FormCompactTime}{4.8\xspace}
+\newcommand{\FormNaiveLargest}{12\xspace}
+\newcommand{\FormNaiveProved}{13\xspace}
+\newcommand{\FormNaiveTime}{229.7\xspace}
+\newcommand{\FullL}{40\xspace}
+\newcommand{\FullM}{50\xspace}
+\newcommand{\FullS}{54\xspace}
+\newcommand{\FullXL}{2\xspace}
+\newcommand{\GapL}{4.0\xspace}
+\newcommand{\GapM}{0.0\xspace}
+\newcommand{\GapS}{0.0\xspace}
+\newcommand{\GapXL}{36.4\xspace}
+\newcommand{\MaxLoads}{1000\xspace}
+\newcommand{\MaxNodes}{4000\xspace}
+\newcommand{\NbInf}{34\xspace}
+\newcommand{\NbInfNew}{8\xspace}
+\newcommand{\NbInst}{216\xspace}
+\newcommand{\NbMain}{190\xspace}
+\newcommand{\NbUnsolved}{83\xspace}
+\newcommand{\OptL}{1\xspace}
+\newcommand{\OptM}{43\xspace}
+\newcommand{\OptS}{54\xspace}
+\newcommand{\OptXL}{0\xspace}
+\newcommand{\PDmax}{200\xspace}
+\newcommand{\PDoptAll}{98\xspace}
+\newcommand{\PDoptOK}{92\xspace}
+\newcommand{\PDsolL}{40\xspace}
+\newcommand{\PDsolM}{50\xspace}
+\newcommand{\PDsolS}{54\xspace}
+\newcommand{\PDsolXL}{2\xspace}
+\newcommand{\PDsurrL}{13\xspace}
+\newcommand{\PDsurrM}{8\xspace}
+\newcommand{\PDsurrS}{0\xspace}
+\newcommand{\PDsurrXL}{0\xspace}
+\newcommand{\PDtreeL}{34\xspace}
+\newcommand{\PDtreeM}{21\xspace}
+\newcommand{\PDtreeS}{4\xspace}
+\newcommand{\PDtreeXL}{2\xspace}
+\newcommand{\PipeGapL}{4.5\xspace}
+\newcommand{\PipeGapM}{0.0\xspace}
+\newcommand{\PipeGapS}{0.0\xspace}
+\newcommand{\PipeGapXL}{36.4\xspace}
+\newcommand{\PipeOptL}{0\xspace}
+\newcommand{\PipeOptM}{33\xspace}
+\newcommand{\PipeOptS}{54\xspace}
+\newcommand{\PipeOptXL}{0\xspace}
+\newcommand{\RootLFront}{79.9\xspace}
+\newcommand{\RootLLP}{43.5\xspace}
+\newcommand{\RootLStrong}{98.7\xspace}
+\newcommand{\RootMFront}{87.7\xspace}
+\newcommand{\RootMLP}{55.5\xspace}
+\newcommand{\RootMStrong}{95.7\xspace}
+\newcommand{\RootSFront}{97.9\xspace}
+\newcommand{\RootSLP}{56.0\xspace}
+\newcommand{\RootSStrong}{97.9\xspace}
+\newcommand{\TotGAP}{42\xspace}
+\newcommand{\TotINF}{8\xspace}
+\newcommand{\TotOPT}{98\xspace}
+\newcommand{\TotPART}{36\xspace}
+\newcommand{\TotPOT}{6\xspace}
+
+\begin{document}
+
+\title{Network Expansion Planning by Steiner Forests\\with Feeder Budgets}
+
+\author{%
+\IEEEauthorblockN{Andrea Signoretti, J.~Ilan Nengsu, Jean-C\^ome Rouvillois}
+\IEEEauthorblockA{\'Ecole Polytechnique, Palaiseau, France}
+\and
+\IEEEauthorblockN{Sandie Balaguer, C\'ecile Rottner}
+\IEEEauthorblockA{EDF R\&D, 7 bd Gaspard Monge\\91120 Palaiseau, France}}
+
+\maketitle
+
+\begin{abstract}
+Planning a medium-voltage distribution network amounts to choosing which candidate lines to build so that every
+prosumer is fed by exactly one substation, through radial feeders whose length and net power stay within
+technical limits, at minimum total line length. We study this problem as a capacitated rooted Steiner forest
+with feeder budgets. We show that deciding feasibility is strongly NP-complete, and we compare the
+feeder-indexed reference formulation with a compact arc formulation that carries the length and the power
+downstream of each arc instead of a feeder index. Strengthened by directed cuts placed on both sides of each
+minimum cut (front and back cuts), the compact root bound rises from about \RootMLP\% to \RootMStrong\% of the
+optimum on medium instances. A solver combining a degree-aware infeasibility screen, a portfolio of
+constructive heuristics, large neighbourhood search and a branch-and-cut exchanging solutions through callbacks
+handles all \NbMain instances of a public benchmark of up to \MaxNodes nodes and \MaxLoads prosumers: it proves
+\NbInf of the \NbInst instances infeasible (\NbInfNew more than previously known), proves optimality on
+\OptS of \CandS small and \OptM of \CandM medium instances, and elsewhere returns either a complete network with a
+certified gap or, on \TotPART large and very large instances, a partial network that respects every budget but
+leaves some prosumers unserved. We also
+report what does not help, and how the networks behave with respect to a power--distance budget that the
+model leaves out.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Distribution network planning, Steiner forest, mixed-integer programming, branch-and-cut, valid inequalities,
+large neighbourhood search.
+\end{IEEEkeywords}
+
+\section{Introduction}\label{sec:intro}
+
+Distribution system operators extend their medium-voltage networks to connect new consumers and, increasingly,
+renewable producers. Each extension is a choice among candidate lines: the chosen lines must form radial
+feeders that leave the HV/MV substations (\emph{sources}) and reach every prosumer, while the length and the
+power carried by each feeder stay below operating limits. The investment cost is, to first order, the total
+length of the lines built.
+
+Expansion planning models in the power-systems literature describe this choice with many operating details:
+load levels, losses, reliability, investment stages and distributed generation. They are solved either by
+mixed-integer linear programming (MILP), with dedicated radiality constraints~\cite{MunozDelgado2015}, or by
+metaheuristics such as genetic algorithms~\cite{Bagheri2015}. Both are demonstrated on test systems of 24 to
+138 nodes. At the scale of a real planning area, with several thousand candidate nodes
+after reduction and several hundred prosumers, the combinatorial core of the problem becomes the bottleneck:
+\emph{which} prosumers share a feeder, and \emph{along which} lines. A common practical shortcut assigns each
+prosumer to its nearest substation, through Voronoi-like service areas~\cite{Madhusoodhanan2027,Erwig2000},
+and plans each area separately. Its weakness is the border between areas, where a prosumer may be cheaper or
+only feasible to serve from the neighbouring substation.
+
+This paper follows the simplified deterministic model proposed by EDF R\&D for this purpose: the electrical
+behaviour is summarised by feeder budgets (length, net power) and the objective is the total line length.
+The resulting problem is a capacitated rooted Steiner forest. It generalises the Steiner tree problem, solved
+to optimality by branch-and-cut on directed cut formulations~\cite{KochMartin1998}, and capacitated tree
+design problems such as the capacitated minimum spanning tree, for which compact flow formulations are
+classical~\cite{Gouveia1995}.
+
+\paragraph*{Contributions}
+\begin{enumerate}
+\item A formal statement of the problem, aligned with the reference model, and a proof that deciding
+feasibility is strongly NP-complete (\cref{sec:problem}).
+\item A compact arc formulation without feeder index, in which two downstream flows carry the length and the
+power of each subtree. It describes exactly the feasible networks, removes the $n!$ feeder symmetry of the
+reference model and proves optimality on instances three times larger (\cref{sec:models}).
+\item A study of lower bounds showing that directed cuts are decisive only when the \emph{back} side of each
+minimum cut is added, and that Lagrangian bounds by node cannot help, as predicted by
+Geoffrion's theorem~\cite{Geoffrion1974} (\cref{sec:bounds}).
+\item A complete solution method that returns, for every instance of the benchmark, an infeasibility proof, an
+optimal network, a feasible network with a certified gap, or at least a partial network without any violation (\cref{sec:algorithm}), and a
+computational study on \NbInst public instances, including the effect of service-area decomposition, negative
+results and an a posteriori check of the power--distance budget (\cref{sec:experiments}).
+\end{enumerate}
+Code, instances and all raw results are available at
+\url{https://github.com/Blackbull11/Network_Expansion_Planning_EDF}.
+
+\section{Problem statement}\label{sec:problem}
+
+\subsection{Data and feasible networks}
+Let $G=(V,E)$ be an undirected graph of candidate lines, with length $L_e>0$ for $e\in E$. Its nodes are
+partitioned into sources $\Vs$ (substations), prosumers $\Vc$ and transshipment nodes $\Vt$. Each prosumer
+$v\in\Vc$ has a net demand $D_v\in\mathbb{R}$: positive for a consumer, negative for a producer, possibly zero.
+Each source $s$ has a set $C_s$ of available feeders, $n_s=|C_s|$, and a capacity $K_s$; $C=\bigcup_{s}C_s$
+and $s_\kappa$ denotes the source of feeder $\kappa$. Two global parameters bound every feeder: its net power
+$\Pmax$ and the total length of its lines $\Lmax$.
+
+A \emph{network} is a set of lines $F\subseteq E$. It is \emph{feasible} if
+\begin{enumerate}
+\item[(i)] $F$ is a forest in which every tree contains exactly one source, and every prosumer belongs to a
+tree (radiality, full service);
+\item[(ii)] each tree is split into feeders: a feeder $\kappa\in C_s$ is the subtree hanging from one neighbour
+$h_\kappa$ of $s$, its \emph{head}, together with the line $\{s,h_\kappa\}$; at most $n_s$ feeders leave $s$;
+\item[(iii)] every feeder satisfies $\bigl|\sum_{v\in\kappa\cap\Vc} D_v\bigr|\le\Pmax$ and
+$\sum_{e\in\kappa}L_e\le\Lmax$;
+\item[(iv)] every source satisfies $\bigl|\sum_{v\in T_s\cap\Vc}D_v\bigr|\le K_s$, $T_s$ being its tree.
+\end{enumerate}
+The objective is to minimise the total length $J(F)=\sum_{e\in F}L_e$.
+
+Condition (iii) bounds the absolute value of the net power, because a feeder whose producers exceed its
+consumers carries a reverse flow on the same lines, whose rating is symmetric. Condition (iv) is implied by
+(ii)--(iii) whenever $n_s\Pmax\le K_s$, which is the case on the benchmark ($8\times8\le70$\,MW). Zero-demand
+prosumers (producers in winter) are connection points of the planned network and must be served. The
+prosumer--source distance limit of the reference model is implied by the tree-length budget, since the path
+from $s_\kappa$ to any node of $\kappa$ lies in $\kappa$.
+
+\paragraph*{Power--distance budget}
+The reference model also bounds a power--distance product per feeder,
+$\sum_{v\in\kappa} D_v\,\delta_v^{\kappa}\le PD$, where $\delta_v^\kappa$ is the shortest-path distance from
+$s_\kappa$ to $v$, as a surrogate of voltage-drop constraints. The models of this paper do not impose it;
+\cref{sec:pd} measures how often the networks we compute would violate it.
+
+\subsection{Complexity}
+Without feeder budgets and with one source, the problem is the Steiner tree problem in graphs, hence NP-hard.
+The budgets make even feasibility hard.
+
+\begin{proposition}\label{prop:np}
+Deciding whether an instance admits a feasible network is strongly NP-complete, even with a single source, no
+length budget and nonnegative demands. Hence no polynomial-time algorithm approximates the problem within any
+factor unless $\mathrm{P}=\mathrm{NP}$.
+\end{proposition}
+\begin{proof}
+Membership in NP is clear: conditions (i)--(iv) are checked in linear time. We reduce 3-PARTITION, which is
+strongly NP-complete: given $3m$ integers $a_1,\dots,a_{3m}$ with $\sum_i a_i=mB$ and $B/4<a_i<B/2$, can they
+be split into $m$ triples of sum $B$? Build one source $s$ with $n_s=m$ and $K_s=mB$, $m$ transshipment nodes
+$h_1,\dots,h_m$ linked to $s$, and one prosumer $v_i$ of demand $a_i$ linked to every $h_j$; all lengths are
+$1$, $\Lmax=+\infty$ and $\Pmax=B$. A partition into triples gives a feasible network: feeder $j$ is the star
+from $h_j$ to its triple. Conversely, a feasible network has at most $m$ feeders, each of power at most $B$,
+which together carry $mB$; every feeder therefore carries exactly $B$ and, since $B/4<a_i<B/2$, exactly three
+prosumers. The instance has size polynomial in $m$ and in the unary encoding of the $a_i$. Finally, an
+approximation algorithm would in particular decide feasibility.
+\end{proof}
+
+\section{Formulations}\label{sec:models}
+
+Let $A$ be the set of arcs obtained by orienting each edge both ways, except that no arc enters a source.
+For $S\subseteq V$, $\din(S)$ and $\dout(S)$ are the arcs entering and leaving $S$, and $y(B)=\sum_{a\in B}y_a$.
+
+\subsection{Reference feeder-indexed model \PO}
+The reference model copies the network once per feeder. Binary $y_v^\kappa$ assigns prosumer $v$ to feeder
+$\kappa$, binary $z_e^\kappa$ and $z_a^\kappa$ build edge $e$ and orient arc $a$ for $\kappa$, and an integer
+flow $f_a^\kappa$ sends one unit from $s_\kappa$ to each prosumer of $\kappa$:
+\begin{align*}
+\min\ & \textstyle\sum_{\kappa\in C}\sum_{e\in E} L_e z_e^\kappa\\
+\text{s.t. } & \textstyle\sum_{\kappa} y_v^\kappa = 1\quad (v\in\Vc)\\
+& \textstyle\bigl|\sum_{v} D_v y_v^\kappa\bigr|\le\Pmax,\ \ \sum_e L_e z_e^\kappa\le\Lmax\quad(\kappa\in C)\\
+& z^\kappa_{(u,v)}+z^\kappa_{(v,u)}\le z^\kappa_e,\ \ f^\kappa_a\le|\Vc|\,z^\kappa_a\quad (a\in A)\\
+& \textstyle f^\kappa(\dout(s_\kappa)) = \sum_v y_v^\kappa\\
+& f^\kappa(\din(v))-f^\kappa(\dout(v)) = y_v^\kappa\quad (v\in\Vc\cup\Vt)
+\end{align*}
+with $y^\kappa_v=0$ on transshipment nodes, $z^\kappa(\din(v))\le1$ and the arc-coupling inequalities of the
+reference model; node-disjointness is imposed by $\sum_\kappa z^\kappa(\din(v))\le1$. We use the absolute value
+of \cref{sec:problem} for the power budget.
+
+\PO has $\Theta(|C|\,|A|)$ variables: with $8$ feeders per source, a 9-source instance holds 72 copies of the
+graph. Its linear relaxation spreads a prosumer over several feeders, each of which then satisfies the budgets
+``on average'', so the budgets, which make the problem hard, barely constrain the bound. Finally, permuting the
+indices of the feeders of a source maps a solution onto another one: up to $n_s!$ copies of each network are
+explored by branch-and-bound. Indexing a feeder by its head neighbour removes this symmetry (\cref{tab:sym}).
+
+\subsection{Compact model \PC}
+A feeder budget only depends on what hangs below its head arc. It is therefore enough to know, for every arc
+$a=(i,j)$, the total length $g_a$ and the net power $p_a$ of the subtree beyond $a$, $a$ included:
+\begin{align}
+\min\ & \textstyle\sum_{a\in A} L_a x_a \nonumber\\
+\text{s.t. } & x(\din(v)) = 1\ \ (v\in\Vc),\quad x(\din(w))\le1\ \ (w\in\Vt) \label{c:in}\\
+& \textstyle g(\din(v))-g(\dout(v)) = \sum_{a\in\din(v)}L_a x_a\ \ (v\notin\Vs) \label{c:len}\\
+& p(\din(v))-p(\dout(v)) = D_v\, x(\din(v))\ \ (v\notin\Vs) \label{c:pow}\\
+& L_a x_a\le g_a\le U_a x_a,\ \ -M_a^- x_a\le p_a\le M_a^+ x_a \label{c:link}\\
+& x(\dout(s))\le n_s,\ \ |p(\dout(s))|\le K_s\ \ (s\in\Vs) \label{c:src}
+\end{align}
+with $x\in\{0,1\}^A$, $g\ge0$ and $p$ free. On a head arc $(s,h)$, $U_a=\Lmax$ and $M^\pm_a=\Pmax$: these are
+exactly the feeder budgets. Elsewhere $U_a$ and $M^\pm_a$ are the largest values reachable from any source
+(below).
+
+\begin{proposition}\label{prop:exact}
+The feasible solutions of \PC are exactly the feasible networks, oriented away from their sources, with the
+same cost.
+\end{proposition}
+\begin{proof}[Proof (sketch)]
+Let $x$ be feasible. By \eqref{c:in} every non-source node has at most one entering arc. Summing
+\eqref{c:len} over the nodes of a directed cycle $Q$ gives $-g(\dout(Q))=\sum_{a\in Q}L_a>0$, impossible with
+$g\ge0$; the support of $x$ is thus a forest of arborescences rooted at sources. By induction from the leaves,
+\eqref{c:len}--\eqref{c:link} force $g_a$ and $p_a$ to be the length and the power of the subtree beyond $a$;
+on a head arc these are the feeder length and power, bounded by \eqref{c:link}, and \eqref{c:src} bounds the
+number of feeders and the source power. Conversely, orienting a feasible network away from its sources and
+setting $g,p$ to the subtree values satisfies every constraint.
+\end{proof}
+
+\PC has $3|A|$ variables, no feeder index and hence no feeder symmetry. It is close in spirit to single-commodity
+flow formulations of capacitated trees~\cite{Gouveia1995}, with two resource flows instead of one.
+
+\paragraph*{Exact reductions}
+Before building \PC: nodes farther than $\Lmax$ from every source are removed; transshipment nodes of degree~1
+are deleted and those of degree~2 are contracted into one edge; an arc $(i,j)$ is kept only if some source $s$
+satisfies $d_s(i)+L_{ij}+\nu(j)\le\Lmax$, where $d_s$ is the distance from $s$ avoiding other sources and
+$\nu(j)$ the distance from $j$ to the nearest prosumer. The big-M values are tightened accordingly:
+$U_a=\max_s(\Lmax-d_s(i))$ and $M^\pm_a$ is the positive (negative) demand reachable within the remaining length.
+
+\section{Bounds and certificates}\label{sec:bounds}
+
+\subsection{Infeasibility screening}\label{sec:screen}
+Since every relaxation of the problem that is infeasible proves the instance infeasible, we use a hierarchy of
+cheap relaxations (\cref{tab:screen}). Two of them suffice on the benchmark. The \emph{reach} test checks that
+every prosumer is within $\Lmax$ of some source along paths avoiding other sources. The \emph{aggregate power}
+test needs one observation: two feeders of a source have distinct heads, so a source of degree $\deg(s)$ has at
+most $\min(n_s,\deg(s))$ feeders, and
+\begin{equation}\label{eq:n1b}
+\Bigl|\sum_{v\in\Vc}D_v\Bigr|\le\sum_{s\in\Vs}\min\bigl(K_s,\ \min(n_s,\deg(s))\,\Pmax\bigr)
+\end{equation}
+is necessary. Together, the two tests prove \NbInf of the \NbInst instances infeasible in negligible time,
+including \NbInfNew of the \NbMain instances of the main set, all in winter, whose sources have degree 3 to 7.
+The linear relaxation of \PC refutes exactly the same instances, and exact tests restricted to one or two
+sources find no other infeasibility.
+
+\subsection{Valid inequalities}
+The linear relaxation of \PC alone is weak (\cref{tab:bounds}): it reaches 56\% of the optimum, because it
+spreads each prosumer over several fractional paths. We strengthen it at the root with:
+\begin{itemize}
+\item \emph{Directed cuts.} For $S\subseteq V\setminus\Vs$ containing a prosumer, $x(\din(S))\ge1$. They are
+separated exactly by a maximum flow from the sources to each prosumer $t$ with capacities $\bar x$. A violated
+minimum cut defines two sets: the largest sink side (\emph{front} cut) and the smallest sink side, closest to
+$t$ (\emph{back} cut). Adding both, as in Steiner tree solvers~\cite{KochMartin1998}, is decisive here.
+\item \emph{Residual length.} $g_a\ge(L_a+\nu(j))\,x_a$: the subtree beyond a transshipment node must still
+reach a prosumer.
+\item \emph{Rounded capacity} (winter, $D\ge0$). $x(\din(S))\ge\lceil D(S)/\Pmax\rceil$, each feeder carrying
+at most $\Pmax$; candidate sets are clusters of prosumers merged by increasing distance (the merge tree of the
+0-dimensional persistence of the prosumers).
+\end{itemize}
+
+\subsection{Reduced-cost fixing}
+Let $z_{\mathrm{LP}}$ be the value of the root relaxation, $d_a$ the reduced cost of $x_a$ and $\bar J$ the
+length of the best known network. By LP duality every feasible $x$ satisfies $L^\top x\ge z_{\mathrm{LP}}+d_a x_a$,
+so an arc with $z_{\mathrm{LP}}+d_a>\bar J$ belongs to no better network and is removed. The bound is recomputed
+from the dual multipliers rather than read from the solver, so that it does not rest on its numerical
+tolerances.
+
+\subsection{Lagrangian and column generation bounds}
+Dualising the length and power conservations \eqref{c:len}--\eqref{c:pow} and the source constraints leaves
+``each node chooses at most one entering arc'', a problem with the integrality property: by Geoffrion's
+theorem~\cite{Geoffrion1974} its best bound is at most the LP bound of \PC, and we observed it below on all
+instances. Dualising instead the prosumer covering, transshipment and source constraints leaves, for each
+source, the choice of at most $n_s$ feasible feeders. This problem lacks the integrality property, and the
+corresponding Dantzig--Wolfe master over feeder columns has a much stronger relaxation, since it only mixes
+feeders that each respect the budgets. Its pricing problem, a prize-collecting Steiner tree with a length budget
+and a power window around a source, is however the bottleneck (\cref{sec:ablation}).
+
+\section{Solution method}\label{sec:algorithm}
+
+\Cref{alg:main} combines the screening, constructive heuristics, large neighbourhood search (LNS) and a
+branch-and-cut on \PC. Its output is always certified: an infeasibility proof, or a network accepted by an
+independent checker of conditions (i)--(iv), together with the best lower bound $\underline z$ proved by any
+component, hence a certified gap $(J-\underline z)/J$.
+
+\begin{algorithm}[t]
+\caption{Certified solver for the Steiner forest with feeder budgets.}\label{alg:main}
+\begin{algo}
+\kw{Input:} instance $(G,\Vs,\Vc,\Vt,D,\Pmax,\Lmax,n,K)$, time budget $\tau$\\
+1\>\kw{if} reach test or \eqref{eq:n1b} fails \kw{then return} \textsc{infeasible}\\
+2\>reduce $G$; build \PC with tightened big-M values\\
+3\>$\mathcal H\gets$ \{sweep, savings, repaired Voronoi, merge tree, ToMATo\}\\
+4\>$\hat F\gets$ best of $\mathcal H$ (coverage first, then length)\\
+5\>\kw{while} $\hat F$ leaves prosumers unserved \kw{and} time $<\tau/4$ \kw{do}\\
+\>\>$\hat F\gets$ \textsc{lns}$(\hat F$, seed = an unserved prosumer$)$\\
+6\>root: solve LP of \PC, add violated front and back directed cuts,\\
+\>\>residual-length and capacity cuts; repeat until no cut\\
+7\>run branch-and-cut on \PC from $\hat F$ \kw{in parallel with}\\
+\>\>\kw{loop} \textsc{lns} thread:\\
+\>\>\>read each new incumbent (callback \texttt{MIPSOL});\\
+\>\>\>$F'\gets$ \textsc{lns}(incumbent, random seed);\\
+\>\>\>\kw{if} $J(F')<J$(incumbent) \kw{then} inject $F'$ (\texttt{cbSetSolution})\\
+8\>\kw{return} best network, best bound $\underline z$ over all components\\[3pt]
+\textsc{lns}$(F,\text{seed})$: free every feeder of the sources that reach the\\
+\>seed, rebuild them by a small \PC with all other arcs fixed,\\
+\>keep the result if it is better.\\[3pt]
+\kw{Extension} (unsolved instances, 30\,min): restart from the best network\\
+\>and bound of all runs; multi-scale \textsc{lns} on 25, 50 or 90 prosumers;\\
+\>root with front and back cuts, reduced-cost fixing; global\\
+\>branch-and-cut on the reduced model (\texttt{MIPFocus}=2 if gap $<3\%$).
+\end{algo}
+\end{algorithm}
+
+\subsection{Constructive heuristics}
+All heuristics share one constructor: a prosumer joins a feeder through a shortest path of free nodes only if
+every budget remains satisfied. They never violate a constraint, but may leave prosumers unserved. They differ by
+how prosumers are grouped before routing (\emph{cluster first, route second}): by angle around their source
+(sweep), by decreasing savings $d(s,i)+d(s,j)-d(i,j)$ (savings), by graph Voronoi cells grown feeder by feeder
+and stopped before any violation, then repaired by cheapest insertion (repaired Voronoi), by the merge tree of
+the prosumers (single-linkage clusters cut when they become infeasible), or by the modes of a power density
+(ToMATo). No heuristic dominates (\cref{tab:heur}), hence the portfolio.
+
+\subsection{Service areas and border effects}\label{sec:areas}
+The reference approach decomposes the network into service areas: each source receives the cell of a weighted
+graph Voronoi diagram~\cite{Erwig2000}, with distance $L(v,s)/K_s$ to favour large substations, and each cell is
+planned separately. Two observations follow from our experiments. First, all sources of the benchmark have the
+same capacity ($K_s=70$\,MW, $n_s=8$), so any weighting by $K_s$ or $\sqrt{K_s}$ yields the unweighted diagram:
+the cells are geometric and ignore the budgets, and a feeder grown inside its cell must stop when the next
+prosumer would break a budget (\cref{tab:voronoi}). Second, a decomposition is a \emph{restriction}: when the
+cells and the source budgets are split so that the union of the sub-solutions is feasible, it can only give
+upper bounds, and prosumers near the borders stay unserved or are served at a high cost (\cref{tab:decomp}).
+\Cref{alg:main} keeps the decomposition idea where it is cheap, in the LNS neighbourhoods, which free all the
+sources that can reach a prosumer and hence straddle the borders of their service areas, and lets the global branch-and-cut arbitrate the borders.
+
+\section{Computational study}\label{sec:experiments}
+
+\subsection{Benchmark and setup}
+The 216 instances (\cref{tab:instances}) were generated synthetically by EDF R\&D with a confidential generator;
+the instances themselves are public. They come in four size classes, three prosumer shares (15, 20 and 25\% of
+the nodes) and two seasons: in summer producers inject ($D_v<0$), in winter they are idle ($D_v=0$). All have
+$\Pmax=8$\,MW, $\Lmax=50$\,km, $n_s=8$, $K_s=70$\,MW and $PD=\PDmax$\,MW$\cdot$km. Earlier checks had moved 26
+instances, proved infeasible, out of the main set of \NbMain.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Benchmark: 216 instances, 190 in the main set (the other 26 were known to be infeasible before this study). New inf.: main-set instances proved infeasible here (Section~\ref{sec:screen}).}
+\label{tab:instances}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrlrrrr}
+\toprule
+Class & All & Main & $|V|$ & $|V^s|$ & $|V^c|$ & $|V^c|/|V^s|$ & New inf. \\
+\midrule
+Small & 54 & 54 & 60, 75, 90 & 1, 2, 3 & 8--22 & 7.5 & 0 \\
+Medium & 54 & 50 & 150, 200, 250 & 2, 4, 6 & 22--62 & 10.2 & 0 \\
+Large & 54 & 49 & 500, 600, 700 & 3, 6, 9 & 75--176 & 20.7 & 3 \\
+Very large & 54 & 37 & 2000, 3000, 4000 & 12, 15, 18 & 300--1000 & 37.5 & 5 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\columnwidth]{figures/example.pdf}
+\caption{Optimal network of a small instance (\ExampleLoads prosumers, 2 sources, $J=\ExampleJ$\,km). Squares:
+sources; dots: prosumers (size $\propto|D_v|$, white if $D_v=0$); each colour is a feeder; grey: candidate
+lines.}\label{fig:example}
+\end{figure}
+
+All runs used one laptop (Intel Core Ultra X7 358H, 16 hybrid cores, 31\,GB of RAM, \todo{operating system},
+\todo{Python version}) and Gurobi~13.0.3 with default parameters, except the relative gap tolerance set to
+$10^{-6}$ so that ``optimal'' means proved, and \texttt{MIPFocus}=2 in the extension phase. Each instance runs
+in its own process. Up to 4 or 5 campaigns of 3 or 4 threads each shared the 16 cores, so all times are
+wall-clock times under load: comparable with each other, slightly longer than on a dedicated machine. A run
+interrupted by a standby of the machine was restarted and never recorded. Time limits are given with each
+result. Every network reported was accepted by an independent checker of conditions (i)--(iv).
+
+\subsection{Formulations}
+\Cref{tab:formulations} and \cref{fig:profile} run both models on the instances by increasing size, until 5
+time limits. \PC proves optimality on \FormCompactProved instances against \FormNaiveProved for \PO, up to
+\FormCompactLargest prosumers instead of \FormNaiveLargest, with a median proof time of \FormCompactTime\,s
+against \FormNaiveTime\,s. Starting either model from the Voronoi network changes neither the number of proofs
+nor the times (median ratio 1.05 for \PC): Gurobi finds good networks within seconds on its own, and a start
+does not raise the bound, which is what is missing. \PC stalls on instances with 2 sources and 30 to 38
+prosumers, where each source serves a large ball whose split into feeders is combinatorial; instances of the
+same size with 4 or 6 sources are solved in seconds.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Formulations on the 190 instances, smallest first (900\,s, 3 threads, campaign stopped after 5 time limits).}
+\label{tab:formulations}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Run & Opt. & Med. time (s) & Max $|V^c|$ & Gap (\%) \\
+\midrule
+Feeder-indexed (P0) & 18 & 13 & 229.7 & 12 & 6.5 \\
+P0 + Voronoi start & 18 & 13 & 255.6 & 12 & 7.6 \\
+Compact (P1) & 79 & 74 & 4.8 & 38 & 1.5 \\
+P1 + Voronoi start & 79 & 74 & 5.8 & 38 & 1.4 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Gap: median final gap of the runs stopped by the time limit.}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/profile.pdf}
+\caption{Instances proved optimal over time (900\,s, 3 threads), with and without a Voronoi start.}
+\label{fig:profile}
+\end{figure}
+
+\subsection{Lower bounds}
+\Cref{tab:bounds} measures root bounds against proved optima. The LP of \PC alone is weak, around 56\%. Front
+directed cuts lift it to \RootMFront\% on medium instances, and front and back cuts to \RootMStrong\% in a
+median time of 1\,s. Back cuts matter because the front side of a minimum cut is often a large set whose
+entering arcs a fractional solution covers cheaply, whereas the back side encloses the prosumer tightly. The
+nodal Lagrangian bound (LR1) stays below the LP of \PC on all \NbMain instances, as predicted. Column generation
+over feeders reaches 100\% of the best known network on a medium instance when it converges, but on the
+frontier panel it converges on only 2 of 7 instances within 300\,s; optimising the same Lagrangian dual by
+subgradient yields unusable bounds.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Root lower bounds in \% of the proved optimum (median per class). Front: directed cuts on the maximal sink side; F+B: front and back cuts.}
+\label{tab:bounds}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Class & Inst. & LP(P0) & LR1 & LP(P1) & +front & +F+B & t F+B (s) \\
+\midrule
+Small & 54 & 53.3 & 45.8 & 56.0 & 97.9 & 97.9 & 0.1 \\
+Medium & 44 & 49.9 & 41.3 & 55.5 & 87.7 & 95.7 & 1.0 \\
+Large & 1 & -- & 34.7 & 43.5 & 79.9 & 98.7 & 7.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Ablation and negative results}\label{sec:ablation}
+\Cref{tab:ablation} enriches \PC step by step on a panel of 8 hard instances. Front cuts and a heuristic start
+change nothing; the final bound even decreases slightly. Front and back cuts double the number of proofs (4
+instead of 2) and bring the median time from 300 to 187\,s. The LNS thread injected 6 improving networks; it
+improves the solutions on the largest instances but not the bound, hence not the proofs. Several other
+components did not pay off:
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Ablation on the 8-instance frontier panel (5 Medium, 2 Large, 1 Very large; 300\,s, 3 threads).}
+\label{tab:ablation}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & Opt. & Full sol. & LB (\%) & Gap (\%) & Time (s) \\
+\midrule
+P1 alone & 2 & 7 & 98.8 & 1.2 & 300.8 \\
++ front cuts & 2 & 7 & 97.5 & 3.5 & 301.2 \\
++ front cuts + start & 1 & 7 & 97.3 & 2.7 & 300.1 \\
++ front and back cuts & 4 & 7 & 100.0 & 0.0 & 187.4 \\
++ F+B cuts + start + LNS loop & 4 & 7 & 100.0 & 0.0 & 208.8 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize LB: final bound in \% of the best known solution; Gap: own final gap (medians).}
+\end{table}
+
+\begin{itemize}
+\item \emph{Starting networks.} Without any start, Gurobi has a first network after 1.8\,s and is within 1\% of
+the best known one after 4.9\,s (median); the best start brings these to 0.8 and 3.4\,s. A start only matters on
+the largest panel instances, where it yields a complete network on 7 of 8 instances instead of 5.
+\item \emph{Topological clustering.} Merge-tree and ToMATo groupings are not better than classical vehicle
+routing heuristics (\cref{tab:heur}): they group prosumers by proximity, regardless of their power.
+\item \emph{Symmetry breaking in \PO.} Indexing feeders by their head nearly doubles the proofs on 12 small
+instances (7 instead of 4, \cref{tab:sym}), but remains far behind \PC.
+\item \emph{Branching.} A textbook branch-and-bound on the LP of \PC proves 1 of 12 small instances in 300\,s,
+Gurobi's branch-and-cut on the same model 12 in 1 to 11\,s: with a 56\% root bound almost nothing is pruned.
+A branch-and-price over feeder columns proves 11 of the 12, but spends 99\% of its time pricing and does not
+converge at the root beyond about 40 prosumers.
+\item \emph{Service-area decomposition.} On the panel, solving the areas separately gives a complete network on
+5 of 8 instances only, with a median gap of 5\%; re-optimising globally from their union gives 7 of 8, with a
+median gap of 0\% (\cref{tab:decomp}).
+\end{itemize}
+
+\subsection{Overall results}
+\Cref{tab:final} and \cref{fig:status} give the status of the \NbMain instances after \cref{alg:main}, then
+after the 30-minute extension on unsolved instances (\ExtAttacked of the \ExtTargets candidates attacked so
+far: \ExtAttM medium, \ExtAttL large, \ExtAttXL very large). All small instances are proved optimal (median
+9\,s). On medium instances, the extension adds \ExtProvedM proofs, for \OptM in total; the others are within
+2.3\%. On large instances, a complete certified network is found on \FullL of the \CandL instances not proved
+infeasible, and the median certified gap falls from \PipeGapL\% to \GapL\%, with a first optimality proof. On
+very large instances, two networks are complete; the others are partial networks without any violation that
+serve about 97\% of the prosumers.
+
+\begin{table*}[!t]
+\centering
+\footnotesize
+\caption{Final status of the 190 instances: pipeline alone (900\,s Small/Medium, 300\,s Large/Very large) and after the 30-min targeted extension.}
+\label{tab:final}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Class & Run & Inst. & Opt. & Inf. & $\le$1\% & $>$1\% & Part. & Gap med. & Gap max \\
+\midrule
+Small & pipeline & 54 & 54 & 0 & 0 & 0 & 0 & 0.0 & 0.0 \\
+ & + extension & 54 & 54 & 0 & 0 & 0 & 0 & 0.0 & 0.0 \\
+\midrule
+Medium & pipeline & 50 & 33 & 0 & 13 & 4 & 0 & 0.0 & 2.3 \\
+ & + extension & 50 & 43 & 0 & 3 & 4 & 0 & 0.0 & 2.3 \\
+\midrule
+Large & pipeline & 49 & 0 & 3 & 3 & 36 & 7 & 4.5 & 20.4 \\
+ & + extension & 49 & 1 & 3 & 3 & 36 & 6 & 4.0 & 11.8 \\
+\midrule
+Very large & pipeline & 37 & 0 & 5 & 0 & 2 & 30 & 36.4 & 38.4 \\
+ & + extension & 37 & 0 & 5 & 0 & 2 & 30 & 36.4 & 38.4 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Opt./Inf.: optimality/infeasibility proved. $\le$1\%, $>$1\%: complete feasible network with certified gap $(J-\underline{z})/J$ below or above 1\%, $\underline{z}$ being the best bound proved by any method. Part.: partial network without any violation (some prosumers left unconnected). Gaps in \%, over complete networks.}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/status.pdf}
+\caption{Status of the \NbMain instances per class, after the pipeline and after the extension.}
+\label{fig:status}
+\end{figure}
+
+\subsection{Power--distance budget}\label{sec:pd}
+\Cref{tab:pd} checks the power--distance budget of the reference model on the best complete networks. With the
+surrogate $\sum_v D_v\delta_v^\kappa$, no small network and \PDsurrM of \PDsolM medium networks exceed
+$PD=\PDmax$\,MW$\cdot$km; \PDoptOK of the \PDoptAll proved optima respect it and therefore remain optimal when
+the budget is added to (i)--(iv). The flow-based product $\sum_e|f_e|L_e$ along the feeder, closer to the
+voltage drop, is larger since tree paths are longer than shortest paths, and is exceeded more often, always by
+long feeders. In \PC this product fits as a third downstream flow $h_a\ge L_a|p_a|+h(\dout(j))$ bounded by $PD$
+on head arcs, a natural extension that we leave for future work.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{A posteriori check of the power--distance budget $PD$ on the best networks: networks (feeders) exceeding it.}
+\label{tab:pd}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Class & Netw. & Feeders & $\sum D\delta$ & $\sum |f|L$ & Med. $\sum |f|L$ & Max \\
+\midrule
+Small & 54 & 224 & 0 (0) & 4 (6) & 59 & 245 \\
+Medium & 50 & 450 & 8 (10) & 21 (27) & 77 & 281 \\
+Large & 40 & 769 & 13 (25) & 34 (91) & 107 & 391 \\
+Very large & 2 & 132 & 0 (0) & 2 (13) & 94 & 332 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize $PD = 200$\,MW$\cdot$km. $\sum D\delta$: surrogate of the reference model (shortest-path distance $\delta$); $\sum|f|L$: power flow times length along the feeder tree.}
+\end{table}
+
+\subsection{What remains hard}
+\Cref{fig:gaps} plots the certified gap of the \NbUnsolved instances still unsolved against the number of
+prosumers per source. Three regimes appear. (a)~Medium instances with 2 or 4 sources and 38 to 62 prosumers:
+the networks are stable across all methods and almost surely optimal, but the bound stalls around 97\% at the
+root, as branching must split 20 to 30 prosumers of a source among its feeders, a hidden bin-packing problem.
+(b)~Large instances: gaps grow when the number of sources decreases; 6 of the 7 instances without complete
+network have 3 sources, and the 3 winter ones are almost saturated (demand 85 to 99\% of the bound
+\eqref{eq:n1b}): they may be infeasible without any local certificate. (c)~Very large instances: the global root is not finished within
+the time limit; the available bound, the LP with cuts, is near 64\% of $J$, so the 34 to 38\% gaps measure the
+bound more than the networks.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/gaps.pdf}
+\caption{Certified gap of the unsolved instances with a complete network, versus prosumers per source
+(partial networks have no gap).}
+\label{fig:gaps}
+\end{figure}
+
+\section{Conclusion}\label{sec:conclusion}
+
+We formulated the simplified distribution network expansion planning problem as a Steiner forest with feeder
+budgets, showed that its feasibility is strongly NP-complete, and replaced the feeder-indexed reference model
+by a compact model that tracks the downstream length and power of each arc. The decisive ingredient for proofs
+is the bound, not the networks: directed cuts with back cuts bring the root within a few percent of the
+optimum, after which a standard branch-and-cut proves all small and \OptM of the \CandM medium instances. With
+a cheap infeasibility screen, a heuristic portfolio and LNS exchanging networks with the solver, every
+instance of the benchmark, up to \MaxNodes nodes, receives an infeasibility proof, a network with a certified
+gap or, on \TotPART instances, a partial network without any violation.
+
+Three directions follow. A branch-cut-and-price whose pricing uses directed cuts would bring the stronger
+feeder-based bound to the instances where the compact bound stalls. Regional Lagrangian bounds would give
+meaningful certificates on very large instances, where the global root does not finish. Finally, the
+power--distance budget can be embedded in \PC as a third downstream flow, which would make the networks
+directly compliant with the full reference model.
+
+\section*{Acknowledgment}
+This work was carried out as a 10-week research project of the course APM\_51111\_EP at \'Ecole Polytechnique,
+on a problem proposed by EDF R\&D.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\appendix
+\section{Additional results}\label{sec:appendix}
+
+This appendix gathers the detailed tables of the experiments summarised in \cref{sec:experiments}. Every table
+is generated from the raw results of the repository by \texttt{article/make\_assets.py}.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Infeasibility certificates, each level run alone on the 216 instances.}
+\label{tab:screen}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Level & Refuted & Known & New & Undecided & Mean t (s) \\
+\midrule
+N1 aggregate power & 7 & 7 & 0 & 0 & 0.000 \\
+N1b aggregate, feeders $\le$ degree & 17 & 9 & 8 & 0 & 0.000 \\
+N2 reach ($L$) & 19 & 19 & 0 & 0 & 0.035 \\
+N3 transport LP & 26 & 26 & 0 & 0 & 0.008 \\
+N3i integer assignment & 26 & 26 & 0 & 0 & 0.006 \\
+N3b node-capacitated flow & 17 & 9 & 8 & 108 & 0.077 \\
+N4 feeder bin packing & 21 & 21 & 0 & 9 & 11.639 \\
+N5 LP of (P1) & 34 & 26 & 8 & 0 & 1.428 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Graph Voronoi + Steiner. Free: no limit enforced; stopped: each feeder stops before its first violation.}
+\label{tab:voronoi}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Class & Inst. & Free: valid & Free: viol./inst. & Stopped: full & Stopped: cov. (\%) \\
+\midrule
+Small & 54 & 17 & 1.1 & 41 & 97.8 \\
+Medium & 50 & 2 & 3.0 & 19 & 93.8 \\
+Large & 49 & 0 & 8.3 & 0 & 83.2 \\
+Very large & 37 & 0 & 34.4 & 0 & 77.2 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Constructive heuristics on the 182 instances not proved infeasible: complete networks per class, coverage on Very large, median excess length over the best known.}
+\label{tab:heur}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Heuristic & S & M & L & XL & Cov. XL (\%) & $J$ excess (\%) \\
+\midrule
+H0 merge tree & 43 & 16 & 5 & 0 & 82.8 & 19.5 \\
+random & 35 & 11 & 0 & 0 & 67.6 & 82.7 \\
+savings & 42 & 26 & 8 & 0 & 87.5 & 15.2 \\
+sweep & 49 & 39 & 12 & 0 & 90.6 & 18.5 \\
+ToMATo & 26 & 7 & 0 & 0 & 54.3 & 37.2 \\
+repaired Voronoi & 52 & 30 & 11 & 0 & 90.9 & 31.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Symmetry breaking in (P0), 12 Small instances, 300\,s.}
+\label{tab:sym}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Breaking & Opt. & Time (s) & Gap (\%) & LB (\%) \\
+\midrule
+none & 4 & 148.1 & 3.8 & 96.7 \\
+order ($k$ used $\Rightarrow k-1$ used) & 3 & 122.3 & 8.9 & 91.1 \\
+lex (ordered heads) & 7 & 111.8 & 0.0 & 100.0 \\
+head (feeder = its head) & 7 & 99.3 & 0.0 & 100.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Service-area decomposition on the frontier panel (8 instances, 300\,s).}
+\label{tab:decomp}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Union full & Cov. (\%) & Reg. opt. (\%) & Full & Opt. & Gap (\%) \\
+\midrule
+regions, (P1) & 5 & 96.0 & 43.9 & 5 & 0 & 5.0 \\
+regions, (P0) & 2 & 89.0 & 17.1 & 2 & 0 & 7.1 \\
+regions, (P0) head & 3 & 94.3 & 17.1 & 3 & 0 & 9.2 \\
+regions (P1) + global repair & 5 & 95.6 & 46.3 & 7 & 1 & 0.0 \\
+regions (P0) + global repair & 2 & 84.7 & 17.1 & 6 & 0 & 0.0 \\
+regions (P0) head + repair & 3 & 90.7 & 17.1 & 6 & 0 & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\begin{table}[!t]
+\centering
+\scriptsize
+\caption{Targeted extension, instance by instance (30\,min, 4 threads): certified gap (\%) before and after, final length (km) and time (min).}
+\label{tab:e10}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Instance & Before & After & $J$ & Time \\
+\midrule
+Moyen\_N200\_S2\_0.15\_Ete & 2.51 & \textbf{opt.} & 193.06 & 8.91 \\
+Moyen\_N250\_S2\_0.15\_Ete & 0.66 & \textbf{opt.} & 196.41 & 2.51 \\
+Moyen\_N250\_S2\_0.15\_Hiver & 3.36 & 0.85 & 234.54 & 30.00 \\
+Moyen\_N250\_S4\_0.15\_Hiver & 0.63 & \textbf{opt.} & 283.20 & 3.51 \\
+Moyen\_N250\_S6\_0.15\_Ete & 4.45 & \textbf{opt.} & 365.69 & 6.88 \\
+Moyen\_N200\_S2\_0.20\_Ete & 2.75 & \textbf{opt.} & 204.88 & 9.76 \\
+Moyen\_N250\_S2\_0.20\_Ete & 3.36 & \textbf{opt.} & 220.77 & 12.42 \\
+Moyen\_N250\_S2\_0.20\_Hiver & 2.89 & 1.15 & 243.25 & 30.00 \\
+Moyen\_N250\_S4\_0.20\_Ete & 1.98 & \textbf{opt.} & 315.92 & 3.75 \\
+Moyen\_N250\_S4\_0.20\_Hiver & 1.33 & \textbf{opt.} & 336.92 & 11.12 \\
+Moyen\_N250\_S2\_0.25\_Ete & 5.99 & 2.31 & 249.80 & 30.00 \\
+Moyen\_N250\_S2\_0.25\_Hiver & 2.07 & 0.32 & 298.54 & 30.00 \\
+Moyen\_N250\_S4\_0.25\_Ete & 3.49 & 1.05 & 363.24 & 30.00 \\
+Moyen\_N250\_S4\_0.25\_Hiver & 2.22 & 1.72 & 376.41 & 30.00 \\
+Moyen\_N250\_S6\_0.25\_Ete & 4.33 & \textbf{opt.} & 485.51 & 23.71 \\
+Moyen\_N250\_S6\_0.25\_Hiver & 0.97 & \textbf{opt.} & 461.67 & 7.76 \\
+Grand\_N500\_S6\_0.15\_Hiver & 7.14 & 1.10 & 492.01 & 30.16 \\
+Grand\_N500\_S9\_0.15\_Hiver & 8.23 & 3.32 & 589.68 & 30.04 \\
+Grand\_N500\_S6\_0.15\_Ete & 5.06 & \textbf{opt.} & 451.87 & 12.10 \\
+Grand\_N600\_S6\_0.15\_Hiver & 7.78 & 4.01 & 574.23 & 30.16 \\
+Grand\_N600\_S9\_0.15\_Ete & 5.55 & 0.90 & 617.80 & 30.22 \\
+Grand\_N600\_S9\_0.15\_Hiver & 8.43 & 3.45 & 657.14 & 30.07 \\
+Grand\_N500\_S6\_0.20\_Hiver & 6.40 & 0.80 & 567.80 & 30.28 \\
+Grand\_N500\_S9\_0.20\_Hiver & 7.55 & 4.10 & 726.20 & 30.55 \\
+Grand\_N700\_S9\_0.15\_Ete & 15.94 & 5.19 & 723.49 & 30.02 \\
+Grand\_N700\_S9\_0.15\_Hiver & 11.42 & 5.33 & 736.11 & 30.35 \\
+Grand\_N600\_S6\_0.20\_Ete & 3.58 & 3.50 & 614.67 & 30.67 \\
+Grand\_N600\_S6\_0.20\_Hiver & 9.98 & 5.10 & 692.93 & 30.19 \\
+Grand\_N600\_S9\_0.20\_Ete & 10.33 & 4.05 & 733.61 & 30.26 \\
+Grand\_N600\_S9\_0.20\_Hiver & 6.40 & 2.54 & 750.33 & 30.64 \\
+Grand\_N500\_S6\_0.25\_Hiver & 7.28 & 3.39 & 709.14 & 30.05 \\
+Grand\_N700\_S6\_0.20\_Hiver & 8.26 & 3.97 & 722.50 & 30.05 \\
+Grand\_N700\_S9\_0.20\_Ete & 9.62 & 2.20 & 800.25 & 30.63 \\
+Grand\_N700\_S9\_0.20\_Hiver & 7.48 & 3.62 & 889.72 & 30.06 \\
+Grand\_N600\_S6\_0.25\_Hiver & 7.21 & 3.83 & 785.07 & 30.01 \\
+Grand\_N600\_S9\_0.25\_Ete & 7.39 & 0.74 & 807.90 & 30.13 \\
+Grand\_N600\_S9\_0.25\_Hiver & 7.49 & 4.01 & 901.81 & 30.10 \\
+Grand\_N700\_S6\_0.25\_Hiver & 7.41 & 5.48 & 875.99 & 30.17 \\
+Grand\_N700\_S9\_0.25\_Hiver & 9.70 & 5.55 & 1045.13 & 30.15 \\
+Grand\_N700\_S9\_0.25\_Ete & 11.68 & 4.52 & 952.94 & 30.05 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\end{document}

@@ -1,0 +1,68 @@
+=== E10 : 94 instances non résolues
+[12:38:08] start attack Moyen_N250_S4_0.15_Hiver
+[12:38:08] start attack Moyen_N250_S2_0.15_Ete
+[12:38:08] start attack Moyen_N250_S6_0.25_Hiver
+[12:40:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:40:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:40:40] done  attack Moyen_N250_S2_0.15_Ete: OPTIMAL J=196.41 LB=196.41 t=150.6s failures=0
+[12:41:40] done  attack Moyen_N250_S4_0.15_Hiver: OPTIMAL J=283.195 LB=283.195 t=210.5s failures=0
+[12:45:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:45:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:45:55] done  attack Moyen_N250_S6_0.25_Hiver: OPTIMAL J=461.669 LB=461.669 t=465.9s failures=0
+[12:48:08] start attack Moyen_N250_S4_0.20_Hiver
+[12:48:08] start attack Moyen_N250_S4_0.20_Ete
+[12:48:08] start attack Moyen_N250_S2_0.25_Hiver
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=62336, pipe_handle=828)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 1221, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=62336, pipe_handle=688)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 1221, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=62336, pipe_handle=872)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\connection.py", line 1221, in rebuild_pipe_connection
+    handle = dh.detach()
+  File "C:\Users\siand\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        proc, self._handle, _winapi.GetCurrentProcess(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._access, False, _winapi.DUPLICATE_CLOSE_SOURCE)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied

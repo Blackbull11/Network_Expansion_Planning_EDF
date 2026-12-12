@@ -1,0 +1,8 @@
+{
+ "instance": "g11_montagne_c100_s8",
+ "block": "generated",
+ "n_loads": 100,
+ "status": "ERROR",
+ "error": "exit code 3221226091",
+ "time_total": 0.07348227500915527
+}

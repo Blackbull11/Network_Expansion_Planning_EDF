@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+projetX/projetX/output/normalized_instances/
+projetX/projetX/experiments v2/cache/
+gurobi.log
+*.lic

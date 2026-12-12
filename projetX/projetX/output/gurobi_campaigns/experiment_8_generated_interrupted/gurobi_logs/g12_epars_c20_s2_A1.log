@@ -1,0 +1,55 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 15:26:24 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\g12_epars_c20_s2_A1.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  2
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 404 rows, 171 columns and 1044 nonzeros (Min)
+Model fingerprint: 0x08b86fa0
+Model has 57 linear objective coefficients
+Variable types: 114 continuous, 57 integer (57 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 9e+01]
+  Objective range  [1e+02, 1e+03]
+  Bounds range     [1e+00, 9e+01]
+  RHS range        [1e+00, 4e+00]
+
+Loaded user MIP start with objective 12976
+
+Presolve removed 269 rows and 103 columns
+Presolve time: 0.01s
+Presolved: 135 rows, 68 columns, 387 nonzeros
+Variable types: 44 continuous, 24 integer (24 binary)
+
+Root relaxation: objective 1.257700e+04, 36 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    12577.000000 12577.0000  0.00%     -    0s
+
+Explored 1 nodes (36 simplex iterations) in 0.01 seconds (0.00 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 2: 12577 12976 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.257700000000e+04, best bound 1.257700000000e+04, gap 0.0000%
+
+User-callback calls 1121, time in user-callback 0.00 sec

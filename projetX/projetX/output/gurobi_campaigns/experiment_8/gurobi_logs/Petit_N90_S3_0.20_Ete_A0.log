@@ -1,0 +1,86 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:59:49 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N90_S3_0.20_Ete_A0.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  1
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 2765 rows, 1398 columns and 14716 nonzeros (Min)
+Model fingerprint: 0xa26ebc3f
+Model has 466 linear objective coefficients
+Variable types: 932 continuous, 466 integer (466 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 5e+01]
+  Objective range  [1e+03, 2e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 107 rows and 28 columns
+Presolve time: 0.05s
+Presolved: 2658 rows, 1370 columns, 13815 nonzeros
+Variable types: 908 continuous, 462 integer (462 binary)
+
+Root relaxation: objective 1.545188e+06, 1383 iterations, 0.03 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1545187.96    0   26          - 1545187.96      -     -    0s
+     0     0 1551071.50    0   39          - 1551071.50      -     -    0s
+     0     0 1551531.96    0   39          - 1551531.96      -     -    0s
+     0     0 1551531.96    0   39          - 1551531.96      -     -    0s
+     0     0 1551588.76    0   67          - 1551588.76      -     -    0s
+     0     0 1551697.12    0   67          - 1551697.12      -     -    0s
+     0     0 1553753.35    0   59          - 1553753.35      -     -    0s
+     0     0 1557777.37    0   69          - 1557777.37      -     -    0s
+     0     0 1558059.90    0   86          - 1558059.90      -     -    0s
+     0     0 1558063.29    0   96          - 1558063.29      -     -    0s
+     0     0 1559070.25    0   89          - 1559070.25      -     -    0s
+     0     0 1559600.50    0   97          - 1559600.50      -     -    0s
+     0     0 1559612.01    0   96          - 1559612.01      -     -    0s
+     0     0 1560502.34    0   75          - 1560502.34      -     -    0s
+     0     0 1560580.91    0   82          - 1560580.91      -     -    0s
+     0     0 1560582.56    0   85          - 1560582.56      -     -    0s
+     0     0 1560582.56    0   85          - 1560582.56      -     -    0s
+     0     0 1560623.23    0   85          - 1560623.23      -     -    0s
+     0     0 1560623.23    0   85          - 1560623.23      -     -    0s
+     0     2 1560899.18    0   85          - 1560899.18      -     -    0s
+H   32    35                    2065035.0000 1561697.58  24.4%  79.8    1s
+H   41    44                    1940650.0000 1561697.58  19.5%  76.0    1s
+H   50    53                    1728205.0000 1561697.58  9.63%  80.0    1s
+H  298   202                    1711105.0000 1579579.77  7.69%  65.9    1s
+H  303   184                    1683514.0000 1579579.77  6.17%  66.0    1s
+H  456   240                    1679593.0000 1592693.41  5.17%  69.2    2s
+  1768    90     cutoff   13      1679593.00 1643688.34  2.14%  63.6    5s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 15
+  MIR: 31
+  Flow cover: 21
+  Inf proof: 1
+
+Explored 1987 nodes (123967 simplex iterations) in 5.40 seconds (7.88 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 6: 1.67959e+06 1.68351e+06 1.71111e+06 ... 2.06504e+06
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.679593000000e+06, best bound 1.679593000000e+06, gap 0.0000%
+
+User-callback calls 5016, time in user-callback 0.00 sec

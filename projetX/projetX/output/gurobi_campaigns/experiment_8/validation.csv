@@ -1,0 +1,63 @@
+check,instance,expected,got,note,result
+1_optimum,Petit_N60_S1_0.15_Ete,76.3072,76.3072,status 2 0.9s,PASS
+3_bound,Petit_N60_S1_0.15_Ete,<= 76.3072,71.2839,,PASS
+1_optimum,Petit_N60_S1_0.15_Hiver,69.5966,69.5966,status 2 0.2s,PASS
+3_bound,Petit_N60_S1_0.15_Hiver,<= 69.5966,66.4679,,PASS
+1_optimum,Petit_N60_S1_0.20_Ete,68.7214,68.7214,status 2 0.0s,PASS
+3_bound,Petit_N60_S1_0.20_Ete,<= 68.7214,68.7214,,PASS
+1_optimum,Petit_N60_S1_0.20_Hiver,73.6196,73.6196,status 2 0.1s,PASS
+3_bound,Petit_N60_S1_0.20_Hiver,<= 73.6196,71.5715,,PASS
+1_optimum,Petit_N60_S1_0.25_Ete,91.9443,91.9443,status 2 0.8s,PASS
+3_bound,Petit_N60_S1_0.25_Ete,<= 91.9443,88.1453,,PASS
+1_optimum,Petit_N60_S1_0.25_Hiver,85.2237,85.2237,status 2 1.4s,PASS
+3_bound,Petit_N60_S1_0.25_Hiver,<= 85.2237,80.1656,,PASS
+1_optimum,Petit_N60_S2_0.15_Ete,91.1904,91.1904,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.15_Ete,<= 91.1904,91.1904,,PASS
+1_optimum,Petit_N60_S2_0.15_Hiver,95.7917,95.7917,status 2 0.4s,PASS
+3_bound,Petit_N60_S2_0.15_Hiver,<= 95.7917,88.7083,,PASS
+1_optimum,Petit_N60_S2_0.20_Ete,88.1263,88.1263,status 2 0.2s,PASS
+3_bound,Petit_N60_S2_0.20_Ete,<= 88.1263,86.7465,,PASS
+1_optimum,Petit_N60_S2_0.20_Hiver,101.4188,101.4188,status 2 0.2s,PASS
+3_bound,Petit_N60_S2_0.20_Hiver,<= 101.4188,100.5289,,PASS
+1_optimum,Petit_N60_S2_0.25_Ete,108.6486,108.6486,status 2 0.1s,PASS
+3_bound,Petit_N60_S2_0.25_Ete,<= 108.6486,108.1835,,PASS
+1_optimum,Petit_N60_S2_0.25_Hiver,136.6732,136.6732,status 2 0.8s,PASS
+3_bound,Petit_N60_S2_0.25_Hiver,<= 136.6732,130.1281,,PASS
+1_optimum,Petit_N60_S3_0.15_Ete,70.5051,70.5051,status 2 0.0s,PASS
+3_bound,Petit_N60_S3_0.15_Ete,<= 70.5051,70.5051,,PASS
+1_optimum,Petit_N60_S3_0.15_Hiver,100.2944,100.2944,status 2 0.0s,PASS
+3_bound,Petit_N60_S3_0.15_Hiver,<= 100.2944,100.2944,,PASS
+1_optimum,Petit_N60_S3_0.20_Ete,138.8364,138.8364,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.20_Ete,<= 138.8364,138.6126,,PASS
+1_optimum,Petit_N60_S3_0.20_Hiver,128.2682,128.2682,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.20_Hiver,<= 128.2682,125.7743,,PASS
+1_optimum,Petit_N60_S3_0.25_Ete,136.8759,136.8759,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.25_Ete,<= 136.8759,136.8759,,PASS
+1_optimum,Petit_N60_S3_0.25_Hiver,152.1394,152.1394,status 2 0.1s,PASS
+3_bound,Petit_N60_S3_0.25_Hiver,<= 152.1394,151.5397,,PASS
+2_reductions,Petit_N75_S2_0.25_Ete,114.7021,114.7021 / 114.7021,status reduced 2 loose 2,PASS
+3_bound,Petit_N75_S2_0.25_Ete,<= 114.7021,114.692,root 112.0569 regional 114.6920,PASS
+2_reductions,Petit_N75_S3_0.20_Hiver,149.1192,149.1192 / 149.1192,status reduced 2 loose 2,PASS
+3_bound,Petit_N75_S3_0.20_Hiver,<= 149.1192,149.1192,root 145.7630 regional 149.1192,PASS
+2_reductions,Petit_N75_S3_0.20_Ete,190.2345,190.2345 / 190.2345,status reduced 2 loose 9,PASS
+3_bound,Petit_N75_S3_0.20_Ete,<= 190.2345,190.2345,root 175.9170 regional 190.2345,PASS
+2_reductions,Petit_N75_S3_0.25_Hiver,186.226,186.226 / 186.226,status reduced 2 loose 2,PASS
+3_bound,Petit_N75_S3_0.25_Hiver,<= 186.2260,182.6239,root 179.1984 regional 182.6239,PASS
+2_reductions,Petit_N90_S3_0.15_Hiver,122.2054,122.2054 / 122.2054,status reduced 2 loose 2,PASS
+3_bound,Petit_N90_S3_0.15_Hiver,<= 122.2054,122.2054,root 122.2054 regional 122.2054,PASS
+2_reductions,Petit_N90_S3_0.15_Ete,125.0133,125.0133 / 125.0133,status reduced 2 loose 2,PASS
+3_bound,Petit_N90_S3_0.15_Ete,<= 125.0133,122.0766,root 120.1442 regional 122.0766,PASS
+2_reductions,Petit_N90_S3_0.20_Hiver,158.3993,158.3993 / 158.3993,status reduced 2 loose 2,PASS
+3_bound,Petit_N90_S3_0.20_Hiver,<= 158.3993,158.3993,root 155.3906 regional 158.3993,PASS
+2_reductions,Petit_N90_S3_0.20_Ete,167.9593,167.9593 / 167.9593,status reduced 2 loose 2,PASS
+3_bound,Petit_N90_S3_0.20_Ete,<= 167.9593,159.3799,root 154.5188 regional 159.3799,PASS
+2_reductions,Moyen_N150_S6_0.15_Ete,173.101,173.101 / 173.101,status reduced 2 loose 2,PASS
+3_bound,Moyen_N150_S6_0.15_Ete,<= 173.1010,173.101,root 173.0696 regional 173.1010,PASS
+4_infeasible,Moyen_N150_S6_0.25_Hiver,INFEASIBLE,3,reduced model; independent proof: charges à plus de l_max_depart de toutes les sources : [14],PASS
+4_no_network,Moyen_N150_S6_0.25_Hiver,no network,,"loose model, status 9",PASS
+4_infeasible,Moyen_N200_S4_0.15_Ete,INFEASIBLE,3,"reduced model; independent proof: charges à plus de l_max_depart de toutes les sources : [25, ",PASS
+4_no_network,Moyen_N200_S4_0.15_Ete,no network,,"loose model, status 9",PASS
+4_infeasible,Moyen_N200_S4_0.25_Hiver,INFEASIBLE,3,reduced model; independent proof: charges à plus de l_max_depart de toutes les sources : [29],PASS
+4_no_network,Moyen_N200_S4_0.25_Hiver,no network,,"loose model, status 9",PASS
+4_infeasible,Moyen_N200_S4_0.15_Hiver,INFEASIBLE,3,"reduced model; independent proof: charges à plus de l_max_depart de toutes les sources : [28, ",PASS
+4_no_network,Moyen_N200_S4_0.15_Hiver,no network,,"loose model, status 9",PASS

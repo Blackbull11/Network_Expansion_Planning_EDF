@@ -1,0 +1,55 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:58:15 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N75_S3_0.25_Ete_A2.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  3
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1182 rows, 513 columns and 3816 nonzeros (Min)
+Model fingerprint: 0xedb4ff09
+Model has 171 linear objective coefficients
+Variable types: 342 continuous, 171 integer (171 binary)
+Coefficient statistics:
+  Matrix range     [5e-01, 5e+01]
+  Objective range  [5e+03, 2e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 1.46187e+06
+
+Presolve removed 518 rows and 182 columns
+Presolve time: 0.02s
+Presolved: 664 rows, 331 columns, 2199 nonzeros
+Variable types: 211 continuous, 120 integer (120 binary)
+
+Root relaxation: objective 1.331358e+06, 240 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    1331358.0000 1331358.00  0.00%     -    0s
+
+Explored 1 nodes (240 simplex iterations) in 0.02 seconds (0.02 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 2: 1.33136e+06 1.46187e+06 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.331358000000e+06, best bound 1.331358000000e+06, gap 0.0000%
+
+User-callback calls 1264, time in user-callback 0.00 sec

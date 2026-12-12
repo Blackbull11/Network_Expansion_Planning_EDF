@@ -1,0 +1,55 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 15:29:38 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\g18_mixte_c50_s3_A1.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  2
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1138 rows, 447 columns and 3568 nonzeros (Min)
+Model fingerprint: 0xa9650648
+Model has 149 linear objective coefficients
+Variable types: 298 continuous, 149 integer (149 binary)
+Coefficient statistics:
+  Matrix range     [4e-02, 1e+02]
+  Objective range  [5e+01, 3e+03]
+  Bounds range     [1e+00, 1e+02]
+  RHS range        [1e+00, 2e+01]
+
+Loaded user MIP start with objective 27909
+
+Presolve removed 629 rows and 216 columns
+Presolve time: 0.02s
+Presolved: 509 rows, 231 columns, 1555 nonzeros
+Variable types: 148 continuous, 83 integer (82 binary)
+
+Root relaxation: objective 2.643000e+04, 201 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    26430.000000 26430.0000  0.00%     -    0s
+
+Explored 1 nodes (201 simplex iterations) in 0.03 seconds (0.01 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 2: 26430 27909 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 2.643000000000e+04, best bound 2.643000000000e+04, gap 0.0000%
+
+User-callback calls 1060, time in user-callback 0.00 sec

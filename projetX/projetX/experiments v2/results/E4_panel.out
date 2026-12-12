@@ -1,0 +1,24 @@
+=== bounds_panel: 8 instances, cfg={'time_limit': 1800.0, 'threads': 3, 'cut_time': 120, 'lr1_time': 30, 'lr2': True, 'lr2_time': 120, 'cg': True, 'cg_time': 300}, workers=1, stop_after=None
+[01:00:00] sur batterie (23 %) : aucun nouveau lancement
+[01:10:00] sur batterie (21 %) : aucun nouveau lancement
+[01:11:39] start bounds Moyen_N150_S2_0.15_Ete
+[01:17:36] done  bounds Moyen_N150_S2_0.15_Ete: BOUND J=None LB=None t=355.5s failures=0
+[01:17:37] start bounds Moyen_N150_S2_0.20_Ete
+[01:24:53] done  bounds Moyen_N150_S2_0.20_Ete: BOUND J=None LB=None t=435.7s failures=0
+[01:24:54] start bounds Moyen_N150_S2_0.25_Ete
+[01:32:12] done  bounds Moyen_N150_S2_0.25_Ete: BOUND J=None LB=None t=436.4s failures=0
+[01:32:12] start bounds Moyen_N200_S2_0.25_Hiver
+[01:39:41] done  bounds Moyen_N200_S2_0.25_Hiver: BOUND J=None LB=None t=448.0s failures=0
+[01:39:42] start bounds Moyen_N250_S6_0.25_Hiver
+[02:50:55] VEILLE détectée (3908 s) : relance de ['Moyen_N250_S6_0.25_Hiver']
+[02:50:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[11:05:00] sur batterie (28 %) : aucun nouveau lancement
+[11:12:48] start bounds Moyen_N250_S6_0.25_Hiver
+[11:19:09] done  bounds Moyen_N250_S6_0.25_Hiver: BOUND J=None LB=None t=379.3s failures=0
+[11:19:09] start bounds Grand_N500_S3_0.15_Hiver
+[11:26:51] done  bounds Grand_N500_S3_0.15_Hiver: BOUND J=None LB=None t=460.5s failures=0
+[11:26:52] start bounds Grand_N600_S6_0.20_Ete
+[11:35:22] done  bounds Grand_N600_S6_0.20_Ete: BOUND J=None LB=None t=508.1s failures=0
+[11:35:23] start bounds TrèsGrand_N2000_S12_0.15_Ete
+[11:47:33] done  bounds TrèsGrand_N2000_S12_0.15_Ete: BOUND J=None LB=None t=728.8s failures=0
+=== fin

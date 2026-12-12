@@ -1,0 +1,65 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 17:00:42 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N75_S2_0.25_Hiver_A3.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  4
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1555 rows, 720 columns and 5893 nonzeros (Min)
+Model fingerprint: 0x2afcc18a
+Model has 240 linear objective coefficients
+Variable types: 480 continuous, 240 integer (240 binary)
+Coefficient statistics:
+  Matrix range     [2e-01, 5e+01]
+  Objective range  [2e+03, 1e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 1.26415e+06
+
+Presolve removed 578 rows and 160 columns
+Presolve time: 0.02s
+Presolved: 977 rows, 560 columns, 4093 nonzeros
+Variable types: 372 continuous, 188 integer (188 binary)
+
+Root relaxation: objective 1.252879e+06, 450 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1252879.12    0   12 1264145.00 1252879.12  0.89%     -    0s
+     0     0     cutoff    0      1264145.00 1264145.00  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Implied bound: 4
+  MIR: 10
+  Flow cover: 12
+  Flow path: 2
+  RLT: 1
+  Relax-and-lift: 2
+
+Explored 1 nodes (513 simplex iterations) in 0.04 seconds (0.04 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 1: 1.26415e+06 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.264145000000e+06, best bound 1.264145000000e+06, gap 0.0000%
+
+User-callback calls 654, time in user-callback 0.00 sec

@@ -1,0 +1,247 @@
+=== final_PM: 104 instances, cfg={'time_limit': 900.0, 'threads': 4}, workers=1, stop_after=None
+[13:21:37] start final Petit_N60_S1_0.15_Ete
+[13:21:49] done  final Petit_N60_S1_0.15_Ete: OPTIMAL J=76.307 LB=76.307 t=11.4s failures=0
+[13:21:50] start final Petit_N60_S2_0.15_Ete
+[13:21:54] done  final Petit_N60_S2_0.15_Ete: OPTIMAL J=91.19 LB=91.19 t=2.9s failures=0
+[13:21:55] start final Petit_N60_S3_0.15_Ete
+[13:21:58] erreur de licence sur Petit_N60_S3_0.15_Ete : attente puis relance
+[13:21:58] start final Petit_N60_S3_0.15_Ete
+[13:22:01] done  final Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=1.7s failures=0
+[13:22:02] start final Petit_N60_S1_0.15_Hiver
+[13:22:13] done  final Petit_N60_S1_0.15_Hiver: OPTIMAL J=69.597 LB=69.597 t=10.3s failures=0
+[13:22:14] start final Petit_N60_S2_0.15_Hiver
+[13:22:19] done  final Petit_N60_S2_0.15_Hiver: OPTIMAL J=95.792 LB=95.792 t=3.9s failures=0
+[13:22:20] start final Petit_N60_S3_0.15_Hiver
+[13:22:23] done  final Petit_N60_S3_0.15_Hiver: OPTIMAL J=100.294 LB=100.294 t=1.6s failures=0
+[13:22:23] start final Petit_N75_S1_0.15_Hiver
+[13:22:36] done  final Petit_N75_S1_0.15_Hiver: OPTIMAL J=72.52 LB=72.52 t=11.7s failures=0
+[13:22:37] start final Petit_N75_S2_0.15_Hiver
+[13:22:49] done  final Petit_N75_S2_0.15_Hiver: OPTIMAL J=97.007 LB=97.007 t=11.4s failures=0
+[13:22:50] start final Petit_N75_S3_0.15_Hiver
+[13:22:54] done  final Petit_N75_S3_0.15_Hiver: OPTIMAL J=102.673 LB=102.673 t=2.7s failures=0
+[13:22:55] start final Petit_N60_S1_0.20_Ete
+[13:22:58] done  final Petit_N60_S1_0.20_Ete: OPTIMAL J=68.721 LB=68.721 t=2.3s failures=0
+[13:22:59] start final Petit_N60_S1_0.20_Hiver
+[13:23:05] done  final Petit_N60_S1_0.20_Hiver: OPTIMAL J=73.62 LB=73.62 t=4.8s failures=0
+[13:23:06] start final Petit_N60_S2_0.20_Ete
+[13:23:11] done  final Petit_N60_S2_0.20_Ete: OPTIMAL J=88.126 LB=88.126 t=3.9s failures=0
+[13:23:12] start final Petit_N60_S2_0.20_Hiver
+[13:23:19] done  final Petit_N60_S2_0.20_Hiver: OPTIMAL J=101.419 LB=101.419 t=5.0s failures=0
+[13:23:19] start final Petit_N60_S3_0.20_Ete
+[13:23:25] done  final Petit_N60_S3_0.20_Ete: OPTIMAL J=138.836 LB=138.836 t=4.2s failures=0
+[13:23:25] start final Petit_N60_S3_0.20_Hiver
+[13:23:29] done  final Petit_N60_S3_0.20_Hiver: OPTIMAL J=128.268 LB=128.268 t=1.9s failures=0
+[13:23:29] start final Petit_N75_S1_0.15_Ete
+[13:23:43] done  final Petit_N75_S1_0.15_Ete: OPTIMAL J=73.618 LB=73.619 t=11.9s failures=0
+[13:23:43] start final Petit_N75_S2_0.15_Ete
+[13:23:54] done  final Petit_N75_S2_0.15_Ete: OPTIMAL J=123.326 LB=123.326 t=9.3s failures=0
+[13:23:54] start final Petit_N75_S3_0.15_Ete
+[13:24:05] done  final Petit_N75_S3_0.15_Ete: OPTIMAL J=120.479 LB=120.479 t=9.2s failures=0
+[13:24:05] start final Petit_N90_S1_0.15_Ete
+[13:24:18] done  final Petit_N90_S1_0.15_Ete: OPTIMAL J=78.068 LB=78.068 t=11.8s failures=0
+[13:30:00] sur batterie (23 %) : aucun nouveau lancement
+[13:40:00] sur batterie (19 %) : aucun nouveau lancement
+[13:42:17] start final Petit_N90_S1_0.15_Hiver
+[13:42:29] done  final Petit_N90_S1_0.15_Hiver: OPTIMAL J=73.18 LB=73.18 t=11.1s failures=0
+[13:42:30] start final Petit_N90_S2_0.15_Ete
+[13:42:43] done  final Petit_N90_S2_0.15_Ete: OPTIMAL J=132.945 LB=132.945 t=11.3s failures=0
+[13:42:43] start final Petit_N90_S2_0.15_Hiver
+[13:42:51] done  final Petit_N90_S2_0.15_Hiver: OPTIMAL J=97.205 LB=97.205 t=6.0s failures=0
+[13:42:51] start final Petit_N90_S3_0.15_Ete
+[13:43:04] done  final Petit_N90_S3_0.15_Ete: OPTIMAL J=125.013 LB=125.013 t=11.7s failures=0
+[13:43:05] start final Petit_N90_S3_0.15_Hiver
+[13:43:11] done  final Petit_N90_S3_0.15_Hiver: OPTIMAL J=122.205 LB=122.205 t=4.7s failures=0
+[13:43:11] start final Petit_N60_S1_0.25_Hiver
+[13:43:24] done  final Petit_N60_S1_0.25_Hiver: OPTIMAL J=85.224 LB=85.224 t=11.6s failures=0
+[13:43:25] start final Petit_N60_S2_0.25_Hiver
+[13:43:35] done  final Petit_N60_S2_0.25_Hiver: OPTIMAL J=136.673 LB=136.673 t=8.8s failures=0
+[13:43:35] start final Petit_N60_S3_0.25_Hiver
+[13:43:39] done  final Petit_N60_S3_0.25_Hiver: OPTIMAL J=152.139 LB=152.139 t=1.8s failures=0
+[13:43:39] start final Petit_N75_S1_0.20_Hiver
+[13:43:52] done  final Petit_N75_S1_0.20_Hiver: OPTIMAL J=89.115 LB=89.115 t=11.7s failures=0
+[13:43:53] start final Petit_N75_S2_0.20_Hiver
+[13:44:06] done  final Petit_N75_S2_0.20_Hiver: OPTIMAL J=127.527 LB=127.527 t=12.0s failures=0
+[13:44:07] start final Petit_N75_S3_0.20_Hiver
+[13:44:17] done  final Petit_N75_S3_0.20_Hiver: OPTIMAL J=149.119 LB=149.119 t=8.3s failures=0
+[13:44:17] start final Petit_N60_S1_0.25_Ete
+[13:44:31] done  final Petit_N60_S1_0.25_Ete: OPTIMAL J=91.944 LB=91.944 t=11.7s failures=0
+[13:44:31] start final Petit_N60_S2_0.25_Ete
+[13:44:36] done  final Petit_N60_S2_0.25_Ete: OPTIMAL J=108.649 LB=108.649 t=3.7s failures=0
+[13:44:37] start final Petit_N60_S3_0.25_Ete
+[13:44:46] done  final Petit_N60_S3_0.25_Ete: OPTIMAL J=136.876 LB=136.876 t=7.3s failures=0
+[13:44:46] start final Petit_N75_S1_0.20_Ete
+[13:44:58] done  final Petit_N75_S1_0.20_Ete: OPTIMAL J=80.068 LB=80.068 t=10.0s failures=0
+[13:44:58] start final Petit_N75_S2_0.20_Ete
+[13:45:04] done  final Petit_N75_S2_0.20_Ete: OPTIMAL J=106.216 LB=106.216 t=4.3s failures=0
+[13:45:05] start final Petit_N75_S3_0.20_Ete
+[13:45:13] done  final Petit_N75_S3_0.20_Ete: OPTIMAL J=190.234 LB=190.234 t=6.4s failures=0
+[13:45:13] start final Petit_N75_S1_0.25_Ete
+[13:45:27] done  final Petit_N75_S1_0.25_Ete: OPTIMAL J=106.312 LB=106.312 t=11.8s failures=0
+[13:45:28] start final Petit_N75_S2_0.25_Ete
+[13:45:39] done  final Petit_N75_S2_0.25_Ete: OPTIMAL J=114.702 LB=114.702 t=8.7s failures=0
+[13:45:39] start final Petit_N75_S3_0.25_Ete
+[13:45:48] done  final Petit_N75_S3_0.25_Ete: OPTIMAL J=133.136 LB=133.136 t=7.3s failures=0
+[13:45:49] start final Petit_N90_S1_0.20_Ete
+[13:45:59] done  final Petit_N90_S1_0.20_Ete: OPTIMAL J=79.174 LB=79.174 t=8.9s failures=0
+[13:46:00] start final Petit_N90_S1_0.20_Hiver
+[13:46:13] done  final Petit_N90_S1_0.20_Hiver: OPTIMAL J=90.706 LB=90.706 t=12.1s failures=0
+[13:46:14] start final Petit_N90_S2_0.20_Ete
+[13:46:20] erreur de licence sur Petit_N90_S2_0.20_Ete : attente puis relance
+[13:46:20] start final Petit_N90_S2_0.20_Ete
+[13:46:29] done  final Petit_N90_S2_0.20_Ete: OPTIMAL J=96.817 LB=96.817 t=6.8s failures=0
+[13:46:29] start final Petit_N90_S2_0.20_Hiver
+[13:46:43] done  final Petit_N90_S2_0.20_Hiver: OPTIMAL J=136.668 LB=136.668 t=12.3s failures=0
+[13:46:44] start final Petit_N90_S3_0.20_Ete
+[13:47:08] done  final Petit_N90_S3_0.20_Ete: OPTIMAL J=167.959 LB=167.959 t=22.2s failures=0
+[13:47:08] start final Petit_N90_S3_0.20_Hiver
+[13:47:23] done  final Petit_N90_S3_0.20_Hiver: OPTIMAL J=158.399 LB=158.399 t=12.7s failures=0
+[13:47:23] start final Petit_N75_S1_0.25_Hiver
+[13:47:37] done  final Petit_N75_S1_0.25_Hiver: OPTIMAL J=94.218 LB=94.218 t=12.4s failures=0
+[13:47:38] start final Petit_N75_S2_0.25_Hiver
+[13:47:42] done  final Petit_N75_S2_0.25_Hiver: OPTIMAL J=126.415 LB=126.414 t=2.5s failures=0
+[13:47:42] start final Petit_N75_S3_0.25_Hiver
+[13:47:54] done  final Petit_N75_S3_0.25_Hiver: OPTIMAL J=186.226 LB=186.226 t=10.1s failures=0
+[13:47:54] start final Petit_N90_S1_0.25_Ete
+[13:48:08] done  final Petit_N90_S1_0.25_Ete: OPTIMAL J=111.216 LB=111.216 t=12.5s failures=0
+[13:48:09] start final Petit_N90_S1_0.25_Hiver
+[13:52:15] done  final Petit_N90_S1_0.25_Hiver: OPTIMAL J=101.496 LB=101.496 t=244.0s failures=0
+[13:52:15] start final Petit_N90_S2_0.25_Ete
+[13:52:32] done  final Petit_N90_S2_0.25_Ete: OPTIMAL J=144.718 LB=144.718 t=15.7s failures=0
+[13:52:33] start final Petit_N90_S2_0.25_Hiver
+[13:52:46] done  final Petit_N90_S2_0.25_Hiver: OPTIMAL J=148.634 LB=148.634 t=11.8s failures=0
+[13:52:47] start final Petit_N90_S3_0.25_Ete
+[13:52:55] done  final Petit_N90_S3_0.25_Ete: OPTIMAL J=156.744 LB=156.744 t=7.3s failures=0
+[13:52:56] start final Petit_N90_S3_0.25_Hiver
+[13:53:09] done  final Petit_N90_S3_0.25_Hiver: OPTIMAL J=180.091 LB=180.091 t=12.5s failures=0
+[13:53:10] start final Moyen_N150_S2_0.15_Ete
+[13:54:16] done  final Moyen_N150_S2_0.15_Ete: OPTIMAL J=164.307 LB=164.307 t=65.1s failures=0
+[13:54:17] start final Moyen_N150_S2_0.15_Hiver
+[13:57:55] done  final Moyen_N150_S2_0.15_Hiver: OPTIMAL J=161.909 LB=161.909 t=216.5s failures=0
+[13:57:55] start final Moyen_N150_S4_0.15_Ete
+[13:58:20] done  final Moyen_N150_S4_0.15_Ete: OPTIMAL J=198.963 LB=198.963 t=23.3s failures=0
+[13:58:20] start final Moyen_N150_S4_0.15_Hiver
+[13:58:39] done  final Moyen_N150_S4_0.15_Hiver: OPTIMAL J=186.524 LB=186.524 t=17.6s failures=0
+[13:58:39] start final Moyen_N150_S6_0.15_Ete
+[13:58:45] done  final Moyen_N150_S6_0.15_Ete: OPTIMAL J=173.101 LB=173.101 t=4.7s failures=0
+[13:58:46] start final Moyen_N150_S6_0.15_Hiver
+[13:58:59] done  final Moyen_N150_S6_0.15_Hiver: OPTIMAL J=225.043 LB=225.043 t=12.6s failures=0
+[13:59:00] start final Moyen_N150_S2_0.20_Ete
+[14:04:58] done  final Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=357.0s failures=0
+[14:04:59] start final Moyen_N150_S2_0.20_Hiver
+[14:11:19] done  final Moyen_N150_S2_0.20_Hiver: OPTIMAL J=185.027 LB=185.027 t=378.4s failures=0
+[14:11:19] start final Moyen_N150_S4_0.20_Ete
+[14:12:08] done  final Moyen_N150_S4_0.20_Ete: OPTIMAL J=209.677 LB=209.677 t=46.4s failures=0
+[14:12:08] start final Moyen_N150_S4_0.20_Hiver
+[14:13:35] done  final Moyen_N150_S4_0.20_Hiver: OPTIMAL J=247.614 LB=247.614 t=85.2s failures=0
+[14:13:36] start final Moyen_N150_S6_0.20_Ete
+[14:17:44] done  final Moyen_N150_S6_0.20_Ete: OPTIMAL J=293.474 LB=293.475 t=246.9s failures=0
+[14:17:45] start final Moyen_N150_S6_0.20_Hiver
+[14:17:54] done  final Moyen_N150_S6_0.20_Hiver: OPTIMAL J=260.471 LB=260.471 t=7.7s failures=0
+[14:17:54] start final Moyen_N200_S2_0.15_Ete
+[14:29:19] VEILLE détectée (141 s) : relance de ['Moyen_N200_S2_0.15_Ete']
+[14:29:21] start final Moyen_N200_S2_0.15_Ete
+[14:36:07] VEILLE détectée (73 s) : relance de ['Moyen_N200_S2_0.15_Ete']
+[14:36:09] start final Moyen_N200_S2_0.15_Ete
+[14:51:18] done  final Moyen_N200_S2_0.15_Ete: FEASIBLE J=193.062 LB=187.527 t=908.0s failures=1
+[14:51:19] start final Moyen_N200_S2_0.15_Hiver
+[14:52:01] done  final Moyen_N200_S2_0.15_Hiver: OPTIMAL J=171.066 LB=171.066 t=39.9s failures=1
+[14:52:01] start final Moyen_N200_S6_0.15_Ete
+[14:52:23] done  final Moyen_N200_S6_0.15_Ete: OPTIMAL J=249.488 LB=249.488 t=19.8s failures=1
+[14:52:23] start final Moyen_N200_S6_0.15_Hiver
+[14:52:40] done  final Moyen_N200_S6_0.15_Hiver: OPTIMAL J=263.133 LB=263.133 t=15.5s failures=1
+[14:52:41] start final Moyen_N150_S2_0.25_Ete
+[15:07:31] VEILLE détectée (844 s) : relance de ['Moyen_N150_S2_0.25_Ete']
+[15:07:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:33] start final Moyen_N150_S2_0.25_Ete
+[15:11:01] done  final Moyen_N150_S2_0.25_Ete: OPTIMAL J=191.144 LB=191.144 t=147.0s failures=1
+[15:11:01] start final Moyen_N150_S2_0.25_Hiver
+[15:18:03] done  final Moyen_N150_S2_0.25_Hiver: OPTIMAL J=213.351 LB=213.351 t=419.5s failures=1
+[15:18:03] start final Moyen_N150_S4_0.25_Ete
+[15:19:31] done  final Moyen_N150_S4_0.25_Ete: OPTIMAL J=273.613 LB=273.613 t=86.4s failures=1
+[15:19:31] start final Moyen_N150_S4_0.25_Hiver
+[15:20:08] done  final Moyen_N150_S4_0.25_Hiver: OPTIMAL J=272.488 LB=272.488 t=35.4s failures=1
+[15:20:08] start final Moyen_N150_S6_0.25_Ete
+[15:21:45] done  final Moyen_N150_S6_0.25_Ete: OPTIMAL J=338.426 LB=338.426 t=95.5s failures=1
+[15:21:46] start final Moyen_N250_S2_0.15_Ete
+[15:36:56] done  final Moyen_N250_S2_0.15_Ete: FEASIBLE J=196.41 LB=193.292 t=909.2s failures=2
+[15:36:56] start final Moyen_N250_S2_0.15_Hiver
+[15:52:05] done  final Moyen_N250_S2_0.15_Hiver: FEASIBLE J=234.628 LB=226.663 t=907.2s failures=3
+[15:52:05] start final Moyen_N250_S4_0.15_Ete
+[16:07:12] done  final Moyen_N250_S4_0.15_Ete: FEASIBLE J=283.367 LB=272.679 t=905.9s failures=4
+[16:07:13] start final Moyen_N250_S4_0.15_Hiver
+[16:22:16] done  final Moyen_N250_S4_0.15_Hiver: FEASIBLE J=283.195 LB=281.405 t=902.2s failures=5
+[16:22:17] start final Moyen_N250_S6_0.15_Ete
+[16:37:25] done  final Moyen_N250_S6_0.15_Ete: FEASIBLE J=365.685 LB=349.423 t=906.3s failures=6
+[16:37:25] start final Moyen_N250_S6_0.15_Hiver
+[16:43:27] done  final Moyen_N250_S6_0.15_Hiver: OPTIMAL J=287.956 LB=287.957 t=360.0s failures=6
+[16:43:27] start final Moyen_N200_S2_0.20_Ete
+[16:58:34] done  final Moyen_N200_S2_0.20_Ete: FEASIBLE J=204.876 LB=199.239 t=905.2s failures=7
+[16:58:34] start final Moyen_N200_S2_0.20_Hiver
+[17:05:12] done  final Moyen_N200_S2_0.20_Hiver: OPTIMAL J=217.66 LB=217.66 t=396.3s failures=7
+[17:05:13] start final Moyen_N200_S4_0.20_Ete
+[17:07:15] done  final Moyen_N200_S4_0.20_Ete: OPTIMAL J=301.679 LB=301.679 t=121.1s failures=7
+[17:07:16] start final Moyen_N200_S4_0.20_Hiver
+[17:11:59] done  final Moyen_N200_S4_0.20_Hiver: OPTIMAL J=334.005 LB=334.005 t=281.9s failures=7
+[17:12:00] start final Moyen_N200_S6_0.20_Ete
+[17:25:17] done  final Moyen_N200_S6_0.20_Ete: OPTIMAL J=316.016 LB=316.016 t=796.2s failures=7
+[17:25:18] start final Moyen_N200_S6_0.20_Hiver
+[17:26:28] done  final Moyen_N200_S6_0.20_Hiver: OPTIMAL J=321.427 LB=321.427 t=68.9s failures=7
+[17:26:28] start final Moyen_N200_S2_0.25_Ete
+[19:45:31] VEILLE détectée (8337 s) : relance de ['Moyen_N200_S2_0.25_Ete']
+[19:45:34] start final Moyen_N200_S2_0.25_Ete
+[20:35:57] VEILLE détectée (3010 s) : relance de ['Moyen_N200_S2_0.25_Ete']
+[20:35:58] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:36:28] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:36:58] start final Moyen_N200_S2_0.25_Ete
+[20:50:24] done  final Moyen_N200_S2_0.25_Ete: OPTIMAL J=217.843 LB=217.843 t=801.0s failures=7
+[20:50:25] start final Moyen_N200_S2_0.25_Hiver
+[21:05:22] done  final Moyen_N200_S2_0.25_Hiver: OPTIMAL J=236.646 LB=236.646 t=896.5s failures=7
+[21:05:23] start final Moyen_N200_S4_0.25_Ete
+[21:14:01] done  final Moyen_N200_S4_0.25_Ete: OPTIMAL J=407.231 LB=407.231 t=516.9s failures=7
+[21:14:01] start final Moyen_N200_S6_0.25_Ete
+[21:17:55] done  final Moyen_N200_S6_0.25_Ete: OPTIMAL J=382.925 LB=382.925 t=232.6s failures=7
+[21:17:56] start final Moyen_N200_S6_0.25_Hiver
+[21:24:18] done  final Moyen_N200_S6_0.25_Hiver: OPTIMAL J=367.892 LB=367.892 t=381.0s failures=7
+[21:24:19] start final Moyen_N250_S2_0.20_Ete
+[21:39:24] done  final Moyen_N250_S2_0.20_Ete: FEASIBLE J=220.768 LB=213.346 t=903.5s failures=8
+[21:39:24] start final Moyen_N250_S2_0.20_Hiver
+[21:54:29] done  final Moyen_N250_S2_0.20_Hiver: FEASIBLE J=243.252 LB=236.213 t=903.1s failures=9
+[21:54:29] start final Moyen_N250_S4_0.20_Ete
+[22:00:00] sur batterie (25 %) : aucun nouveau lancement
+[22:00:00] sur batterie (25 %) : aucun nouveau lancement
+[22:05:00] sur batterie (21 %) : aucun nouveau lancement
+[22:05:00] sur batterie (21 %) : aucun nouveau lancement
+[22:36:21] VEILLE détectée (1673 s) : relance de ['Moyen_N250_S4_0.20_Ete']
+[22:36:22] start final Moyen_N250_S4_0.20_Ete
+[23:20:25] VEILLE détectée (2510 s) : relance de ['Moyen_N250_S4_0.20_Ete']
+[23:20:26] start final Moyen_N250_S4_0.20_Ete
+[23:35:30] done  final Moyen_N250_S4_0.20_Ete: FEASIBLE J=315.92 LB=309.659 t=901.2s failures=10
+[23:35:30] start final Moyen_N250_S4_0.20_Hiver
+[23:50:41] done  final Moyen_N250_S4_0.20_Hiver: FEASIBLE J=336.922 LB=332.454 t=909.1s failures=11
+[23:50:41] start final Moyen_N250_S6_0.20_Ete
+[23:57:52] done  final Moyen_N250_S6_0.20_Ete: OPTIMAL J=387.371 LB=387.371 t=429.3s failures=11
+[23:57:52] start final Moyen_N250_S6_0.20_Hiver
+[00:10:09] done  final Moyen_N250_S6_0.20_Hiver: OPTIMAL J=364.866 LB=364.866 t=734.5s failures=11
+[00:10:09] start final Moyen_N250_S2_0.25_Ete
+[00:25:21] done  final Moyen_N250_S2_0.25_Ete: FEASIBLE J=249.803 LB=234.833 t=910.1s failures=12
+[00:25:21] start final Moyen_N250_S2_0.25_Hiver
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:40:25] done  final Moyen_N250_S2_0.25_Hiver: FEASIBLE J=298.543 LB=292.368 t=902.4s failures=13
+[00:45:00] sur batterie (27 %) : aucun nouveau lancement
+[00:55:00] sur batterie (24 %) : aucun nouveau lancement
+[01:05:00] sur batterie (22 %) : aucun nouveau lancement
+[01:11:41] start final Moyen_N250_S4_0.25_Ete
+[01:26:47] done  final Moyen_N250_S4_0.25_Ete: FEASIBLE J=363.239 LB=350.545 t=904.9s failures=14
+[01:26:48] start final Moyen_N250_S4_0.25_Hiver
+[01:41:57] done  final Moyen_N250_S4_0.25_Hiver: FEASIBLE J=376.407 LB=368.035 t=908.2s failures=15
+[01:41:58] start final Moyen_N250_S6_0.25_Ete
+[02:50:55] VEILLE détectée (3908 s) : relance de ['Moyen_N250_S6_0.25_Ete']
+[02:50:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[11:05:00] sur batterie (28 %) : aucun nouveau lancement
+[11:12:48] start final Moyen_N250_S6_0.25_Ete
+[11:27:54] done  final Moyen_N250_S6_0.25_Ete: FEASIBLE J=485.513 LB=464.495 t=904.4s failures=16
+[11:27:54] start final Moyen_N250_S6_0.25_Hiver
+[11:43:01] done  final Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=457.202 t=905.1s failures=17
+=== fin

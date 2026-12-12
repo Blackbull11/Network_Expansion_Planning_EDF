@@ -1,0 +1,18 @@
+=== dec_compact: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'model': 'compact'}, workers=1, stop_after=None
+[15:57:15] start decomp Moyen_N150_S2_0.15_Ete
+[15:58:17] done  decomp Moyen_N150_S2_0.15_Ete: HEURISTIC J=193.56 LB=None t=61.2s failures=0
+[15:58:18] start decomp Moyen_N150_S2_0.20_Ete
+[15:59:21] done  decomp Moyen_N150_S2_0.20_Ete: HEURISTIC J=195.258 LB=None t=61.9s failures=0
+[15:59:22] start decomp Moyen_N150_S2_0.25_Ete
+[15:59:35] done  decomp Moyen_N150_S2_0.25_Ete: HEURISTIC J=210.465 LB=None t=11.7s failures=0
+[15:59:36] start decomp Moyen_N200_S2_0.25_Hiver
+[16:00:21] done  decomp Moyen_N200_S2_0.25_Hiver: HEURISTIC J=248.591 LB=None t=43.9s failures=0
+[16:00:21] start decomp Moyen_N250_S6_0.25_Hiver
+[16:00:30] done  decomp Moyen_N250_S6_0.25_Hiver: HEURISTIC J=486.018 LB=None t=7.4s failures=0
+[16:00:30] start decomp Grand_N500_S3_0.15_Hiver
+[16:01:49] done  decomp Grand_N500_S3_0.15_Hiver: PARTIAL J=361.286 LB=None t=77.6s failures=1
+[16:01:50] start decomp Grand_N600_S6_0.20_Ete
+[16:03:16] done  decomp Grand_N600_S6_0.20_Ete: PARTIAL J=593.3 LB=None t=85.3s failures=2
+[16:03:17] start decomp TrèsGrand_N2000_S12_0.15_Ete
+[16:08:05] done  decomp TrèsGrand_N2000_S12_0.15_Ete: PARTIAL J=1432.088 LB=None t=286.2s failures=3
+=== fin

@@ -1,0 +1,103 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 17:26:28 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Moyen_N150_S4_0.25_Ete_A3.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  4
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 4787 rows, 2406 columns and 31872 nonzeros (Min)
+Model fingerprint: 0x178f47bb
+Model has 802 linear objective coefficients
+Variable types: 1604 continuous, 802 integer (802 binary)
+Coefficient statistics:
+  Matrix range     [4e-01, 5e+01]
+  Objective range  [4e+03, 3e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 2.82357e+06
+
+Presolve removed 226 rows and 69 columns
+Presolve time: 0.13s
+Presolved: 4561 rows, 2337 columns, 29919 nonzeros
+Variable types: 1544 continuous, 793 integer (793 binary)
+
+Root relaxation: objective 2.629086e+06, 2897 iterations, 0.14 seconds (0.15 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2629086.46    0   49 2823574.00 2629086.46  6.89%     -    0s
+H    0     0                    2797501.0000 2629086.46  6.02%     -    0s
+H    0     0                    2786019.0000 2629086.46  5.63%     -    0s
+H    0     0                    2780868.0000 2629086.46  5.46%     -    0s
+     0     0 2638242.96    0   73 2780868.00 2638242.96  5.13%     -    0s
+H    0     0                    2770018.0000 2638350.38  4.75%     -    0s
+H    0     0                    2769586.0000 2638350.38  4.74%     -    0s
+     0     0 2638350.38    0   73 2769586.00 2638350.38  4.74%     -    0s
+     0     0 2639768.89    0  121 2769586.00 2639768.89  4.69%     -    0s
+     0     0 2639995.85    0  117 2769586.00 2639995.85  4.68%     -    0s
+     0     0 2640000.27    0  125 2769586.00 2640000.27  4.68%     -    0s
+     0     0 2640011.67    0  118 2769586.00 2640011.67  4.68%     -    0s
+     0     0 2640012.69    0  117 2769586.00 2640012.69  4.68%     -    0s
+     0     0 2641391.21    0  117 2769586.00 2641391.21  4.63%     -    0s
+     0     0 2641809.70    0  132 2769586.00 2641809.70  4.61%     -    0s
+     0     0 2641848.26    0  113 2769586.00 2641848.26  4.61%     -    0s
+     0     0 2641871.89    0  114 2769586.00 2641871.89  4.61%     -    0s
+     0     0 2642225.11    0  122 2769586.00 2642225.11  4.60%     -    0s
+     0     0 2642385.20    0  113 2769586.00 2642385.20  4.59%     -    0s
+     0     0 2642386.28    0  117 2769586.00 2642386.28  4.59%     -    0s
+     0     0 2642711.58    0  105 2769586.00 2642711.58  4.58%     -    0s
+     0     0 2642784.10    0  138 2769586.00 2642784.10  4.58%     -    0s
+     0     0 2642784.10    0  119 2769586.00 2642784.10  4.58%     -    0s
+     0     0 2642784.10    0  127 2769586.00 2642784.10  4.58%     -    0s
+     0     0 2642858.46    0  127 2769586.00 2642858.46  4.58%     -    0s
+     0     0 2642908.57    0  127 2769586.00 2642908.57  4.57%     -    0s
+     0     0 2642908.57    0  127 2769586.00 2642908.57  4.57%     -    0s
+     0     0 2642908.57    0  142 2769586.00 2642908.57  4.57%     -    1s
+     0     0 2642924.34    0  119 2769586.00 2642924.34  4.57%     -    1s
+H    0     0                    2769558.0000 2642933.12  4.57%     -    1s
+     0     0 2642939.98    0  114 2769558.00 2642939.98  4.57%     -    1s
+     0     0 2642965.23    0  114 2769558.00 2642965.23  4.57%     -    1s
+     0     0 2643005.86    0  114 2769558.00 2643005.86  4.57%     -    1s
+     0     0 2643005.86    0  114 2769558.00 2643005.86  4.57%     -    1s
+H    0     0                    2749291.0000 2643128.96  3.86%     -    1s
+H    0     0                    2738095.0000 2643142.31  3.47%     -    1s
+     0     2 2643142.31    0  114 2738095.00 2643142.31  3.47%     -    1s
+H  251   135                    2736130.0000 2652677.82  3.05%  59.8    2s
+  1023   336     cutoff   17      2736130.00 2679801.71  2.06%  65.6    5s
+  2794   285 2724747.18   18   72 2736130.00 2711339.39  0.91%  60.7   10s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 19
+  Implied bound: 7
+  MIR: 74
+  Flow cover: 48
+  Inf proof: 2
+  Relax-and-lift: 2
+
+Explored 3620 nodes (203140 simplex iterations) in 12.01 seconds (17.32 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 10: 2.73613e+06 2.7381e+06 2.74929e+06 ... 2.82357e+06
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 2.736130000000e+06, best bound 2.736130000000e+06, gap 0.0000%
+
+User-callback calls 9464, time in user-callback 0.03 sec

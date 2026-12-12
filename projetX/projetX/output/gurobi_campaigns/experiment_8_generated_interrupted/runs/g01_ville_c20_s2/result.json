@@ -1,0 +1,210 @@
+{
+ "instance": "g01_ville_c20_s2",
+ "block": "generated",
+ "n_nodes": 37,
+ "n_edges": 68,
+ "n_sources": 2,
+ "n_loads": 20,
+ "status": "OPTIMAL",
+ "proof_rule": "source_decomposition",
+ "J": 28.490000000000002,
+ "LB": 28.490000000000002,
+ "gap": 0.0,
+ "feasible": true,
+ "best_arm": null,
+ "time_prep": 0.005074799992144108,
+ "time_starts": 2.0072031999879982,
+ "time_root": 0.0983047999907285,
+ "time_regional": 0.9949889999988955,
+ "time_restricted": 0.07527470000786707,
+ "time_race": 0.0,
+ "time_total": 3.7199649810791016,
+ "lp_first": 27.335982546736936,
+ "lp_root": 27.407843670751145,
+ "z_dual": 27.40784367075115,
+ "lb_regional": 28.489999999999995,
+ "lb_decomposition": 28.490000000000002,
+ "lb_ext": 28.489999999999995,
+ "n_directed": 10,
+ "n_feeder_cuts": 4,
+ "arcs_full": 136,
+ "arcs_after_reach": 122,
+ "arcs_eliminated": 16,
+ "granularity": 0.01,
+ "parts": 2,
+ "decomposition": {
+  "feasible": true,
+  "J": 28.490000000000002
+ },
+ "error": null,
+ "time_limit": 1200.0,
+ "pendant_parts": 0,
+ "pendant_nodes": 0,
+ "pendant_loads": 0,
+ "reduced_nodes": 36,
+ "reduced_edges": 67,
+ "heuristic_source": "portfolio",
+ "root_rounds": 3,
+ "regional": {
+  "per_q": {
+   "10": 27.40784367075114,
+   "25": 28.489999999999995,
+   "40": 28.489999999999995
+  },
+  "stats": {
+   "10": {
+    "regions": 3,
+    "optimal": 3,
+    "global_rows": 96
+   },
+   "25": {
+    "regions": 2,
+    "optimal": 2,
+    "global_rows": 4
+   },
+   "40": {
+    "regions": 2,
+    "optimal": 2,
+    "global_rows": 4
+   }
+  }
+ },
+ "restricted_arcs": 73,
+ "restricted_status": 2,
+ "starts": {
+  "A1": {
+   "valid": true,
+   "J": 29.66,
+   "time": 0.02531899997848086,
+   "mapped": true
+  },
+  "A2": {
+   "valid": true,
+   "J": 29.96,
+   "time": 0.02394270000513643,
+   "mapped": true
+  },
+  "A3": {
+   "valid": true,
+   "J": 29.2,
+   "time": 0.033962300018174574,
+   "mapped": true
+  },
+  "A4": {
+   "valid": true,
+   "J": 28.98,
+   "time": 0.34473339992109686,
+   "mapped": true
+  },
+  "A5": {
+   "valid": true,
+   "J": 28.490000000000002,
+   "time": 0.07527210001717322,
+   "mapped": true
+  }
+ },
+ "ub_start": 28.490000000000002,
+ "time_decomposition": 0.22567860002163798,
+ "trees": {
+  "0": [
+   [
+    0,
+    14
+   ],
+   [
+    0,
+    20
+   ],
+   [
+    3,
+    23
+   ],
+   [
+    8,
+    11
+   ],
+   [
+    8,
+    15
+   ],
+   [
+    10,
+    12
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    15,
+    25
+   ],
+   [
+    20,
+    23
+   ],
+   [
+    23,
+    25
+   ]
+  ],
+  "1": [
+   [
+    1,
+    13
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    4,
+    19
+   ],
+   [
+    4,
+    30
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    16
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    7,
+    32
+   ],
+   [
+    9,
+    18
+   ],
+   [
+    16,
+    21
+   ],
+   [
+    16,
+    32
+   ],
+   [
+    17,
+    30
+   ]
+  ]
+ }
+}

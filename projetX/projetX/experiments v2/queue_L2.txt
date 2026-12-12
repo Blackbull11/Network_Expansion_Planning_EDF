@@ -1,0 +1,2 @@
+E4_bounds_GT bounds --exp E4 --workers 1 --threads 2 --classes Grand,TrèsGrand --tag bounds_GT --time-limit 1800 --cfg '{"cut_time": 60, "lr1_time": 20}'
+E2_groups feasibility_g --exp E2 --workers 1 --threads 2 --tag feasibility_g --time-limit 900 --cfg '{"group_time": 30, "budget": 300}'

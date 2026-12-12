@@ -1,0 +1,171 @@
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+C:\Users\siand\dev\X_3A\RO_EDF\.venv\Lib\site-packages\numpy\lib\_function_base_impl.py:4608: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Connection timed out after 10011 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - The target principal name is incorrect. (code 60, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Connection timed out after 10015 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Connection timed out after 10003 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: Connection timed out after 10015 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)
+Traceback (most recent call last):
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 796, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 792, in main
+    a.func(a)
+    ~~~~~~^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 790, in <lambda>
+    i.set_defaults(func=lambda a: run_instance(Path(a.path), a.block, a))
+                                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\run_compact_campaign.py", line 294, in run_instance
+    env.start()
+    ~~~~~~~~~^^
+  File "src/gurobipy/env.pxi", line 533, in gurobipy._core.Env.start
+gurobipy._exception.GurobiError: schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - The target principal name is incorrect. (code 60, command POST https://token.gurobi.com/api/v1/tokens)

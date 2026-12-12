@@ -1,0 +1,55 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:52:04 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N60_S3_0.15_Hiver_A4.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  5
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 791 rows, 315 columns and 2241 nonzeros (Min)
+Model fingerprint: 0xcbd132fa
+Model has 105 linear objective coefficients
+Variable types: 210 continuous, 105 integer (105 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+01]
+  Objective range  [1e+04, 3e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 1.00294e+06
+
+Presolve removed 484 rows and 154 columns
+Presolve time: 0.02s
+Presolved: 307 rows, 161 columns, 1103 nonzeros
+Variable types: 89 continuous, 72 integer (72 binary)
+
+Root relaxation: cutoff, 76 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0      1002944.00 1002944.00  0.00%     -    0s
+
+Explored 1 nodes (76 simplex iterations) in 0.02 seconds (0.01 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 1: 1.00294e+06 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.002944000000e+06, best bound 1.002944000000e+06, gap 0.0000%
+
+User-callback calls 1210, time in user-callback 0.00 sec

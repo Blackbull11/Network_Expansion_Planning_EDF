@@ -1,0 +1,82 @@
+{
+ "instance": "Moyen_N200_S4_0.20_Ete",
+ "block": "Moyen",
+ "n_loads": 40,
+ "n_nodes": 200,
+ "n_edges": 581,
+ "status": "OPTIMAL",
+ "proof": "compact start",
+ "J": 301.6791,
+ "LB": 301.6791,
+ "gap": 0.0,
+ "feasible": true,
+ "compact_J": 301.6791,
+ "compact_LB": 301.6791,
+ "compact_status": 2,
+ "time_compact": 29.618160247802734,
+ "root_lp": 301.6791,
+ "root_lb": 183.33553519997247,
+ "root_converged": false,
+ "time_root": 120.05670666694641,
+ "root_columns": 185,
+ "enum_threshold": null,
+ "enum_columns": null,
+ "enum_complete": null,
+ "time_enum": null,
+ "nodes": 1,
+ "iterations": 9,
+ "pricings": 40,
+ "pricings_not_proven": 5,
+ "time_pricing": 119.97471714019775,
+ "columns": 185,
+ "max_lb_seen": 183.33553519997247,
+ "time_total": 150.10727214813232,
+ "error": null,
+ "trace": [
+  [
+   2.13,
+   301.6791,
+   -2078.6215759886763
+  ],
+  [
+   17.84,
+   301.6791,
+   -256.7241000000002
+  ],
+  [
+   28.88,
+   301.6791,
+   -155.44409999999272
+  ],
+  [
+   48.36,
+   301.6791,
+   51.25830000000008
+  ],
+  [
+   56.96,
+   301.6791,
+   76.53894000000001
+  ],
+  [
+   67.63,
+   301.6791,
+   139.62060400000152
+  ],
+  [
+   78.1,
+   301.6791,
+   139.62060400000152
+  ],
+  [
+   95.6,
+   301.6791,
+   183.33553519997247
+  ],
+  [
+   120.06,
+   301.6791,
+   183.33553519997247
+  ]
+ ]
+}

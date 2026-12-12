@@ -1,0 +1,200 @@
+=== final_GT: 86 instances, cfg={'time_limit': 300.0, 'threads': 4}, workers=1, stop_after=None
+[13:57:37] start final Grand_N500_S3_0.15_Hiver
+[14:02:48] done  final Grand_N500_S3_0.15_Hiver: FEASIBLE J=422.477 LB=381.187 t=309.4s failures=1
+[14:02:48] start final Grand_N500_S6_0.15_Hiver
+[14:07:57] done  final Grand_N500_S6_0.15_Hiver: FEASIBLE J=492.007 LB=456.884 t=307.8s failures=2
+[14:07:58] start final Grand_N500_S9_0.15_Hiver
+[14:13:01] done  final Grand_N500_S9_0.15_Hiver: FEASIBLE J=591.698 LB=543.024 t=301.5s failures=3
+[14:13:01] start final Grand_N500_S3_0.15_Ete
+[14:18:03] done  final Grand_N500_S3_0.15_Ete: FEASIBLE J=400.974 LB=329.075 t=300.3s failures=4
+[14:18:03] start final Grand_N500_S6_0.15_Ete
+[14:23:12] done  final Grand_N500_S6_0.15_Ete: FEASIBLE J=451.868 LB=428.99 t=307.1s failures=5
+[14:23:12] start final Grand_N600_S3_0.15_Ete
+[14:29:19] VEILLE détectée (141 s) : relance de ['Grand_N600_S3_0.15_Ete']
+[14:29:21] start final Grand_N600_S3_0.15_Ete
+[14:34:34] done  final Grand_N600_S3_0.15_Ete: FEASIBLE J=413.652 LB=324.736 t=309.7s failures=6
+[14:34:34] start final Grand_N600_S3_0.15_Hiver
+[14:36:07] VEILLE détectée (73 s) : relance de ['Grand_N600_S3_0.15_Hiver']
+[14:36:09] start final Grand_N600_S3_0.15_Hiver
+[14:41:17] done  final Grand_N600_S3_0.15_Hiver: FEASIBLE J=415.584 LB=379.174 t=306.2s failures=7
+[14:41:17] start final Grand_N600_S6_0.15_Ete
+[14:46:20] done  final Grand_N600_S6_0.15_Ete: FEASIBLE J=529.866 LB=448.381 t=301.1s failures=8
+[14:46:20] start final Grand_N600_S6_0.15_Hiver
+[14:51:22] done  final Grand_N600_S6_0.15_Hiver: FEASIBLE J=575.017 LB=530.305 t=300.5s failures=9
+[14:51:23] start final Grand_N600_S9_0.15_Ete
+[15:07:31] VEILLE détectée (844 s) : relance de ['Grand_N600_S9_0.15_Ete']
+[15:07:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:33] start final Grand_N600_S9_0.15_Ete
+[15:13:43] done  final Grand_N600_S9_0.15_Ete: FEASIBLE J=617.796 LB=583.536 t=309.9s failures=10
+[15:13:44] start final Grand_N600_S9_0.15_Hiver
+[15:18:48] done  final Grand_N600_S9_0.15_Hiver: FEASIBLE J=657.138 LB=601.734 t=302.5s failures=11
+[15:18:48] start final Grand_N500_S3_0.20_Ete
+[15:23:59] done  final Grand_N500_S3_0.20_Ete: NO_SOLUTION J=None LB=387.721 t=309.6s failures=12
+[15:24:00] start final Grand_N500_S3_0.20_Hiver
+[15:29:01] done  final Grand_N500_S3_0.20_Hiver: NO_SOLUTION J=None LB=505.051 t=300.5s failures=13
+[15:29:02] start final Grand_N500_S6_0.20_Ete
+[15:34:06] done  final Grand_N500_S6_0.20_Ete: FEASIBLE J=545.908 LB=490.899 t=303.3s failures=14
+[15:34:07] start final Grand_N500_S6_0.20_Hiver
+[15:39:13] done  final Grand_N500_S6_0.20_Hiver: FEASIBLE J=571.393 LB=534.8 t=304.5s failures=15
+[15:39:13] start final Grand_N500_S9_0.20_Hiver
+[15:44:16] done  final Grand_N500_S9_0.20_Hiver: FEASIBLE J=726.196 LB=671.365 t=301.0s failures=16
+[15:44:16] start final Grand_N700_S3_0.15_Ete
+[15:49:25] done  final Grand_N700_S3_0.15_Ete: FEASIBLE J=413.334 LB=324.926 t=307.9s failures=17
+[15:49:26] start final Grand_N700_S6_0.15_Ete
+[15:54:35] done  final Grand_N700_S6_0.15_Ete: FEASIBLE J=577.077 LB=476.761 t=308.3s failures=18
+[15:54:36] start final Grand_N700_S9_0.15_Ete
+[15:59:41] done  final Grand_N700_S9_0.15_Ete: FEASIBLE J=730.013 LB=613.677 t=304.2s failures=19
+[15:59:42] start final Grand_N700_S3_0.15_Hiver
+[15:59:43] done  final Grand_N700_S3_0.15_Hiver: INFEASIBLE J=None LB=inf t=0.0s failures=19
+[15:59:43] start final Grand_N700_S6_0.15_Hiver
+[16:04:49] done  final Grand_N700_S6_0.15_Hiver: FEASIBLE J=649.152 LB=578.162 t=304.7s failures=20
+[16:04:50] start final Grand_N700_S9_0.15_Hiver
+[16:09:56] done  final Grand_N700_S9_0.15_Hiver: FEASIBLE J=741.189 LB=656.571 t=304.1s failures=21
+[16:09:56] start final Grand_N600_S3_0.20_Ete
+[16:15:00] done  final Grand_N600_S3_0.20_Ete: FEASIBLE J=465.053 LB=383.642 t=302.6s failures=22
+[16:15:00] start final Grand_N600_S3_0.20_Hiver
+[16:20:11] done  final Grand_N600_S3_0.20_Hiver: NO_SOLUTION J=None LB=605.752 t=309.3s failures=23
+[16:20:12] start final Grand_N600_S6_0.20_Ete
+[16:25:20] done  final Grand_N600_S6_0.20_Ete: FEASIBLE J=624.379 LB=537.283 t=306.2s failures=24
+[16:25:20] start final Grand_N600_S6_0.20_Hiver
+[16:30:26] done  final Grand_N600_S6_0.20_Hiver: FEASIBLE J=703.671 LB=633.429 t=303.6s failures=25
+[16:30:26] start final Grand_N600_S9_0.20_Ete
+[16:35:30] done  final Grand_N600_S9_0.20_Ete: FEASIBLE J=740.432 LB=663.96 t=302.3s failures=26
+[16:35:31] start final Grand_N600_S9_0.20_Hiver
+[16:40:35] done  final Grand_N600_S9_0.20_Hiver: FEASIBLE J=752.924 LB=704.739 t=302.7s failures=27
+[16:40:35] start final Grand_N500_S3_0.25_Ete
+[16:45:49] done  final Grand_N500_S3_0.25_Ete: FEASIBLE J=567.172 LB=422.334 t=311.9s failures=28
+[16:45:49] start final Grand_N500_S6_0.25_Ete
+[16:50:56] done  final Grand_N500_S6_0.25_Ete: FEASIBLE J=628.295 LB=555.835 t=305.2s failures=29
+[16:50:57] start final Grand_N500_S3_0.25_Hiver
+[16:56:09] done  final Grand_N500_S3_0.25_Hiver: NO_SOLUTION J=None LB=569.285 t=311.3s failures=30
+[16:56:10] start final Grand_N500_S6_0.25_Hiver
+[17:01:14] done  final Grand_N500_S6_0.25_Hiver: FEASIBLE J=714.29 LB=662.309 t=302.0s failures=31
+[17:01:14] start final Grand_N700_S3_0.20_Ete
+[17:06:31] done  final Grand_N700_S3_0.20_Ete: NO_SOLUTION J=None LB=392.453 t=315.8s failures=32
+[17:06:32] start final Grand_N700_S3_0.20_Hiver
+[17:06:33] done  final Grand_N700_S3_0.20_Hiver: INFEASIBLE J=None LB=inf t=0.0s failures=32
+[17:06:33] start final Grand_N700_S6_0.20_Ete
+[17:11:38] done  final Grand_N700_S6_0.20_Ete: FEASIBLE J=739.649 LB=616.264 t=303.1s failures=33
+[17:11:38] start final Grand_N700_S6_0.20_Hiver
+[17:16:43] done  final Grand_N700_S6_0.20_Hiver: FEASIBLE J=731.828 LB=671.366 t=303.5s failures=34
+[17:16:44] start final Grand_N700_S9_0.20_Ete
+[17:21:48] done  final Grand_N700_S9_0.20_Ete: FEASIBLE J=803.257 LB=726.0 t=302.9s failures=35
+[17:21:48] start final Grand_N700_S9_0.20_Hiver
+[19:45:31] VEILLE détectée (8337 s) : relance de ['Grand_N700_S9_0.20_Hiver']
+[19:45:33] start final Grand_N700_S9_0.20_Hiver
+[20:35:57] VEILLE détectée (3010 s) : relance de ['Grand_N700_S9_0.20_Hiver']
+[20:35:57] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:36:28] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:36:58] start final Grand_N700_S9_0.20_Hiver
+[20:42:11] done  final Grand_N700_S9_0.20_Hiver: FEASIBLE J=898.723 LB=831.523 t=307.6s failures=36
+[20:42:11] start final Grand_N600_S3_0.25_Ete
+[20:47:18] done  final Grand_N600_S3_0.25_Ete: FEASIBLE J=490.65 LB=416.884 t=306.2s failures=37
+[20:47:19] start final Grand_N600_S3_0.25_Hiver
+[20:47:21] done  final Grand_N600_S3_0.25_Hiver: INFEASIBLE J=None LB=inf t=0.0s failures=37
+[20:47:21] start final Grand_N600_S6_0.25_Ete
+[20:52:26] done  final Grand_N600_S6_0.25_Ete: FEASIBLE J=697.316 LB=623.873 t=303.9s failures=38
+[20:52:27] start final Grand_N600_S6_0.25_Hiver
+[20:57:31] done  final Grand_N600_S6_0.25_Hiver: FEASIBLE J=787.673 LB=730.909 t=303.1s failures=39
+[20:57:32] start final Grand_N600_S9_0.25_Ete
+[21:02:37] done  final Grand_N600_S9_0.25_Ete: FEASIBLE J=808.861 LB=749.124 t=303.5s failures=40
+[21:02:37] start final Grand_N600_S9_0.25_Hiver
+[21:07:41] done  final Grand_N600_S9_0.25_Hiver: FEASIBLE J=903.116 LB=835.44 t=302.3s failures=41
+[21:07:42] start final Grand_N700_S6_0.25_Hiver
+[21:12:46] done  final Grand_N700_S6_0.25_Hiver: FEASIBLE J=876.794 LB=811.79 t=303.4s failures=42
+[21:12:47] start final Grand_N700_S9_0.25_Hiver
+[21:17:51] done  final Grand_N700_S9_0.25_Hiver: FEASIBLE J=1056.383 LB=953.906 t=303.1s failures=43
+[21:17:51] start final Grand_N700_S3_0.25_Ete
+[21:23:10] done  final Grand_N700_S3_0.25_Ete: NO_SOLUTION J=None LB=481.366 t=317.7s failures=44
+[21:23:11] start final Grand_N700_S6_0.25_Ete
+[21:28:26] done  final Grand_N700_S6_0.25_Ete: NO_SOLUTION J=None LB=703.337 t=313.4s failures=45
+[21:28:26] start final Grand_N700_S9_0.25_Ete
+[21:33:31] done  final Grand_N700_S9_0.25_Ete: FEASIBLE J=962.162 LB=849.735 t=303.3s failures=46
+[21:33:31] start final TrèsGrand_N2000_S12_0.15_Ete
+[21:38:34] done  final TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1125.11 t=301.3s failures=47
+[21:38:35] start final TrèsGrand_N2000_S12_0.15_Hiver
+[21:43:37] done  final TrèsGrand_N2000_S12_0.15_Hiver: NO_SOLUTION J=None LB=1402.824 t=300.6s failures=48
+[21:43:37] start final TrèsGrand_N2000_S15_0.15_Hiver
+[21:48:56] done  final TrèsGrand_N2000_S15_0.15_Hiver: NO_SOLUTION J=None LB=1533.329 t=317.2s failures=49
+[21:48:56] start final TrèsGrand_N2000_S18_0.15_Ete
+[21:54:14] done  final TrèsGrand_N2000_S18_0.15_Ete: NO_SOLUTION J=None LB=1441.621 t=317.0s failures=50
+[21:54:15] start final TrèsGrand_N2000_S18_0.15_Hiver
+[21:59:34] done  final TrèsGrand_N2000_S18_0.15_Hiver: NO_SOLUTION J=None LB=1587.692 t=317.4s failures=51
+[22:07:22] start final TrèsGrand_N2000_S12_0.20_Ete
+[22:36:21] VEILLE détectée (1673 s) : relance de ['TrèsGrand_N2000_S12_0.20_Ete']
+[22:36:22] start final TrèsGrand_N2000_S12_0.20_Ete
+[23:20:25] VEILLE détectée (2510 s) : relance de ['TrèsGrand_N2000_S12_0.20_Ete']
+[23:20:26] start final TrèsGrand_N2000_S12_0.20_Ete
+[23:25:44] done  final TrèsGrand_N2000_S12_0.20_Ete: NO_SOLUTION J=None LB=1362.548 t=314.8s failures=52
+[23:25:44] start final TrèsGrand_N2000_S12_0.20_Hiver
+[23:31:06] done  final TrèsGrand_N2000_S12_0.20_Hiver: NO_SOLUTION J=None LB=1841.926 t=320.8s failures=53
+[23:31:07] start final TrèsGrand_N2000_S18_0.20_Hiver
+[23:36:26] done  final TrèsGrand_N2000_S18_0.20_Hiver: NO_SOLUTION J=None LB=2011.386 t=317.4s failures=54
+[23:36:26] start final TrèsGrand_N3000_S12_0.15_Ete
+[23:41:34] done  final TrèsGrand_N3000_S12_0.15_Ete: FEASIBLE J=2114.201 LB=0.0 t=306.4s failures=55
+[23:41:34] start final TrèsGrand_N3000_S12_0.15_Hiver
+[23:46:46] done  final TrèsGrand_N3000_S12_0.15_Hiver: NO_SOLUTION J=None LB=1645.193 t=310.3s failures=56
+[23:46:46] start final TrèsGrand_N3000_S18_0.15_Ete
+[23:51:54] done  final TrèsGrand_N3000_S18_0.15_Ete: NO_SOLUTION J=None LB=1671.259 t=306.5s failures=57
+[23:51:55] start final TrèsGrand_N3000_S18_0.15_Hiver
+[23:57:01] done  final TrèsGrand_N3000_S18_0.15_Hiver: NO_SOLUTION J=None LB=2101.364 t=305.0s failures=58
+[23:57:02] start final TrèsGrand_N2000_S12_0.25_Ete
+[00:02:11] done  final TrèsGrand_N2000_S12_0.25_Ete: NO_SOLUTION J=None LB=1652.5 t=307.9s failures=59
+[00:02:11] start final TrèsGrand_N2000_S12_0.25_Hiver
+[00:02:12] done  final TrèsGrand_N2000_S12_0.25_Hiver: INFEASIBLE J=None LB=inf t=0.1s failures=59
+[00:02:13] start final TrèsGrand_N2000_S15_0.25_Ete
+[00:07:18] done  final TrèsGrand_N2000_S15_0.25_Ete: NO_SOLUTION J=None LB=1887.088 t=304.3s failures=60
+[00:07:19] start final TrèsGrand_N2000_S18_0.25_Ete
+[00:12:21] done  final TrèsGrand_N2000_S18_0.25_Ete: NO_SOLUTION J=None LB=2023.378 t=301.3s failures=61
+[00:12:22] start final TrèsGrand_N2000_S18_0.25_Hiver
+[00:17:43] done  final TrèsGrand_N2000_S18_0.25_Hiver: NO_SOLUTION J=None LB=2281.117 t=319.5s failures=62
+[00:17:43] start final TrèsGrand_N3000_S12_0.20_Ete
+[00:22:48] done  final TrèsGrand_N3000_S12_0.20_Ete: FEASIBLE J=2385.084 LB=0.0 t=303.5s failures=63
+[00:22:49] start final TrèsGrand_N3000_S12_0.20_Hiver
+[00:22:50] done  final TrèsGrand_N3000_S12_0.20_Hiver: INFEASIBLE J=None LB=inf t=0.1s failures=63
+[00:22:51] start final TrèsGrand_N3000_S18_0.20_Ete
+[00:28:06] done  final TrèsGrand_N3000_S18_0.20_Ete: NO_SOLUTION J=None LB=0.0 t=313.3s failures=64
+[00:28:06] start final TrèsGrand_N3000_S18_0.20_Hiver
+[00:33:15] done  final TrèsGrand_N3000_S18_0.20_Hiver: NO_SOLUTION J=None LB=2667.821 t=307.6s failures=65
+[00:33:16] start final TrèsGrand_N4000_S12_0.15_Ete
+[00:38:30] done  final TrèsGrand_N4000_S12_0.15_Ete: NO_SOLUTION J=None LB=0.0 t=313.0s failures=66
+[00:38:30] start final TrèsGrand_N4000_S12_0.15_Hiver
+[00:38:32] done  final TrèsGrand_N4000_S12_0.15_Hiver: INFEASIBLE J=None LB=inf t=0.1s failures=66
+[00:38:32] start final TrèsGrand_N4000_S15_0.15_Ete
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:43:40] done  final TrèsGrand_N4000_S15_0.15_Ete: NO_SOLUTION J=None LB=0.0 t=306.8s failures=67
+[01:00:00] sur batterie (23 %) : aucun nouveau lancement
+[01:10:00] sur batterie (21 %) : aucun nouveau lancement
+[01:11:39] start final TrèsGrand_N4000_S15_0.15_Hiver
+[01:17:01] done  final TrèsGrand_N4000_S15_0.15_Hiver: NO_SOLUTION J=None LB=2463.822 t=320.7s failures=68
+[01:17:02] start final TrèsGrand_N4000_S18_0.15_Ete
+[01:22:24] done  final TrèsGrand_N4000_S18_0.15_Ete: NO_SOLUTION J=None LB=0.0 t=320.5s failures=69
+[01:22:24] start final TrèsGrand_N4000_S18_0.15_Hiver
+[01:27:42] done  final TrèsGrand_N4000_S18_0.15_Hiver: NO_SOLUTION J=None LB=2704.517 t=316.4s failures=70
+[01:27:42] start final TrèsGrand_N3000_S12_0.25_Ete
+[01:32:58] done  final TrèsGrand_N3000_S12_0.25_Ete: NO_SOLUTION J=None LB=1879.254 t=314.1s failures=71
+[01:32:58] start final TrèsGrand_N3000_S18_0.25_Ete
+[01:38:14] done  final TrèsGrand_N3000_S18_0.25_Ete: NO_SOLUTION J=None LB=2456.063 t=314.3s failures=72
+[01:38:14] start final TrèsGrand_N3000_S18_0.25_Hiver
+[01:38:15] done  final TrèsGrand_N3000_S18_0.25_Hiver: INFEASIBLE J=None LB=inf t=0.1s failures=72
+[01:38:16] start final TrèsGrand_N4000_S12_0.20_Ete
+[01:43:29] done  final TrèsGrand_N4000_S12_0.20_Ete: NO_SOLUTION J=None LB=0.0 t=312.2s failures=73
+[01:43:30] start final TrèsGrand_N4000_S15_0.20_Ete
+[02:50:55] VEILLE détectée (3908 s) : relance de ['TrèsGrand_N4000_S15_0.20_Ete']
+[02:50:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[11:05:00] sur batterie (28 %) : aucun nouveau lancement
+[11:12:48] start final TrèsGrand_N4000_S15_0.20_Ete
+[11:18:00] done  final TrèsGrand_N4000_S15_0.20_Ete: NO_SOLUTION J=None LB=2133.034 t=310.4s failures=74
+[11:18:00] start final TrèsGrand_N4000_S18_0.20_Ete
+[11:23:11] done  final TrèsGrand_N4000_S18_0.20_Ete: NO_SOLUTION J=None LB=0.0 t=309.1s failures=75
+[11:23:12] start final TrèsGrand_N4000_S18_0.20_Hiver
+[11:23:17] done  final TrèsGrand_N4000_S18_0.20_Hiver: INFEASIBLE J=None LB=inf t=0.2s failures=75
+[11:23:18] start final TrèsGrand_N4000_S12_0.25_Ete
+[11:28:40] done  final TrèsGrand_N4000_S12_0.25_Ete: NO_SOLUTION J=None LB=0.0 t=320.2s failures=76
+[11:28:40] start final TrèsGrand_N4000_S15_0.25_Ete
+[11:33:45] done  final TrèsGrand_N4000_S15_0.25_Ete: NO_SOLUTION J=None LB=0.0 t=302.7s failures=77
+[11:33:45] start final TrèsGrand_N4000_S18_0.25_Ete
+[11:38:49] done  final TrèsGrand_N4000_S18_0.25_Ete: NO_SOLUTION J=None LB=0.0 t=301.6s failures=78
+=== fin

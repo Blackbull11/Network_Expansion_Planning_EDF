@@ -1,0 +1,7 @@
+{
+ "instance": "Moyen_N150_S4_0.15_Hiver",
+ "block": "Moyen",
+ "status": "ERROR",
+ "error": "KeyError(51)",
+ "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\siand\\dev\\X_3A\\RO_EDF\\Network_Expansion_Planning_EDF\\projetX\\projetX\\run_feeder_campaign.py\", line 162, in run_instance\n    res = solve_instance(path, a.block, a.time_limit)\n  File \"C:\\Users\\siand\\dev\\X_3A\\RO_EDF\\Network_Expansion_Planning_EDF\\projetX\\projetX\\run_feeder_campaign.py\", line 108, in solve_instance\n    bp = F.BranchAndPrice(core, env, threads=THREADS, log=log)\n  File \"C:\\Users\\siand\\dev\\X_3A\\RO_EDF\\Network_Expansion_Planning_EDF\\projetX\\projetX\\feeder_cg.py\", line 399, in __init__\n    self.pricers = {r: Pricer(core, r, env, per) for r in core.R}\n                       ~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\siand\\dev\\X_3A\\RO_EDF\\Network_Expansion_Planning_EDF\\projetX\\projetX\\feeder_cg.py\", line 76, in __init__\n    self.out[a[0]].append(a)\n    ~~~~~~~~^^^^^^\nKeyError: 51\n"
+}

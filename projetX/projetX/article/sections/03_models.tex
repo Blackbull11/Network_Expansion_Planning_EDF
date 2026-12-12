@@ -1,0 +1,65 @@
+\section{Formulations}\label{sec:models}
+
+Let $A$ be the set of arcs obtained by orienting each edge both ways, except that no arc enters a source.
+For $S\subseteq V$, $\din(S)$ and $\dout(S)$ are the arcs entering and leaving $S$, and $y(B)=\sum_{a\in B}y_a$.
+
+\subsection{Reference feeder-indexed model \PO}
+The reference model copies the network once per feeder. Binary $y_v^\kappa$ assigns prosumer $v$ to feeder
+$\kappa$, binary $z_e^\kappa$ and $z_a^\kappa$ build edge $e$ and orient arc $a$ for $\kappa$, and an integer
+flow $f_a^\kappa$ sends one unit from $s_\kappa$ to each prosumer of $\kappa$:
+\begin{align*}
+\min\ & \textstyle\sum_{\kappa\in C}\sum_{e\in E} L_e z_e^\kappa\\
+\text{s.t. } & \textstyle\sum_{\kappa} y_v^\kappa = 1\quad (v\in\Vc)\\
+& \textstyle\bigl|\sum_{v} D_v y_v^\kappa\bigr|\le\Pmax,\ \ \sum_e L_e z_e^\kappa\le\Lmax\quad(\kappa\in C)\\
+& z^\kappa_{(u,v)}+z^\kappa_{(v,u)}\le z^\kappa_e,\ \ f^\kappa_a\le|\Vc|\,z^\kappa_a\quad (a\in A)\\
+& \textstyle f^\kappa(\dout(s_\kappa)) = \sum_v y_v^\kappa\\
+& f^\kappa(\din(v))-f^\kappa(\dout(v)) = y_v^\kappa\quad (v\in\Vc\cup\Vt)
+\end{align*}
+with $y^\kappa_v=0$ on transshipment nodes, $z^\kappa(\din(v))\le1$ and the arc-coupling inequalities of the
+reference model; node-disjointness is imposed by $\sum_\kappa z^\kappa(\din(v))\le1$. We use the absolute value
+of \cref{sec:problem} for the power budget.
+
+\PO has $\Theta(|C|\,|A|)$ variables: with $8$ feeders per source, a 9-source instance holds 72 copies of the
+graph. Its linear relaxation spreads a prosumer over several feeders, each of which then satisfies the budgets
+``on average'', so the budgets, which make the problem hard, barely constrain the bound. Finally, permuting the
+indices of the feeders of a source maps a solution onto another one: up to $n_s!$ copies of each network are
+explored by branch-and-bound. Indexing a feeder by its head neighbour removes this symmetry (\cref{tab:sym}).
+
+\subsection{Compact model \PC}
+A feeder budget only depends on what hangs below its head arc. It is therefore enough to know, for every arc
+$a=(i,j)$, the total length $g_a$ and the net power $p_a$ of the subtree beyond $a$, $a$ included:
+\begin{align}
+\min\ & \textstyle\sum_{a\in A} L_a x_a \nonumber\\
+\text{s.t. } & x(\din(v)) = 1\ \ (v\in\Vc),\quad x(\din(w))\le1\ \ (w\in\Vt) \label{c:in}\\
+& \textstyle g(\din(v))-g(\dout(v)) = \sum_{a\in\din(v)}L_a x_a\ \ (v\notin\Vs) \label{c:len}\\
+& p(\din(v))-p(\dout(v)) = D_v\, x(\din(v))\ \ (v\notin\Vs) \label{c:pow}\\
+& L_a x_a\le g_a\le U_a x_a,\ \ -M_a^- x_a\le p_a\le M_a^+ x_a \label{c:link}\\
+& x(\dout(s))\le n_s,\ \ |p(\dout(s))|\le K_s\ \ (s\in\Vs) \label{c:src}
+\end{align}
+with $x\in\{0,1\}^A$, $g\ge0$ and $p$ free. On a head arc $(s,h)$, $U_a=\Lmax$ and $M^\pm_a=\Pmax$: these are
+exactly the feeder budgets. Elsewhere $U_a$ and $M^\pm_a$ are the largest values reachable from any source
+(below).
+
+\begin{proposition}\label{prop:exact}
+The feasible solutions of \PC are exactly the feasible networks, oriented away from their sources, with the
+same cost.
+\end{proposition}
+\begin{proof}[Proof (sketch)]
+Let $x$ be feasible. By \eqref{c:in} every non-source node has at most one entering arc. Summing
+\eqref{c:len} over the nodes of a directed cycle $Q$ gives $-g(\dout(Q))=\sum_{a\in Q}L_a>0$, impossible with
+$g\ge0$; the support of $x$ is thus a forest of arborescences rooted at sources. By induction from the leaves,
+\eqref{c:len}--\eqref{c:link} force $g_a$ and $p_a$ to be the length and the power of the subtree beyond $a$;
+on a head arc these are the feeder length and power, bounded by \eqref{c:link}, and \eqref{c:src} bounds the
+number of feeders and the source power. Conversely, orienting a feasible network away from its sources and
+setting $g,p$ to the subtree values satisfies every constraint.
+\end{proof}
+
+\PC has $3|A|$ variables, no feeder index and hence no feeder symmetry. It is close in spirit to single-commodity
+flow formulations of capacitated trees~\cite{Gouveia1995}, with two resource flows instead of one.
+
+\paragraph*{Exact reductions}
+Before building \PC: nodes farther than $\Lmax$ from every source are removed; transshipment nodes of degree~1
+are deleted and those of degree~2 are contracted into one edge; an arc $(i,j)$ is kept only if some source $s$
+satisfies $d_s(i)+L_{ij}+\nu(j)\le\Lmax$, where $d_s$ is the distance from $s$ avoiding other sources and
+$\nu(j)$ the distance from $j$ to the nearest prosumer. The big-M values are tightened accordingly:
+$U_a=\max_s(\Lmax-d_s(i))$ and $M^\pm_a$ is the positive (negative) demand reachable within the remaining length.

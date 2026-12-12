@@ -1,0 +1,25 @@
+\ifdefined\usingieee\begin{abstract}\else\begin{abstract}\noindent\fi
+Planning a medium-voltage distribution network amounts to choosing which candidate lines to build so that every
+prosumer is fed by exactly one substation, through radial feeders whose length and net power stay within
+technical limits, at minimum total line length. We study this problem as a capacitated rooted Steiner forest
+with feeder budgets. We show that deciding feasibility is strongly NP-complete, and we compare the
+feeder-indexed reference formulation with a compact arc formulation that carries the length and the power
+downstream of each arc instead of a feeder index. Strengthened by directed cuts placed on both sides of each
+minimum cut (front and back cuts), the compact root bound rises from about \RootMLP\% to \RootMStrong\% of the
+optimum on medium instances. A solver combining a degree-aware infeasibility screen, a portfolio of
+constructive heuristics, large neighbourhood search and a branch-and-cut exchanging solutions through callbacks
+handles all \NbMain instances of a public benchmark of up to \MaxNodes nodes and \MaxLoads prosumers: it proves
+\NbInf of the \NbInst instances infeasible (\NbInfNew more than previously known), proves optimality on
+\OptS of \CandS small and \OptM of \CandM medium instances, and elsewhere returns either a complete network with a
+certified gap or, on \TotPART large and very large instances, a partial network that respects every budget but
+leaves some prosumers unserved. We also
+report what does not help, and how the networks behave with respect to a power--distance budget that the
+model leaves out.
+\end{abstract}
+
+\ifdefined\usingieee
+\begin{IEEEkeywords}
+Distribution network planning, Steiner forest, mixed-integer programming, branch-and-cut, valid inequalities,
+large neighbourhood search.
+\end{IEEEkeywords}
+\fi

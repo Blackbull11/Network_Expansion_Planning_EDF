@@ -1,0 +1,14 @@
+E8_bnb bnb --exp E8 --names ../panel_petit.txt --time-limit 300 --threads 1 --workers 2 --tag bnb
+E6_sym_none naive --exp E6 --names ../panel_petit.txt --time-limit 300 --threads 3 --workers 1 --tag naive_sym_none
+E6_sym_order naive --exp E6 --names ../panel_petit.txt --time-limit 300 --threads 3 --workers 1 --tag naive_sym_order --cfg '{"symmetry": "order"}'
+E6_sym_lex naive --exp E6 --names ../panel_petit.txt --time-limit 300 --threads 3 --workers 1 --tag naive_sym_lex --cfg '{"symmetry": "lex"}'
+E6_sym_head naive --exp E6 --names ../panel_petit.txt --time-limit 300 --threads 3 --workers 1 --tag naive_sym_head --cfg '{"symmetry": "head"}'
+E8_bp_petit bp --exp E8 --names ../panel_petit.txt --time-limit 300 --threads 3 --workers 1 --tag bp_petit
+E7_none compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_none
+E7_random compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_random --cfg '{"init": "random"}'
+E7_voronoi compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_voronoi --cfg '{"init": "voronoi"}'
+E7_sweep compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_sweep --cfg '{"init": "sweep"}'
+E7_savings compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_savings --cfg '{"init": "savings"}'
+E7_mergetree compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_mergetree --cfg '{"init": "mergetree"}'
+E7_tomato compact_init --exp E7 --names ../panel_small.txt --time-limit 180 --threads 3 --workers 1 --tag start_tomato --cfg '{"init": "tomato"}'
+E4_panel bounds --exp E4 --names ../panel_small.txt --time-limit 2400 --threads 3 --workers 1 --tag bounds_panel --cfg '{"cut_time": 120, "lr1_time": 30, "lr2": true, "lr2_time": 300, "cg": true, "cg_time": 600}'

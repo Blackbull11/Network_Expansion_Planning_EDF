@@ -1,0 +1,607 @@
+[2026-11-14 16:46:42] VALIDATION: the branch-and-price alone on 8 instances with an optimum proven in Experiment 8
+[2026-11-14 16:46:46]   prep    60->60 nodes, 325 arcs, 1 sources, 8 loads
+[2026-11-14 16:46:51]   compact status 2, J 76.31, bound 76.31, 5.4 s
+[2026-11-14 16:46:51]   ub      76.3072 km (compact MILP start)
+[2026-11-14 16:47:22]   root    LP 76.3072, bound 76.3072, converged False, 13 iterations, 32 columns, 30.6 s
+[2026-11-14 16:47:22]   root    LP 76.3072, bound 76.3072, converged False, 13 iterations, 32 columns, 30.7 s
+[2026-11-14 16:47:22]   check   Petit_N60_S1_0.15_Ete: expected 76.3072, got OPTIMAL 76.31 by branch-and-price, root bound 76.31, largest iteration bound 76.31, 36 s -> PASS
+[2026-11-14 16:47:22]   prep    60->60 nodes, 320 arcs, 2 sources, 15 loads
+[2026-11-14 16:47:24]   compact status 2, J 136.67, bound 136.67, 2.1 s
+[2026-11-14 16:47:24]   ub      136.6732 km (compact MILP start)
+[2026-11-14 16:47:46]   root    LP 136.6732, bound 136.6731, converged False, 9 iterations, 54 columns, 22.0 s
+[2026-11-14 16:47:46]   root    LP 136.6732, bound 136.6731, converged False, 9 iterations, 54 columns, 22.1 s
+[2026-11-14 16:47:46]   check   Petit_N60_S2_0.25_Hiver: expected 136.6732, got OPTIMAL 136.67 by branch-and-price, root bound 136.67, largest iteration bound 136.67, 24 s -> PASS
+[2026-11-14 16:47:46]   prep    75->75 nodes, 412 arcs, 1 sources, 15 loads
+[2026-11-14 16:47:51]   compact status 2, J 89.11, bound 89.11, 4.9 s
+[2026-11-14 16:47:51]   ub      89.1146 km (compact MILP start)
+[2026-11-14 16:49:16]   root    LP 88.4567, bound 88.4567, converged True, 31 iterations, 81 columns, 84.4 s
+[2026-11-14 16:49:21]   enum    threshold 0.6579 km, 109 new columns, complete True, 5.1 s
+[2026-11-14 16:49:21]   check   Petit_N75_S1_0.20_Hiver: expected 89.1146, got OPTIMAL 89.11 by enumeration, root bound 88.46, largest iteration bound 88.46, 95 s -> PASS
+[2026-11-14 16:49:21]   prep    90->90 nodes, 475 arcs, 3 sources, 22 loads
+[2026-11-14 16:49:25]   compact status 2, J 180.09, bound 180.09, 4.3 s
+[2026-11-14 16:49:25]   ub      180.0914 km (compact MILP start)
+[2026-11-14 16:50:04]   root    LP 180.0914, bound 180.0914, converged False, 15 iterations, 100 columns, 38.8 s
+[2026-11-14 16:50:04]   root    LP 180.0914, bound 180.0914, converged False, 15 iterations, 100 columns, 38.8 s
+[2026-11-14 16:50:04]   check   Petit_N90_S3_0.25_Hiver: expected 180.0914, got OPTIMAL 180.09 by branch-and-price, root bound 180.09, largest iteration bound 180.09, 43 s -> PASS
+[2026-11-14 16:50:04]   prep    90->90 nodes, 503 arcs, 1 sources, 22 loads
+[2026-11-14 16:50:10]   compact status 2, J 101.50, bound 101.50, 5.6 s
+[2026-11-14 16:50:10]   ub      101.4962 km (compact MILP start)
+[2026-11-14 16:53:44]   root    LP 101.4962, bound 101.4962, converged False, 54 iterations, 141 columns, 213.6 s
+[2026-11-14 16:53:44]   root    LP 101.4962, bound 101.4962, converged False, 54 iterations, 141 columns, 213.6 s
+[2026-11-14 16:53:44]   check   Petit_N90_S1_0.25_Hiver: expected 101.4962, got OPTIMAL 101.50 by branch-and-price, root bound 101.50, largest iteration bound 101.50, 220 s -> PASS
+[2026-11-14 16:53:44]   prep    150->150 nodes, 770 arcs, 6 sources, 38 loads
+[2026-11-14 16:53:59]   compact status 2, J 338.43, bound 338.43, 14.7 s
+[2026-11-14 16:53:59]   ub      338.4263 km (compact MILP start)
+[2026-11-14 16:56:03]   root    LP 334.3472, bound 334.3471, converged True, 25 iterations, 210 columns, 123.5 s
+[2026-11-14 16:56:49]   enum    threshold 4.0792 km, 4754 new columns, complete True, 46.8 s
+[2026-11-14 16:56:50]   check   Moyen_N150_S6_0.25_Ete: expected 338.4263, got OPTIMAL 338.43 by enumeration, root bound 334.35, largest iteration bound 334.35, 186 s -> PASS
+[2026-11-14 16:56:50]   prep    150->150 nodes, 814 arcs, 2 sources, 22 loads
+[2026-11-14 16:57:50]   compact status 9, J 161.91, bound 156.09, 60.4 s
+[2026-11-14 16:57:50]   ub      161.9089 km (compact MILP start)
+[2026-11-14 17:00:49]   root    LP 161.9089, bound 161.9089, converged False, 27 iterations, 132 columns, 178.8 s
+[2026-11-14 17:00:49]   root    LP 161.9089, bound 161.9089, converged False, 27 iterations, 132 columns, 178.8 s
+[2026-11-14 17:00:49]   check   Moyen_N150_S2_0.15_Hiver: expected 161.9089, got OPTIMAL 161.91 by branch-and-price, root bound 161.91, largest iteration bound 161.91, 240 s -> PASS
+[2026-11-14 17:00:50]   prep    200->200 nodes, 1049 arcs, 4 sources, 50 loads
+[2026-11-14 17:01:50]   compact status 9, J 407.23, bound 399.01, 60.3 s
+[2026-11-14 17:01:50]   ub      407.2314 km (compact MILP start)
+[2026-11-14 17:10:15]   root    LP 407.2314, bound 407.2314, converged False, 30 iterations, 229 columns, 505.0 s
+[2026-11-14 17:10:15]   root    LP 407.2314, bound 407.2314, converged False, 30 iterations, 229 columns, 505.0 s
+[2026-11-14 17:10:15]   check   Moyen_N200_S4_0.25_Ete: expected 407.2314, got OPTIMAL 407.23 by branch-and-price, root bound 407.23, largest iteration bound 407.23, 566 s -> PASS
+[2026-11-14 17:10:15] VALIDATION PASSED
+[2026-11-14 17:10:19] ========================================================================================
+[2026-11-14 17:10:19] CAMPAIGN START: 99 instances (Moyen then Grand), 1800 s and 12 threads each. Stop after 5 time limits within Grand. Already done: 0.
+[2026-11-14 17:10:19] LAUNCH  [1/99] Moyen_N150_S2_0.15_Ete (Moyen, 22 loads)
+[2026-11-14 17:10:22]   prep    150->150 nodes, 844 arcs, 2 sources, 22 loads
+[2026-11-14 17:11:22]   compact status 9, J 164.31, bound 151.60, 60.2 s
+[2026-11-14 17:11:22]   ub      164.3070 km (compact MILP start)
+[2026-11-14 17:18:05]   root    LP 164.3070, bound 164.3070, converged False, 25 iterations, 111 columns, 402.3 s
+[2026-11-14 17:18:05]   root    LP 164.3070, bound 164.3070, converged False, 25 iterations, 111 columns, 402.3 s
+[2026-11-14 17:18:05] FINISH  Moyen_N150_S2_0.15_Ete: OPTIMAL (branch-and-price) | J = 164.31 | bound = 164.31 | gap = 0.00% | root bound 164.31 | total 0h07m43s
+[2026-11-14 17:18:05] STATUS  1/99 done | 1 optimal | 0 time limits (0/5 in Grand) | 0 errors | elapsed 0h07m49s
+[2026-11-14 17:18:05] LAUNCH  [2/99] Moyen_N150_S2_0.15_Hiver (Moyen, 22 loads)
+[2026-11-14 17:18:09]   prep    150->150 nodes, 814 arcs, 2 sources, 22 loads
+[2026-11-14 17:19:09]   compact status 9, J 161.91, bound 156.19, 60.2 s
+[2026-11-14 17:19:10]   ub      161.9089 km (compact MILP start)
+[2026-11-14 17:23:30]   root    LP 161.9089, bound 161.9089, converged False, 27 iterations, 122 columns, 260.7 s
+[2026-11-14 17:23:30]   root    LP 161.9089, bound 161.9089, converged False, 27 iterations, 122 columns, 260.7 s
+[2026-11-14 17:23:31] FINISH  Moyen_N150_S2_0.15_Hiver: OPTIMAL (branch-and-price) | J = 161.91 | bound = 161.91 | gap = 0.00% | root bound 161.91 | total 0h05m21s
+[2026-11-14 17:23:31] STATUS  2/99 done | 2 optimal | 0 time limits (0/5 in Grand) | 0 errors | elapsed 0h13m15s
+[2026-11-14 17:23:31] LAUNCH  [3/99] Moyen_N150_S4_0.15_Ete (Moyen, 22 loads)
+[2026-11-14 17:23:34]   prep    150->150 nodes, 805 arcs, 4 sources, 22 loads
+[2026-11-14 17:23:43]   compact status 2, J 198.96, bound 198.96, 8.8 s
+[2026-11-14 17:23:43]   ub      198.9627 km (compact MILP start)
+[2026-11-14 17:25:16]   root    LP 198.9627, bound 198.9627, converged False, 13 iterations, 113 columns, 92.8 s
+[2026-11-14 17:25:16]   root    LP 198.9627, bound 198.9627, converged False, 13 iterations, 113 columns, 92.8 s
+[2026-11-14 17:25:16] FINISH  Moyen_N150_S4_0.15_Ete: OPTIMAL (compact start) | J = 198.96 | bound = 198.96 | gap = 0.00% | root bound 198.96 | total 0h01m42s
+[2026-11-14 17:25:16] STATUS  3/99 done | 3 optimal | 0 time limits (0/5 in Grand) | 0 errors | elapsed 0h15m00s
+[2026-11-14 17:25:16] LAUNCH  [4/99] Moyen_N150_S4_0.15_Hiver (Moyen, 22 loads)
+[2026-11-14 17:25:21]   prep    150->150 nodes, 801 arcs, 4 sources, 22 loads
+[2026-11-14 17:25:24]   compact status 2, J 186.52, bound 186.52, 3.1 s
+[2026-11-14 17:25:24]   ERROR   Moyen_N150_S4_0.15_Hiver: KeyError(51)
+[2026-11-14 17:25:24]   retry   Moyen_N150_S4_0.15_Hiver: KeyError(51)
+[2026-11-14 17:25:54] LAUNCH  [4/99] Moyen_N150_S4_0.15_Hiver (Moyen, 22 loads), attempt 2
+[2026-11-14 17:25:57]   prep    150->150 nodes, 801 arcs, 4 sources, 22 loads
+[2026-11-14 17:26:00]   compact status 2, J 186.52, bound 186.52, 3.1 s
+[2026-11-14 17:26:01]   ERROR   Moyen_N150_S4_0.15_Hiver: KeyError(51)
+[2026-11-14 17:26:01]   retry   Moyen_N150_S4_0.15_Hiver: KeyError(51)
+[2026-11-14 17:26:31] LAUNCH  [4/99] Moyen_N150_S4_0.15_Hiver (Moyen, 22 loads), attempt 3
+[2026-11-14 17:26:34]   prep    150->150 nodes, 801 arcs, 4 sources, 22 loads
+[2026-11-14 17:26:37]   compact status 2, J 186.52, bound 186.52, 3.2 s
+[2026-11-14 17:26:38]   ERROR   Moyen_N150_S4_0.15_Hiver: KeyError(51)
+[2026-11-14 17:26:38] FINISH  Moyen_N150_S4_0.15_Hiver: ERROR (None) | J = none | bound = none | gap = 0.00% | root bound none | total 0h00m00s
+[2026-11-14 17:26:38] STATUS  4/99 done | 3 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h16m22s
+[2026-11-14 17:26:38] LAUNCH  [5/99] Moyen_N150_S6_0.15_Ete (Moyen, 22 loads)
+[2026-11-14 17:26:41]   prep    150->150 nodes, 640 arcs, 6 sources, 22 loads
+[2026-11-14 17:26:42]   compact status 2, J 173.10, bound 173.10, 1.0 s
+[2026-11-14 17:26:42]   ub      173.1010 km (compact MILP start)
+[2026-11-14 17:26:55]   root    LP 173.1010, bound 173.1010, converged False, 6 iterations, 105 columns, 13.1 s
+[2026-11-14 17:26:55]   root    LP 173.1010, bound 173.1010, converged False, 6 iterations, 105 columns, 13.1 s
+[2026-11-14 17:26:56] FINISH  Moyen_N150_S6_0.15_Ete: OPTIMAL (compact start) | J = 173.10 | bound = 173.10 | gap = 0.00% | root bound 173.10 | total 0h00m14s
+[2026-11-14 17:26:56] STATUS  5/99 done | 4 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h16m40s
+[2026-11-14 17:26:56] LAUNCH  [6/99] Moyen_N150_S6_0.15_Hiver (Moyen, 22 loads)
+[2026-11-14 17:26:58]   prep    150->150 nodes, 707 arcs, 6 sources, 22 loads
+[2026-11-14 17:27:02]   compact status 2, J 225.04, bound 225.04, 3.3 s
+[2026-11-14 17:27:02]   ub      225.0430 km (compact MILP start)
+[2026-11-14 17:27:32]   root    LP 223.5815, bound 223.5814, converged True, 11 iterations, 127 columns, 30.0 s
+[2026-11-14 17:27:38]   enum    threshold 1.4616 km, 70 new columns, complete True, 5.8 s
+[2026-11-14 17:27:38] FINISH  Moyen_N150_S6_0.15_Hiver: OPTIMAL (compact start) | J = 225.04 | bound = 225.04 | gap = 0.00% | root bound 223.58 | total 0h00m39s
+[2026-11-14 17:27:38] STATUS  6/99 done | 5 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h17m22s
+[2026-11-14 17:27:38] LAUNCH  [7/99] Moyen_N150_S2_0.20_Ete (Moyen, 30 loads)
+[2026-11-14 17:27:41]   prep    150->150 nodes, 849 arcs, 2 sources, 30 loads
+[2026-11-14 17:28:41]   compact status 9, J 193.82, bound 189.47, 60.2 s
+[2026-11-14 17:28:41]   ub      193.8184 km (compact MILP start)
+[2026-11-14 17:40:35]   root    LP 193.5588, bound 193.5588, converged True, 29 iterations, 145 columns, 713.3 s
+[2026-11-14 17:40:59]   enum    threshold 0.2596 km, 78 new columns, complete True, 24.5 s
+[2026-11-14 17:41:00] FINISH  Moyen_N150_S2_0.20_Ete: OPTIMAL (enumeration) | J = 193.82 | bound = 193.82 | gap = 0.00% | root bound 193.56 | total 0h13m18s
+[2026-11-14 17:41:00] STATUS  7/99 done | 6 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h30m44s
+[2026-11-14 17:41:00] LAUNCH  [8/99] Moyen_N150_S2_0.20_Hiver (Moyen, 30 loads)
+[2026-11-14 17:41:05]   prep    150->150 nodes, 836 arcs, 2 sources, 30 loads
+[2026-11-14 17:42:05]   compact status 9, J 185.03, bound 177.07, 60.2 s
+[2026-11-14 17:42:05]   ub      185.0271 km (compact MILP start)
+[2026-11-14 17:47:28]   root    LP 183.1199, bound 183.1199, converged True, 40 iterations, 213 columns, 322.9 s
+[2026-11-14 17:49:17]   enum    threshold 1.9072 km, 2184 new columns, complete True, 109.2 s
+[2026-11-14 17:49:18] FINISH  Moyen_N150_S2_0.20_Hiver: OPTIMAL (enumeration) | J = 185.03 | bound = 185.03 | gap = 0.00% | root bound 183.12 | total 0h08m13s
+[2026-11-14 17:49:18] STATUS  8/99 done | 7 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h39m02s
+[2026-11-14 17:49:18] LAUNCH  [9/99] Moyen_N150_S4_0.20_Ete (Moyen, 30 loads)
+[2026-11-14 17:49:22]   prep    150->150 nodes, 818 arcs, 4 sources, 30 loads
+[2026-11-14 17:50:22]   compact status 9, J 209.68, bound 207.41, 60.3 s
+[2026-11-14 17:50:22]   ub      209.6766 km (compact MILP start)
+[2026-11-14 17:52:22]   root    LP 209.3654, bound 209.3654, converged True, 25 iterations, 184 columns, 119.7 s
+[2026-11-14 17:52:29]   enum    threshold 0.3112 km, 32 new columns, complete True, 7.2 s
+[2026-11-14 17:52:29] FINISH  Moyen_N150_S4_0.20_Ete: OPTIMAL (enumeration) | J = 209.68 | bound = 209.68 | gap = 0.00% | root bound 209.37 | total 0h03m08s
+[2026-11-14 17:52:29] STATUS  9/99 done | 8 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h42m13s
+[2026-11-14 17:52:30] LAUNCH  [10/99] Moyen_N150_S4_0.20_Hiver (Moyen, 30 loads)
+[2026-11-14 17:52:33]   prep    150->150 nodes, 826 arcs, 4 sources, 30 loads
+[2026-11-14 17:52:51]   compact status 2, J 247.61, bound 247.61, 18.1 s
+[2026-11-14 17:52:51]   ub      247.6140 km (compact MILP start)
+[2026-11-14 17:55:02]   root    LP 245.6773, bound 241.3468, converged False, 22 iterations, 154 columns, 130.4 s
+[2026-11-14 17:55:02]   root    LP 245.6773, bound 241.3468, converged False, 22 iterations, 154 columns, 130.4 s
+[2026-11-14 17:55:02] FINISH  Moyen_N150_S4_0.20_Hiver: OPTIMAL (compact start) | J = 247.61 | bound = 247.61 | gap = 0.00% | root bound 241.35 | total 0h02m29s
+[2026-11-14 17:55:02] STATUS  10/99 done | 9 optimal | 0 time limits (0/5 in Grand) | 1 errors | elapsed 0h44m46s
+[2026-11-14 17:55:02] LAUNCH  [11/99] Moyen_N150_S6_0.20_Ete (Moyen, 30 loads)
+[2026-11-14 17:55:05]   prep    150->150 nodes, 766 arcs, 6 sources, 30 loads
+[2026-11-14 17:55:13]   compact status 2, J 293.47, bound 293.47, 8.4 s
+[2026-11-14 17:55:13]   ERROR   Moyen_N150_S6_0.20_Ete: KeyError(66)
+[2026-11-14 17:55:14]   retry   Moyen_N150_S6_0.20_Ete: KeyError(66)
+[2026-11-14 17:55:44] LAUNCH  [11/99] Moyen_N150_S6_0.20_Ete (Moyen, 30 loads), attempt 2
+[2026-11-14 17:55:47]   prep    150->150 nodes, 766 arcs, 6 sources, 30 loads
+[2026-11-14 17:55:55]   compact status 2, J 293.47, bound 293.47, 8.5 s
+[2026-11-14 17:55:55]   ERROR   Moyen_N150_S6_0.20_Ete: KeyError(66)
+[2026-11-14 17:55:56]   retry   Moyen_N150_S6_0.20_Ete: KeyError(66)
+[2026-11-14 17:56:26] LAUNCH  [11/99] Moyen_N150_S6_0.20_Ete (Moyen, 30 loads), attempt 3
+[2026-11-14 17:56:30]   prep    150->150 nodes, 766 arcs, 6 sources, 30 loads
+[2026-11-14 17:56:39]   compact status 2, J 293.47, bound 293.47, 8.6 s
+[2026-11-14 17:56:39]   ERROR   Moyen_N150_S6_0.20_Ete: KeyError(66)
+[2026-11-14 17:56:39] FINISH  Moyen_N150_S6_0.20_Ete: ERROR (None) | J = none | bound = none | gap = 0.00% | root bound none | total 0h00m00s
+[2026-11-14 17:56:39] STATUS  11/99 done | 9 optimal | 0 time limits (0/5 in Grand) | 2 errors | elapsed 0h46m23s
+[2026-11-14 17:56:39] LAUNCH  [12/99] Moyen_N150_S6_0.20_Hiver (Moyen, 30 loads)
+[2026-11-14 17:56:42]   prep    150->150 nodes, 763 arcs, 6 sources, 30 loads
+[2026-11-14 17:56:44]   compact status 2, J 260.47, bound 260.47, 1.3 s
+[2026-11-14 17:56:44]   ub      260.4705 km (compact MILP start)
+[2026-11-14 17:57:05]   root    LP 260.4705, bound 260.4705, converged False, 8 iterations, 143 columns, 21.7 s
+[2026-11-14 17:57:05]   root    LP 260.4705, bound 260.4705, converged False, 8 iterations, 143 columns, 21.7 s
+[2026-11-14 17:57:06] FINISH  Moyen_N150_S6_0.20_Hiver: OPTIMAL (compact start) | J = 260.47 | bound = 260.47 | gap = 0.00% | root bound 260.47 | total 0h00m23s
+[2026-11-14 17:57:06] STATUS  12/99 done | 10 optimal | 0 time limits (0/5 in Grand) | 2 errors | elapsed 0h46m50s
+[2026-11-14 17:57:06] LAUNCH  [13/99] Moyen_N200_S2_0.15_Ete (Moyen, 30 loads)
+[2026-11-14 17:57:10]   prep    200->200 nodes, 1146 arcs, 2 sources, 30 loads
+[2026-11-14 17:58:10]   compact status 9, J 193.25, bound 179.54, 60.3 s
+[2026-11-14 17:58:11]   ub      193.2507 km (compact MILP start)
+[2026-11-14 18:37:14]   ERROR   Moyen_N200_S2_0.15_Ete: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-14 18:37:14]   retry   Moyen_N200_S2_0.15_Ete: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-14 18:37:44]   licence unavailable, waiting for it: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+[2026-11-14 18:42:25]   licence back after 0h04m41s
+[2026-11-14 18:42:25] LAUNCH  [13/99] Moyen_N200_S2_0.15_Ete (Moyen, 30 loads), attempt 2
+[2026-11-14 18:42:27]   prep    200->200 nodes, 1146 arcs, 2 sources, 30 loads
+[2026-11-14 18:43:28]   compact status 9, J 193.25, bound 179.54, 60.2 s
+[2026-11-14 18:43:28]   ub      193.2507 km (compact MILP start)
+[2026-11-14 19:05:23]   root    LP 187.5882, bound 187.5882, converged True, 42 iterations, 223 columns, 1315.1 s
+[2026-11-14 19:09:38]   enum    threshold 5.6625 km, 386 new columns, complete False, 255.1 s
+[2026-11-14 19:09:38]   root    LP 187.5882, bound 187.5882, converged True, 42 iterations, 609 columns, 1570.1 s
+[2026-11-14 19:09:38]   ub      193.0616 km (restricted master IP at node 1)
+[2026-11-14 19:12:28] FINISH  Moyen_N200_S2_0.15_Ete: TIME_LIMIT (None) | J = 193.06 | bound = 187.59 | gap = 2.84% | root bound 187.59 | total 0h30m00s
+[2026-11-14 19:12:28] STATUS  13/99 done | 10 optimal | 1 time limits (0/5 in Grand) | 2 errors | elapsed 2h02m12s
+[2026-11-14 19:12:28] LAUNCH  [14/99] Moyen_N200_S2_0.15_Hiver (Moyen, 30 loads)
+[2026-11-14 19:12:30]   prep    200->200 nodes, 1149 arcs, 2 sources, 30 loads
+[2026-11-14 19:13:30]   compact status 9, J 171.07, bound 167.36, 60.2 s
+[2026-11-14 19:13:30]   ub      171.0662 km (compact MILP start)
+[2026-11-14 19:42:30]   root    LP 169.4242, bound 159.1199, converged False, 26 iterations, 181 columns, 1739.5 s
+[2026-11-14 19:42:30]   root    LP 169.4242, bound 159.1199, converged False, 26 iterations, 181 columns, 1739.5 s
+[2026-11-14 19:42:31] FINISH  Moyen_N200_S2_0.15_Hiver: TIME_LIMIT (None) | J = 171.07 | bound = 167.36 | gap = 2.16% | root bound 159.12 | total 0h30m00s
+[2026-11-14 19:42:31] STATUS  14/99 done | 10 optimal | 2 time limits (0/5 in Grand) | 2 errors | elapsed 2h32m15s
+[2026-11-14 19:42:31] LAUNCH  [15/99] Moyen_N200_S6_0.15_Ete (Moyen, 30 loads)
+[2026-11-14 19:42:33]   prep    200->200 nodes, 1053 arcs, 6 sources, 30 loads
+[2026-11-14 19:42:46]   compact status 2, J 249.49, bound 249.49, 12.8 s
+[2026-11-14 19:42:46]   ub      249.4884 km (compact MILP start)
+[2026-11-14 19:43:28]   root    LP 249.4884, bound 249.4884, converged False, 10 iterations, 142 columns, 41.4 s
+[2026-11-14 19:43:28]   root    LP 249.4884, bound 249.4884, converged False, 10 iterations, 142 columns, 41.4 s
+[2026-11-14 19:43:28] FINISH  Moyen_N200_S6_0.15_Ete: OPTIMAL (compact start) | J = 249.49 | bound = 249.49 | gap = 0.00% | root bound 249.49 | total 0h00m55s
+[2026-11-14 19:43:28] STATUS  15/99 done | 11 optimal | 2 time limits (0/5 in Grand) | 2 errors | elapsed 2h33m12s
+[2026-11-14 19:43:28] LAUNCH  [16/99] Moyen_N200_S6_0.15_Hiver (Moyen, 30 loads)
+[2026-11-14 19:43:31]   prep    200->200 nodes, 1054 arcs, 6 sources, 30 loads
+[2026-11-14 19:43:36]   compact status 2, J 263.13, bound 263.13, 5.2 s
+[2026-11-14 19:43:36]   ub      263.1329 km (compact MILP start)
+[2026-11-14 19:45:07]   root    LP 263.1329, bound 263.1329, converged False, 15 iterations, 157 columns, 91.0 s
+[2026-11-14 19:45:07]   root    LP 263.1329, bound 263.1329, converged False, 15 iterations, 157 columns, 91.0 s
+[2026-11-14 19:45:08] FINISH  Moyen_N200_S6_0.15_Hiver: OPTIMAL (compact start) | J = 263.13 | bound = 263.13 | gap = 0.00% | root bound 263.13 | total 0h01m37s
+[2026-11-14 19:45:08] STATUS  16/99 done | 12 optimal | 2 time limits (0/5 in Grand) | 2 errors | elapsed 2h34m52s
+[2026-11-14 19:45:08] LAUNCH  [17/99] Moyen_N150_S2_0.25_Ete (Moyen, 38 loads)
+[2026-11-14 19:45:11]   prep    150->150 nodes, 831 arcs, 2 sources, 38 loads
+[2026-11-14 19:46:11]   compact status 9, J 191.14, bound 184.70, 60.3 s
+[2026-11-14 19:46:11]   ub      191.1439 km (compact MILP start)
+[2026-11-14 19:54:58]   root    LP 187.4941, bound 187.4941, converged True, 60 iterations, 287 columns, 526.8 s
+[2026-11-14 20:07:19]   enum    threshold 3.6498 km, 39898 new columns, complete False, 741.4 s
+[2026-11-14 20:07:19]   root    LP 187.4941, bound 187.4941, converged True, 60 iterations, 40185 columns, 1268.2 s
+[2026-11-14 20:15:19] FINISH  Moyen_N150_S2_0.25_Ete: TIME_LIMIT (None) | J = 191.14 | bound = 187.73 | gap = 1.79% | root bound 187.49 | total 0h30m08s
+[2026-11-14 20:15:19] STATUS  17/99 done | 12 optimal | 3 time limits (0/5 in Grand) | 2 errors | elapsed 3h05m03s
+[2026-11-14 20:15:19] LAUNCH  [18/99] Moyen_N150_S2_0.25_Hiver (Moyen, 38 loads)
+[2026-11-14 20:15:22]   prep    150->150 nodes, 842 arcs, 2 sources, 38 loads
+[2026-11-14 20:16:22]   compact status 9, J 213.35, bound 206.24, 60.1 s
+[2026-11-14 20:16:22]   ub      213.3508 km (compact MILP start)
+[2026-11-14 20:36:55]   root    LP 209.9808, bound 209.9808, converged True, 53 iterations, 349 columns, 1232.9 s
+[2026-11-14 20:42:02]   enum    threshold 3.3700 km, 15427 new columns, complete False, 307.3 s
+[2026-11-14 20:42:02]   root    LP 209.9808, bound 209.9808, converged True, 53 iterations, 15776 columns, 1540.3 s
+[2026-11-14 20:45:26] FINISH  Moyen_N150_S2_0.25_Hiver: TIME_LIMIT (None) | J = 213.35 | bound = 210.19 | gap = 1.48% | root bound 209.98 | total 0h30m04s
+[2026-11-14 20:45:26] STATUS  18/99 done | 12 optimal | 4 time limits (0/5 in Grand) | 2 errors | elapsed 3h35m10s
+[2026-11-14 20:45:26] LAUNCH  [19/99] Moyen_N150_S4_0.25_Ete (Moyen, 38 loads)
+[2026-11-14 20:45:28]   prep    150->150 nodes, 812 arcs, 4 sources, 38 loads
+[2026-11-14 20:45:51]   compact status 2, J 273.61, bound 273.61, 22.2 s
+[2026-11-14 20:45:51]   ub      273.6130 km (compact MILP start)
+[2026-11-14 20:47:24]   root    LP 273.6130, bound 273.6130, converged False, 36 iterations, 232 columns, 93.3 s
+[2026-11-14 20:47:24]   root    LP 273.6130, bound 273.6130, converged False, 36 iterations, 232 columns, 93.3 s
+[2026-11-14 20:47:24] FINISH  Moyen_N150_S4_0.25_Ete: OPTIMAL (compact start) | J = 273.61 | bound = 273.61 | gap = 0.00% | root bound 273.61 | total 0h01m56s
+[2026-11-14 20:47:24] STATUS  19/99 done | 13 optimal | 4 time limits (0/5 in Grand) | 2 errors | elapsed 3h37m08s
+[2026-11-14 20:47:24] LAUNCH  [20/99] Moyen_N150_S4_0.25_Hiver (Moyen, 38 loads)
+[2026-11-14 20:47:27]   prep    150->150 nodes, 824 arcs, 4 sources, 38 loads
+[2026-11-14 20:47:36]   compact status 2, J 272.49, bound 272.49, 8.6 s
+[2026-11-14 20:47:36]   ub      272.4882 km (compact MILP start)
+[2026-11-14 20:49:24]   root    LP 272.4882, bound 272.4882, converged False, 28 iterations, 206 columns, 108.1 s
+[2026-11-14 20:49:24]   root    LP 272.4882, bound 272.4882, converged False, 28 iterations, 206 columns, 108.1 s
+[2026-11-14 20:49:25] FINISH  Moyen_N150_S4_0.25_Hiver: OPTIMAL (compact start) | J = 272.49 | bound = 272.49 | gap = 0.00% | root bound 272.49 | total 0h01m57s
+[2026-11-14 20:49:25] STATUS  20/99 done | 14 optimal | 4 time limits (0/5 in Grand) | 2 errors | elapsed 3h39m09s
+[2026-11-14 20:49:25] LAUNCH  [21/99] Moyen_N150_S6_0.25_Ete (Moyen, 38 loads)
+[2026-11-14 20:49:27]   prep    150->150 nodes, 770 arcs, 6 sources, 38 loads
+[2026-11-14 20:49:49]   compact status 2, J 338.43, bound 338.43, 22.0 s
+[2026-11-14 20:49:50]   ub      338.4263 km (compact MILP start)
+[2026-11-14 20:51:23]   root    LP 334.3472, bound 334.3471, converged True, 33 iterations, 231 columns, 93.5 s
+[2026-11-14 20:51:39]   enum    threshold 4.0792 km, 1216 new columns, complete False, 16.2 s
+[2026-11-14 20:51:39]   root    LP 334.3472, bound 334.3471, converged True, 33 iterations, 1447 columns, 109.7 s
+[2026-11-14 20:51:56] FINISH  Moyen_N150_S6_0.25_Ete: OPTIMAL (compact start) | J = 338.43 | bound = 338.43 | gap = 0.00% | root bound 334.35 | total 0h02m28s
+[2026-11-14 20:51:56] STATUS  21/99 done | 15 optimal | 4 time limits (0/5 in Grand) | 2 errors | elapsed 3h41m40s
+[2026-11-14 20:51:56] LAUNCH  [22/99] Moyen_N250_S2_0.15_Ete (Moyen, 38 loads)
+[2026-11-14 20:51:59]   prep    250->250 nodes, 1450 arcs, 2 sources, 38 loads
+[2026-11-14 20:52:59]   compact status 9, J 196.41, bound 191.15, 60.1 s
+[2026-11-14 20:52:59]   ub      196.4096 km (compact MILP start)
+[2026-11-14 21:21:59]   root    LP 196.4096, bound 119.3815, converged False, 15 iterations, 187 columns, 1739.8 s
+[2026-11-14 21:21:59]   root    LP 196.4096, bound 119.3815, converged False, 15 iterations, 187 columns, 1739.8 s
+[2026-11-14 21:22:00] FINISH  Moyen_N250_S2_0.15_Ete: TIME_LIMIT (None) | J = 196.41 | bound = 191.15 | gap = 2.68% | root bound 119.38 | total 0h30m00s
+[2026-11-14 21:22:00] STATUS  22/99 done | 15 optimal | 5 time limits (0/5 in Grand) | 2 errors | elapsed 4h11m44s
+[2026-11-14 21:22:00] LAUNCH  [23/99] Moyen_N250_S2_0.15_Hiver (Moyen, 38 loads)
+[2026-11-14 21:22:02]   prep    250->250 nodes, 1447 arcs, 2 sources, 38 loads
+[2026-11-14 21:23:03]   compact status 9, J 238.99, bound 221.31, 60.2 s
+[2026-11-14 21:23:03]   ub      238.9878 km (compact MILP start)
+[2026-11-14 22:00:28]   root    LP 238.9878, bound -119.9421, converged False, 7 iterations, 125 columns, 2245.0 s
+[2026-11-14 22:00:28]   root    LP 238.9878, bound -119.9421, converged False, 7 iterations, 125 columns, 2245.0 s
+[2026-11-14 22:00:28]   ERROR   Moyen_N250_S2_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-14 22:00:31]   retry   Moyen_N250_S2_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-14 23:27:04]   licence unavailable, waiting for it: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+[2026-11-14 23:29:04]   licence back after 0h02m00s
+[2026-11-14 23:29:04] LAUNCH  [23/99] Moyen_N250_S2_0.15_Hiver (Moyen, 38 loads), attempt 2
+[2026-11-14 23:29:09]   prep    250->250 nodes, 1447 arcs, 2 sources, 38 loads
+[2026-11-14 23:30:09]   compact status 9, J 238.99, bound 221.31, 60.4 s
+[2026-11-14 23:30:10]   ub      238.9878 km (compact MILP start)
+[2026-11-14 23:59:09]   root    LP 238.9878, bound 150.3796, converged False, 16 iterations, 221 columns, 1739.3 s
+[2026-11-14 23:59:09]   root    LP 238.9878, bound 150.3796, converged False, 16 iterations, 221 columns, 1739.3 s
+[2026-11-14 23:59:10] FINISH  Moyen_N250_S2_0.15_Hiver: TIME_LIMIT (None) | J = 238.99 | bound = 221.31 | gap = 7.40% | root bound 150.38 | total 0h30m00s
+[2026-11-14 23:59:10] STATUS  23/99 done | 15 optimal | 6 time limits (0/5 in Grand) | 2 errors | elapsed 6h48m54s
+[2026-11-14 23:59:10] LAUNCH  [24/99] Moyen_N250_S4_0.15_Ete (Moyen, 38 loads)
+[2026-11-14 23:59:20]   prep    250->250 nodes, 1429 arcs, 4 sources, 38 loads
+[2026-11-15 00:00:20]   compact status 9, J 285.98, bound 265.64, 60.3 s
+[2026-11-15 00:00:21]   ub      285.9758 km (compact MILP start)
+[2026-11-15 00:18:31]   root    LP 283.3667, bound 283.3667, converged True, 25 iterations, 237 columns, 1090.3 s
+[2026-11-15 00:25:01]   enum    threshold 2.6091 km, 3383 new columns, complete False, 389.9 s
+[2026-11-15 00:25:01]   root    LP 283.3667, bound 283.3667, converged True, 25 iterations, 3620 columns, 1480.2 s
+[2026-11-15 00:25:01]   ub      283.3667 km (integer LP at node 1)
+[2026-11-15 00:25:02] FINISH  Moyen_N250_S4_0.15_Ete: OPTIMAL (branch-and-price) | J = 283.37 | bound = 283.37 | gap = 0.00% | root bound 283.37 | total 0h25m42s
+[2026-11-15 00:25:02] STATUS  24/99 done | 16 optimal | 6 time limits (0/5 in Grand) | 2 errors | elapsed 7h14m46s
+[2026-11-15 00:25:02] LAUNCH  [25/99] Moyen_N250_S4_0.15_Hiver (Moyen, 38 loads)
+[2026-11-15 00:25:08]   prep    250->250 nodes, 1413 arcs, 4 sources, 38 loads
+[2026-11-15 00:26:08]   compact status 9, J 283.20, bound 272.80, 60.3 s
+[2026-11-15 00:26:08]   ub      283.1951 km (compact MILP start)
+[2026-11-15 00:38:27]   root    LP 283.1951, bound 283.1951, converged False, 20 iterations, 215 columns, 738.9 s
+[2026-11-15 00:38:27]   root    LP 283.1951, bound 283.1951, converged False, 20 iterations, 215 columns, 738.9 s
+[2026-11-15 00:38:28] FINISH  Moyen_N250_S4_0.15_Hiver: OPTIMAL (branch-and-price) | J = 283.20 | bound = 283.20 | gap = 0.00% | root bound 283.20 | total 0h13m20s
+[2026-11-15 00:38:28] STATUS  25/99 done | 17 optimal | 6 time limits (0/5 in Grand) | 2 errors | elapsed 7h28m12s
+[2026-11-15 00:38:28] LAUNCH  [26/99] Moyen_N250_S6_0.15_Ete (Moyen, 38 loads)
+[2026-11-15 00:38:34]   prep    250->250 nodes, 1359 arcs, 6 sources, 38 loads
+[2026-11-15 00:39:34]   compact status 9, J 366.16, bound 344.77, 60.3 s
+[2026-11-15 00:39:34]   ub      366.1580 km (compact MILP start)
+[2026-11-15 00:42:44]   root    LP 361.8296, bound 361.8295, converged True, 23 iterations, 233 columns, 189.5 s
+[2026-11-15 00:47:14]   enum    threshold 4.3285 km, 5685 new columns, complete True, 269.6 s
+[2026-11-15 00:47:14]   ub      365.6851 km (IP on the enumerated columns)
+[2026-11-15 00:47:15] FINISH  Moyen_N250_S6_0.15_Ete: OPTIMAL (enumeration) | J = 365.69 | bound = 365.69 | gap = 0.00% | root bound 361.83 | total 0h08m40s
+[2026-11-15 00:47:15] STATUS  26/99 done | 18 optimal | 6 time limits (0/5 in Grand) | 2 errors | elapsed 7h36m59s
+[2026-11-15 00:47:15] LAUNCH  [27/99] Moyen_N250_S6_0.15_Hiver (Moyen, 38 loads)
+[2026-11-15 00:47:20]   prep    250->250 nodes, 1307 arcs, 6 sources, 38 loads
+[2026-11-15 00:47:48]   compact status 2, J 287.96, bound 287.96, 28.5 s
+[2026-11-15 00:47:49]   ub      287.9565 km (compact MILP start)
+[2026-11-15 01:39:00]   root    LP 287.9565, bound -30.1310, converged False, 3 iterations, 219 columns, 3071.2 s
+[2026-11-15 01:39:00]   root    LP 287.9565, bound -30.1310, converged False, 3 iterations, 219 columns, 3071.2 s
+[2026-11-15 01:39:02]   retry   Moyen_N250_S6_0.15_Hiver: machine suspended
+[2026-11-15 10:38:36]   licence unavailable, waiting for it: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+[2026-11-15 10:40:38]   licence back after 0h02m01s
+[2026-11-15 10:40:38] LAUNCH  [27/99] Moyen_N250_S6_0.15_Hiver (Moyen, 38 loads), attempt 2
+[2026-11-15 10:40:42]   prep    250->250 nodes, 1307 arcs, 6 sources, 38 loads
+[2026-11-15 10:41:09]   compact status 2, J 287.96, bound 287.96, 27.5 s
+[2026-11-15 10:41:10]   ub      287.9565 km (compact MILP start)
+[2026-11-15 10:43:10]   root    LP 287.9565, bound 105.7657, converged False, 4 iterations, 227 columns, 120.1 s
+[2026-11-15 10:43:10]   root    LP 287.9565, bound 105.7657, converged False, 4 iterations, 227 columns, 120.1 s
+[2026-11-15 10:43:11] FINISH  Moyen_N250_S6_0.15_Hiver: OPTIMAL (compact start) | J = 287.96 | bound = 287.96 | gap = 0.00% | root bound 105.77 | total 0h02m28s
+[2026-11-15 10:43:11] STATUS  27/99 done | 19 optimal | 6 time limits (0/5 in Grand) | 2 errors | elapsed 17h32m55s
+[2026-11-15 10:43:11] LAUNCH  [28/99] Moyen_N200_S2_0.20_Ete (Moyen, 40 loads)
+[2026-11-15 10:43:13]   prep    200->200 nodes, 1149 arcs, 2 sources, 40 loads
+[2026-11-15 10:44:13]   compact status 9, J 205.40, bound 192.57, 60.2 s
+[2026-11-15 10:44:13]   ub      205.4045 km (compact MILP start)
+[2026-11-15 11:13:13]   root    LP 203.9597, bound 195.1975, converged False, 38 iterations, 281 columns, 1739.6 s
+[2026-11-15 11:13:13]   root    LP 203.9597, bound 195.1975, converged False, 38 iterations, 281 columns, 1739.6 s
+[2026-11-15 11:13:13]   ub      204.8763 km (restricted master IP at node 1)
+[2026-11-15 11:13:13] FINISH  Moyen_N200_S2_0.20_Ete: TIME_LIMIT (None) | J = 204.88 | bound = 195.20 | gap = 4.72% | root bound 195.20 | total 0h30m00s
+[2026-11-15 11:13:13] STATUS  28/99 done | 19 optimal | 7 time limits (0/5 in Grand) | 2 errors | elapsed 18h02m57s
+[2026-11-15 11:13:13] LAUNCH  [29/99] Moyen_N200_S2_0.20_Hiver (Moyen, 40 loads)
+[2026-11-15 11:13:17]   prep    200->200 nodes, 1153 arcs, 2 sources, 40 loads
+[2026-11-15 11:14:17]   compact status 9, J 217.66, bound 212.83, 60.4 s
+[2026-11-15 11:14:18]   ub      217.6603 km (compact MILP start)
+[2026-11-15 11:43:17]   root    LP 217.6603, bound 167.8403, converged False, 21 iterations, 210 columns, 1739.4 s
+[2026-11-15 11:43:17]   root    LP 217.6603, bound 167.8403, converged False, 21 iterations, 210 columns, 1739.4 s
+[2026-11-15 11:43:18]   retry   Moyen_N200_S2_0.20_Hiver: machine suspended
+[2026-11-15 11:43:48] LAUNCH  [29/99] Moyen_N200_S2_0.20_Hiver (Moyen, 40 loads), attempt 2
+[2026-11-15 11:43:52]   prep    200->200 nodes, 1153 arcs, 2 sources, 40 loads
+[2026-11-15 11:44:52]   compact status 9, J 217.66, bound 213.23, 60.3 s
+[2026-11-15 11:44:52]   ub      217.6603 km (compact MILP start)
+[2026-11-15 12:14:20]   root    LP 217.6603, bound 159.3506, converged False, 25 iterations, 218 columns, 1767.6 s
+[2026-11-15 12:14:20]   root    LP 217.6603, bound 159.3506, converged False, 25 iterations, 218 columns, 1767.6 s
+[2026-11-15 12:14:21] FINISH  Moyen_N200_S2_0.20_Hiver: TIME_LIMIT (None) | J = 217.66 | bound = 213.23 | gap = 2.04% | root bound 159.35 | total 0h30m28s
+[2026-11-15 12:14:21] STATUS  29/99 done | 19 optimal | 8 time limits (0/5 in Grand) | 2 errors | elapsed 19h04m05s
+[2026-11-15 12:14:21] LAUNCH  [30/99] Moyen_N200_S4_0.20_Ete (Moyen, 40 loads)
+[2026-11-15 12:14:25]   prep    200->200 nodes, 1048 arcs, 4 sources, 40 loads
+[2026-11-15 12:14:55]   compact status 2, J 301.68, bound 301.68, 29.6 s
+[2026-11-15 12:14:55]   ub      301.6791 km (compact MILP start)
+[2026-11-15 12:16:55]   root    LP 301.6791, bound 183.3355, converged False, 9 iterations, 185 columns, 120.1 s
+[2026-11-15 12:16:55]   root    LP 301.6791, bound 183.3355, converged False, 9 iterations, 185 columns, 120.1 s
+[2026-11-15 12:16:55] FINISH  Moyen_N200_S4_0.20_Ete: OPTIMAL (compact start) | J = 301.68 | bound = 301.68 | gap = 0.00% | root bound 183.34 | total 0h02m30s
+[2026-11-15 12:16:55] STATUS  30/99 done | 20 optimal | 8 time limits (0/5 in Grand) | 2 errors | elapsed 19h06m39s
+[2026-11-15 12:16:56] LAUNCH  [31/99] Moyen_N200_S4_0.20_Hiver (Moyen, 40 loads)
+[2026-11-15 12:16:59]   prep    200->200 nodes, 1050 arcs, 4 sources, 40 loads
+[2026-11-15 12:17:20]   compact status 2, J 334.00, bound 334.00, 20.5 s
+[2026-11-15 12:17:20]   ub      334.0046 km (compact MILP start)
+[2026-11-15 12:19:20]   root    LP 332.1157, bound 299.5373, converged False, 30 iterations, 208 columns, 120.1 s
+[2026-11-15 12:19:20]   root    LP 332.1157, bound 299.5373, converged False, 30 iterations, 208 columns, 120.1 s
+[2026-11-15 12:19:21] FINISH  Moyen_N200_S4_0.20_Hiver: OPTIMAL (compact start) | J = 334.00 | bound = 334.00 | gap = 0.00% | root bound 299.54 | total 0h02m21s
+[2026-11-15 12:19:21] STATUS  31/99 done | 21 optimal | 8 time limits (0/5 in Grand) | 2 errors | elapsed 19h09m05s
+[2026-11-15 12:19:21] LAUNCH  [32/99] Moyen_N200_S6_0.20_Ete (Moyen, 40 loads)
+[2026-11-15 12:19:24]   prep    200->200 nodes, 1083 arcs, 6 sources, 40 loads
+[2026-11-15 12:20:25]   compact status 9, J 316.02, bound 311.98, 60.3 s
+[2026-11-15 12:20:25]   ub      316.0156 km (compact MILP start)
+[2026-11-15 12:21:34]   root    LP 310.3950, bound 310.3950, converged True, 18 iterations, 211 columns, 69.4 s
+[2026-11-15 12:22:55]   enum    threshold 5.6206 km, 4241 new columns, complete True, 80.5 s
+[2026-11-15 12:22:56] FINISH  Moyen_N200_S6_0.20_Ete: OPTIMAL (enumeration) | J = 316.02 | bound = 316.02 | gap = 0.00% | root bound 310.39 | total 0h03m31s
+[2026-11-15 12:22:56] STATUS  32/99 done | 22 optimal | 8 time limits (0/5 in Grand) | 2 errors | elapsed 19h12m40s
+[2026-11-15 12:22:56] LAUNCH  [33/99] Moyen_N200_S6_0.20_Hiver (Moyen, 40 loads)
+[2026-11-15 12:23:03]   prep    200->200 nodes, 1075 arcs, 6 sources, 40 loads
+[2026-11-15 12:23:18]   compact status 2, J 321.43, bound 321.43, 15.1 s
+[2026-11-15 12:23:18]   ub      321.4271 km (compact MILP start)
+[2026-11-15 12:24:37]   root    LP 321.4271, bound 321.4271, converged False, 24 iterations, 213 columns, 79.4 s
+[2026-11-15 12:24:37]   root    LP 321.4271, bound 321.4271, converged False, 24 iterations, 213 columns, 79.4 s
+[2026-11-15 12:24:38] FINISH  Moyen_N200_S6_0.20_Hiver: OPTIMAL (compact start) | J = 321.43 | bound = 321.43 | gap = 0.00% | root bound 321.43 | total 0h01m35s
+[2026-11-15 12:24:38] STATUS  33/99 done | 23 optimal | 8 time limits (0/5 in Grand) | 2 errors | elapsed 19h14m22s
+[2026-11-15 12:24:38] LAUNCH  [34/99] Moyen_N200_S2_0.25_Ete (Moyen, 50 loads)
+[2026-11-15 12:24:40]   prep    200->200 nodes, 1155 arcs, 2 sources, 50 loads
+[2026-11-15 12:25:40]   compact status 9, J 217.84, bound 208.23, 60.2 s
+[2026-11-15 12:25:40]   ub      217.8433 km (compact MILP start)
+[2026-11-15 12:54:40]   root    LP 217.8433, bound 132.0468, converged False, 24 iterations, 239 columns, 1739.6 s
+[2026-11-15 12:54:40]   root    LP 217.8433, bound 132.0468, converged False, 24 iterations, 239 columns, 1739.6 s
+[2026-11-15 12:54:41] FINISH  Moyen_N200_S2_0.25_Ete: TIME_LIMIT (None) | J = 217.84 | bound = 208.23 | gap = 4.41% | root bound 132.05 | total 0h30m00s
+[2026-11-15 12:54:41] STATUS  34/99 done | 23 optimal | 9 time limits (0/5 in Grand) | 2 errors | elapsed 19h44m25s
+[2026-11-15 12:54:41] LAUNCH  [35/99] Moyen_N200_S2_0.25_Hiver (Moyen, 50 loads)
+[2026-11-15 12:54:43]   prep    200->200 nodes, 1144 arcs, 2 sources, 50 loads
+[2026-11-15 12:55:43]   compact status 9, J 240.91, bound 230.17, 60.1 s
+[2026-11-15 12:55:43]   ub      240.9069 km (compact MILP start)
+[2026-11-15 13:24:43]   root    LP 238.7312, bound 148.3912, converged False, 22 iterations, 313 columns, 1739.7 s
+[2026-11-15 13:24:43]   root    LP 238.7312, bound 148.3912, converged False, 22 iterations, 313 columns, 1739.7 s
+[2026-11-15 13:24:44] FINISH  Moyen_N200_S2_0.25_Hiver: TIME_LIMIT (None) | J = 240.91 | bound = 230.17 | gap = 4.46% | root bound 148.39 | total 0h30m00s
+[2026-11-15 13:24:44] STATUS  35/99 done | 23 optimal | 10 time limits (0/5 in Grand) | 2 errors | elapsed 20h14m27s
+[2026-11-15 13:24:44] LAUNCH  [36/99] Moyen_N200_S4_0.25_Ete (Moyen, 50 loads)
+[2026-11-15 13:24:50]   prep    200->200 nodes, 1049 arcs, 4 sources, 50 loads
+[2026-11-15 13:25:50]   compact status 9, J 407.23, bound 400.04, 60.2 s
+[2026-11-15 13:25:51]   ub      407.2314 km (compact MILP start)
+[2026-11-15 13:33:45]   root    LP 407.2314, bound 407.2314, converged False, 32 iterations, 258 columns, 474.2 s
+[2026-11-15 13:33:45]   root    LP 407.2314, bound 407.2314, converged False, 32 iterations, 258 columns, 474.2 s
+[2026-11-15 13:33:45] FINISH  Moyen_N200_S4_0.25_Ete: OPTIMAL (branch-and-price) | J = 407.23 | bound = 407.23 | gap = 0.00% | root bound 407.23 | total 0h08m55s
+[2026-11-15 13:33:45] STATUS  36/99 done | 24 optimal | 10 time limits (0/5 in Grand) | 2 errors | elapsed 20h23m29s
+[2026-11-15 13:33:45] LAUNCH  [37/99] Moyen_N200_S6_0.25_Ete (Moyen, 50 loads)
+[2026-11-15 13:33:48]   prep    200->200 nodes, 1088 arcs, 6 sources, 50 loads
+[2026-11-15 13:34:48]   compact status 9, J 382.92, bound 375.40, 60.1 s
+[2026-11-15 13:34:48]   ub      382.9249 km (compact MILP start)
+[2026-11-15 13:37:41]   root    LP 380.0515, bound 380.0515, converged True, 41 iterations, 317 columns, 172.8 s
+[2026-11-15 13:39:04]   enum    threshold 2.8734 km, 2447 new columns, complete True, 82.6 s
+[2026-11-15 13:39:04] FINISH  Moyen_N200_S6_0.25_Ete: OPTIMAL (enumeration) | J = 382.92 | bound = 382.92 | gap = 0.00% | root bound 380.05 | total 0h05m16s
+[2026-11-15 13:39:04] STATUS  37/99 done | 25 optimal | 10 time limits (0/5 in Grand) | 2 errors | elapsed 20h28m48s
+[2026-11-15 13:39:04] LAUNCH  [38/99] Moyen_N200_S6_0.25_Hiver (Moyen, 50 loads)
+[2026-11-15 13:39:06]   prep    200->200 nodes, 1085 arcs, 6 sources, 50 loads
+[2026-11-15 13:40:06]   compact status 9, J 367.89, bound 364.02, 60.1 s
+[2026-11-15 13:40:07]   ub      367.8919 km (compact MILP start)
+[2026-11-15 13:41:47]   root    LP 364.5314, bound 364.5313, converged True, 26 iterations, 286 columns, 100.0 s
+[2026-11-15 13:43:07]   enum    threshold 3.3606 km, 2697 new columns, complete True, 80.0 s
+[2026-11-15 13:43:07] FINISH  Moyen_N200_S6_0.25_Hiver: OPTIMAL (enumeration) | J = 367.89 | bound = 367.89 | gap = 0.00% | root bound 364.53 | total 0h04m01s
+[2026-11-15 13:43:07] STATUS  38/99 done | 26 optimal | 10 time limits (0/5 in Grand) | 2 errors | elapsed 20h32m51s
+[2026-11-15 13:43:07] LAUNCH  [39/99] Moyen_N250_S2_0.20_Ete (Moyen, 50 loads)
+[2026-11-15 13:43:10]   prep    250->250 nodes, 1446 arcs, 2 sources, 50 loads
+[2026-11-15 13:44:10]   compact status 9, J 221.42, bound 209.44, 60.3 s
+[2026-11-15 13:44:10]   ub      221.4164 km (compact MILP start)
+[2026-11-15 14:13:10]   root    LP 221.4164, bound 12.5265, converged False, 15 iterations, 237 columns, 1739.5 s
+[2026-11-15 14:13:10]   root    LP 221.4164, bound 12.5265, converged False, 15 iterations, 237 columns, 1739.5 s
+[2026-11-15 14:13:10] FINISH  Moyen_N250_S2_0.20_Ete: TIME_LIMIT (None) | J = 221.42 | bound = 209.44 | gap = 5.41% | root bound 12.53 | total 0h30m00s
+[2026-11-15 14:13:10] STATUS  39/99 done | 26 optimal | 11 time limits (0/5 in Grand) | 2 errors | elapsed 21h02m54s
+[2026-11-15 14:13:10] LAUNCH  [40/99] Moyen_N250_S2_0.20_Hiver (Moyen, 50 loads)
+[2026-11-15 14:13:12]   prep    250->250 nodes, 1439 arcs, 2 sources, 50 loads
+[2026-11-15 14:14:13]   compact status 9, J 243.42, bound 232.21, 60.2 s
+[2026-11-15 14:14:13]   ub      243.4229 km (compact MILP start)
+[2026-11-15 15:14:02]   root    LP 243.4229, bound -467.6565, converged False, 5 iterations, 156 columns, 3589.4 s
+[2026-11-15 15:14:02]   root    LP 243.4229, bound -467.6565, converged False, 5 iterations, 156 columns, 3589.4 s
+[2026-11-15 15:14:04]   retry   Moyen_N250_S2_0.20_Hiver: machine suspended
+[2026-11-15 15:14:56] LAUNCH  [40/99] Moyen_N250_S2_0.20_Hiver (Moyen, 50 loads), attempt 2
+[2026-11-15 15:15:01]   prep    250->250 nodes, 1439 arcs, 2 sources, 50 loads
+[2026-11-15 15:16:37]   compact status 9, J none, bound 199.68, 95.9 s
+[2026-11-15 15:45:01]   root    LP 279.6117, bound -113.1043, converged False, 17 iterations, 283 columns, 1703.6 s
+[2026-11-15 15:45:01]   root    LP 279.6117, bound -113.1043, converged False, 17 iterations, 283 columns, 1703.6 s
+[2026-11-15 15:45:02] FINISH  Moyen_N250_S2_0.20_Hiver: TIME_LIMIT (None) | J = none | bound = 199.68 | gap = 0.00% | root bound -113.10 | total 0h30m00s
+[2026-11-15 15:45:02] STATUS  40/99 done | 26 optimal | 12 time limits (0/5 in Grand) | 2 errors | elapsed 22h34m46s
+[2026-11-15 15:45:02] LAUNCH  [41/99] Moyen_N250_S4_0.20_Ete (Moyen, 50 loads)
+[2026-11-15 15:45:07]   prep    250->250 nodes, 1400 arcs, 4 sources, 50 loads
+[2026-11-15 15:46:07]   compact status 9, J 315.92, bound 305.36, 60.3 s
+[2026-11-15 15:46:07]   ERROR   Moyen_N250_S4_0.20_Ete: KeyError(59)
+[2026-11-15 15:46:08]   retry   Moyen_N250_S4_0.20_Ete: KeyError(59)
+[2026-11-15 15:46:38] LAUNCH  [41/99] Moyen_N250_S4_0.20_Ete (Moyen, 50 loads), attempt 2
+[2026-11-15 15:46:41]   prep    250->250 nodes, 1400 arcs, 4 sources, 50 loads
+[2026-11-15 15:47:41]   compact status 9, J 315.92, bound 305.36, 60.3 s
+[2026-11-15 15:47:42]   ERROR   Moyen_N250_S4_0.20_Ete: KeyError(59)
+[2026-11-15 15:47:42]   retry   Moyen_N250_S4_0.20_Ete: KeyError(59)
+[2026-11-15 15:48:12] LAUNCH  [41/99] Moyen_N250_S4_0.20_Ete (Moyen, 50 loads), attempt 3
+[2026-11-15 15:48:16]   prep    250->250 nodes, 1400 arcs, 4 sources, 50 loads
+[2026-11-15 15:49:16]   compact status 9, J 315.92, bound 305.36, 60.3 s
+[2026-11-15 15:49:16]   ERROR   Moyen_N250_S4_0.20_Ete: KeyError(59)
+[2026-11-15 15:49:17] FINISH  Moyen_N250_S4_0.20_Ete: ERROR (None) | J = none | bound = none | gap = 0.00% | root bound none | total 0h00m00s
+[2026-11-15 15:49:17] STATUS  41/99 done | 26 optimal | 12 time limits (0/5 in Grand) | 3 errors | elapsed 22h39m01s
+[2026-11-15 15:49:17] LAUNCH  [42/99] Moyen_N250_S4_0.20_Hiver (Moyen, 50 loads)
+[2026-11-15 15:49:21]   prep    250->250 nodes, 1413 arcs, 4 sources, 50 loads
+[2026-11-15 15:50:21]   compact status 9, J 336.92, bound 327.56, 60.3 s
+[2026-11-15 15:50:21]   ub      336.9216 km (compact MILP start)
+[2026-11-15 16:20:30]   root    LP 333.5709, bound 331.9461, converged False, 29 iterations, 291 columns, 1808.7 s
+[2026-11-15 16:20:30]   root    LP 333.5709, bound 331.9461, converged False, 29 iterations, 291 columns, 1808.7 s
+[2026-11-15 16:20:31] FINISH  Moyen_N250_S4_0.20_Hiver: TIME_LIMIT (None) | J = 336.92 | bound = 331.95 | gap = 1.48% | root bound 331.95 | total 0h31m10s
+[2026-11-15 16:20:31] STATUS  42/99 done | 26 optimal | 13 time limits (0/5 in Grand) | 3 errors | elapsed 23h10m15s
+[2026-11-15 16:20:31] LAUNCH  [43/99] Moyen_N250_S6_0.20_Ete (Moyen, 50 loads)
+[2026-11-15 16:20:35]   prep    250->250 nodes, 1365 arcs, 6 sources, 50 loads
+[2026-11-15 16:21:35]   compact status 9, J 387.37, bound 373.23, 60.3 s
+[2026-11-15 16:21:36]   ub      387.3711 km (compact MILP start)
+[2026-11-15 16:28:26]   root    LP 384.6389, bound 384.6389, converged True, 26 iterations, 327 columns, 410.3 s
+[2026-11-15 16:32:36]   enum    threshold 2.7322 km, 1709 new columns, complete True, 249.8 s
+[2026-11-15 16:32:37] FINISH  Moyen_N250_S6_0.20_Ete: OPTIMAL (enumeration) | J = 387.37 | bound = 387.37 | gap = 0.00% | root bound 384.64 | total 0h12m01s
+[2026-11-15 16:32:37] STATUS  43/99 done | 27 optimal | 13 time limits (0/5 in Grand) | 3 errors | elapsed 23h22m21s
+[2026-11-15 16:32:37] LAUNCH  [44/99] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads)
+[2026-11-15 16:32:40]   prep    250->250 nodes, 1326 arcs, 6 sources, 50 loads
+[2026-11-15 16:33:41]   compact status 9, J 364.87, bound 358.63, 60.3 s
+[2026-11-15 16:33:41]   ub      364.8658 km (compact MILP start)
+[2026-11-15 16:39:21]   root    LP 361.6070, bound 361.6070, converged True, 39 iterations, 368 columns, 339.9 s
+[2026-11-15 16:46:05]   enum    threshold 3.2588 km, 4850 new columns, complete True, 403.7 s
+[2026-11-15 16:46:06]   retry   Moyen_N250_S6_0.20_Hiver: machine suspended
+[2026-11-15 16:46:36] LAUNCH  [44/99] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads), attempt 2
+[2026-11-15 16:46:40]   prep    250->250 nodes, 1326 arcs, 6 sources, 50 loads
+[2026-11-15 16:47:40]   compact status 9, J 364.87, bound 358.17, 60.3 s
+[2026-11-15 16:47:40]   ub      364.8658 km (compact MILP start)
+[2026-11-15 16:52:21]   root    LP 361.6070, bound 361.6070, converged True, 44 iterations, 372 columns, 280.1 s
+[2026-11-15 16:55:38]   enum    threshold 3.2588 km, 5114 new columns, complete True, 197.4 s
+[2026-11-15 16:55:39] FINISH  Moyen_N250_S6_0.20_Hiver: OPTIMAL (enumeration) | J = 364.87 | bound = 364.87 | gap = 0.00% | root bound 361.61 | total 0h08m59s
+[2026-11-15 16:55:39] STATUS  44/99 done | 28 optimal | 13 time limits (0/5 in Grand) | 3 errors | elapsed 23h45m23s
+[2026-11-15 16:55:39] LAUNCH  [45/99] Moyen_N250_S2_0.25_Ete (Moyen, 62 loads)
+[2026-11-15 16:55:43]   prep    250->250 nodes, 1444 arcs, 2 sources, 62 loads
+[2026-11-15 16:56:43]   compact status 9, J 259.53, bound 230.03, 60.3 s
+[2026-11-15 16:56:44]   ub      259.5342 km (compact MILP start)
+[2026-11-15 17:24:23]   ERROR   Moyen_N250_S2_0.25_Ete: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-15 17:24:23]   retry   Moyen_N250_S2_0.25_Ete: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-15 17:24:53]   licence unavailable, waiting for it: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+[2026-11-15 17:27:54]   licence back after 0h03m01s
+[2026-11-15 17:27:54] LAUNCH  [45/99] Moyen_N250_S2_0.25_Ete (Moyen, 62 loads), attempt 2
+[2026-11-15 17:27:56]   prep    250->250 nodes, 1444 arcs, 2 sources, 62 loads
+[2026-11-15 17:28:57]   compact status 9, J 259.53, bound 229.83, 60.2 s
+[2026-11-15 17:28:57]   ub      259.5342 km (compact MILP start)
+[2026-11-15 17:57:56]   root    LP 259.5342, bound -160.8916, converged False, 15 iterations, 275 columns, 1739.5 s
+[2026-11-15 17:57:56]   root    LP 259.5342, bound -160.8916, converged False, 15 iterations, 275 columns, 1739.5 s
+[2026-11-15 17:57:57] FINISH  Moyen_N250_S2_0.25_Ete: TIME_LIMIT (None) | J = 259.53 | bound = 229.83 | gap = 11.45% | root bound -160.89 | total 0h30m00s
+[2026-11-15 17:57:57] STATUS  45/99 done | 28 optimal | 14 time limits (0/5 in Grand) | 3 errors | elapsed 24h47m41s
+[2026-11-15 17:57:57] LAUNCH  [46/99] Moyen_N250_S2_0.25_Hiver (Moyen, 62 loads)
+[2026-11-15 17:57:59]   prep    250->250 nodes, 1447 arcs, 2 sources, 62 loads
+[2026-11-15 17:58:59]   compact status 9, J 298.54, bound 288.40, 60.2 s
+[2026-11-15 17:59:00]   ub      298.5430 km (compact MILP start)
+[2026-11-15 18:27:59]   root    LP 298.5430, bound 69.8057, converged False, 16 iterations, 241 columns, 1739.5 s
+[2026-11-15 18:27:59]   root    LP 298.5430, bound 69.8057, converged False, 16 iterations, 241 columns, 1739.5 s
+[2026-11-15 18:28:00] FINISH  Moyen_N250_S2_0.25_Hiver: TIME_LIMIT (None) | J = 298.54 | bound = 288.40 | gap = 3.40% | root bound 69.81 | total 0h30m00s
+[2026-11-15 18:28:00] STATUS  46/99 done | 28 optimal | 15 time limits (0/5 in Grand) | 3 errors | elapsed 25h17m44s
+[2026-11-15 18:28:00] LAUNCH  [47/99] Moyen_N250_S4_0.25_Ete (Moyen, 62 loads)
+[2026-11-15 18:28:02]   prep    250->250 nodes, 1415 arcs, 4 sources, 62 loads
+[2026-11-15 18:29:03]   compact status 9, J 363.24, bound 345.54, 60.2 s
+[2026-11-15 18:29:03]   ub      363.2387 km (compact MILP start)
+[2026-11-15 18:58:12]   root    LP 359.8465, bound 344.6798, converged False, 35 iterations, 404 columns, 1748.7 s
+[2026-11-15 18:58:12]   root    LP 359.8465, bound 344.6798, converged False, 35 iterations, 404 columns, 1748.7 s
+[2026-11-15 18:58:12] FINISH  Moyen_N250_S4_0.25_Ete: TIME_LIMIT (None) | J = 363.24 | bound = 345.54 | gap = 4.87% | root bound 344.68 | total 0h30m10s
+[2026-11-15 18:58:12] STATUS  47/99 done | 28 optimal | 16 time limits (0/5 in Grand) | 3 errors | elapsed 25h47m56s
+[2026-11-15 18:58:12] LAUNCH  [48/99] Moyen_N250_S4_0.25_Hiver (Moyen, 62 loads)
+[2026-11-15 18:58:14]   prep    250->250 nodes, 1418 arcs, 4 sources, 62 loads
+[2026-11-15 18:59:15]   compact status 9, J 377.07, bound 364.28, 60.2 s
+[2026-11-15 18:59:15]   ub      377.0679 km (compact MILP start)
+[2026-11-15 19:28:14]   root    LP 370.8224, bound 335.8282, converged False, 25 iterations, 474 columns, 1739.5 s
+[2026-11-15 19:28:14]   root    LP 370.8224, bound 335.8282, converged False, 25 iterations, 474 columns, 1739.5 s
+[2026-11-15 19:28:15] FINISH  Moyen_N250_S4_0.25_Hiver: TIME_LIMIT (None) | J = 377.07 | bound = 364.28 | gap = 3.39% | root bound 335.83 | total 0h30m00s
+[2026-11-15 19:28:15] STATUS  48/99 done | 28 optimal | 17 time limits (0/5 in Grand) | 3 errors | elapsed 26h17m59s
+[2026-11-15 19:28:15] LAUNCH  [49/99] Moyen_N250_S6_0.25_Ete (Moyen, 62 loads)
+[2026-11-15 19:28:18]   prep    250->250 nodes, 1366 arcs, 6 sources, 62 loads
+[2026-11-15 19:29:18]   compact status 9, J 486.91, bound 460.20, 60.2 s
+[2026-11-15 19:29:18]   ub      486.9055 km (compact MILP start)
+[2026-11-15 19:47:59]   root    LP 475.0887, bound 475.0887, converged True, 62 iterations, 572 columns, 1120.5 s
+[2026-11-15 19:54:14]   enum    threshold 11.8168 km, 8111 new columns, complete False, 375.1 s
+[2026-11-15 19:54:14]   root    LP 475.0887, bound 475.0887, converged True, 62 iterations, 8683 columns, 1495.6 s
+[2026-11-15 19:59:21] FINISH  Moyen_N250_S6_0.25_Ete: TIME_LIMIT (None) | J = 486.91 | bound = 475.70 | gap = 2.30% | root bound 475.09 | total 0h31m03s
+[2026-11-15 19:59:21] STATUS  49/99 done | 28 optimal | 18 time limits (0/5 in Grand) | 3 errors | elapsed 26h49m05s
+[2026-11-15 19:59:21] LAUNCH  [50/99] Moyen_N250_S6_0.25_Hiver (Moyen, 62 loads)
+[2026-11-15 19:59:23]   prep    250->250 nodes, 1365 arcs, 6 sources, 62 loads
+[2026-11-15 20:00:23]   compact status 9, J 461.67, bound 447.90, 60.3 s
+[2026-11-15 20:00:24]   ub      461.6690 km (compact MILP start)
+[2026-11-15 20:08:20]   root    LP 457.1039, bound 457.1039, converged True, 42 iterations, 449 columns, 476.3 s
+[2026-11-15 20:21:02]   enum    threshold 4.5651 km, 26275 new columns, complete False, 762.0 s
+[2026-11-15 20:21:02]   root    LP 457.1039, bound 457.1039, converged True, 42 iterations, 26724 columns, 1238.3 s
+[2026-11-15 20:29:24] FINISH  Moyen_N250_S6_0.25_Hiver: TIME_LIMIT (None) | J = 461.67 | bound = 457.14 | gap = 0.98% | root bound 457.10 | total 0h30m00s
+[2026-11-15 20:29:24] STATUS  50/99 done | 28 optimal | 19 time limits (0/5 in Grand) | 3 errors | elapsed 27h19m08s
+[2026-11-15 20:29:24] LAUNCH  [51/99] Grand_N500_S3_0.15_Hiver (Grand, 75 loads)
+[2026-11-15 20:29:26]   prep    500->500 nodes, 2915 arcs, 3 sources, 75 loads
+[2026-11-15 20:30:26]   compact status 9, J 425.94, bound 387.11, 60.2 s
+[2026-11-15 20:30:28]   ub      425.9390 km (compact MILP start)
+[2026-11-15 20:59:28]   root    LP 425.9390, bound -968.6776, converged False, 16 iterations, 288 columns, 1739.6 s
+[2026-11-15 20:59:28]   root    LP 425.9390, bound -968.6776, converged False, 16 iterations, 288 columns, 1739.6 s
+[2026-11-15 20:59:29] FINISH  Grand_N500_S3_0.15_Hiver: TIME_LIMIT (None) | J = 425.94 | bound = 387.11 | gap = 9.12% | root bound -968.68 | total 0h30m02s
+[2026-11-15 20:59:29] STATUS  51/99 done | 28 optimal | 20 time limits (1/5 in Grand) | 3 errors | elapsed 27h49m12s
+[2026-11-15 20:59:29] LAUNCH  [52/99] Grand_N500_S6_0.15_Hiver (Grand, 75 loads)
+[2026-11-15 20:59:31]   prep    500->500 nodes, 2901 arcs, 6 sources, 75 loads
+[2026-11-15 21:00:31]   compact status 9, J 492.75, bound 462.67, 60.2 s
+[2026-11-15 21:00:33]   ub      492.7529 km (compact MILP start)
+[2026-11-15 22:27:17]   root    LP 492.7529, bound -46.7148, converged False, 14 iterations, 420 columns, 5204.1 s
+[2026-11-15 22:27:17]   root    LP 492.7529, bound -46.7148, converged False, 14 iterations, 420 columns, 5204.1 s
+[2026-11-15 22:27:19]   retry   Grand_N500_S6_0.15_Hiver: machine suspended
+[2026-11-15 22:27:49] LAUNCH  [52/99] Grand_N500_S6_0.15_Hiver (Grand, 75 loads), attempt 2
+[2026-11-15 22:27:52]   prep    500->500 nodes, 2901 arcs, 6 sources, 75 loads
+[2026-11-15 22:28:52]   compact status 9, J 492.75, bound 462.67, 60.3 s
+[2026-11-15 22:28:54]   ub      492.7529 km (compact MILP start)
+[2026-11-15 22:57:52]   root    LP 492.7529, bound -93.1877, converged False, 16 iterations, 414 columns, 1738.2 s
+[2026-11-15 22:57:52]   root    LP 492.7529, bound -93.1877, converged False, 16 iterations, 414 columns, 1738.2 s
+[2026-11-15 22:57:52] FINISH  Grand_N500_S6_0.15_Hiver: TIME_LIMIT (None) | J = 492.75 | bound = 462.67 | gap = 6.10% | root bound -93.19 | total 0h30m00s
+[2026-11-15 22:57:52] STATUS  52/99 done | 28 optimal | 21 time limits (2/5 in Grand) | 3 errors | elapsed 29h47m36s
+[2026-11-15 22:57:52] LAUNCH  [53/99] Grand_N500_S9_0.15_Hiver (Grand, 75 loads)
+[2026-11-15 22:57:55]   prep    500->500 nodes, 2775 arcs, 9 sources, 75 loads
+[2026-11-15 22:58:55]   compact status 9, J 596.19, bound 547.46, 60.2 s
+[2026-11-15 22:58:56]   ub      596.1879 km (compact MILP start)
+[2026-11-15 23:09:46]   ERROR   Grand_N500_S9_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-15 23:09:46]   retry   Grand_N500_S9_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-15 23:10:16]   licence unavailable, waiting for it: Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)
+[2026-11-16 02:29:14]   licence back after 3h18m58s
+[2026-11-16 02:29:14] LAUNCH  [53/99] Grand_N500_S9_0.15_Hiver (Grand, 75 loads), attempt 2
+[2026-11-16 02:29:18]   prep    500->500 nodes, 2775 arcs, 9 sources, 75 loads
+[2026-11-16 02:30:19]   compact status 9, J 596.19, bound 547.46, 60.5 s
+[2026-11-16 02:30:20]   ub      596.1879 km (compact MILP start)
+[2026-11-16 11:27:15]   root    LP 579.5074, bound 308.1179, converged False, 15 iterations, 494 columns, 32214.7 s
+[2026-11-16 11:27:15]   root    LP 579.5074, bound 308.1179, converged False, 15 iterations, 494 columns, 32214.7 s
+[2026-11-16 11:27:16]   ERROR   Grand_N500_S9_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-16 11:27:17]   retry   Grand_N500_S9_0.15_Hiver: GurobiError(10022, 'Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)')
+[2026-11-16 11:27:47] LAUNCH  [53/99] Grand_N500_S9_0.15_Hiver (Grand, 75 loads), attempt 3
+[2026-11-16 11:27:53]   prep    500->500 nodes, 2775 arcs, 9 sources, 75 loads
+[2026-11-16 11:28:53]   compact status 9, J 596.19, bound 547.46, 60.5 s
+[2026-11-16 11:28:55]   ub      596.1879 km (compact MILP start)
+[2026-11-16 11:57:52]   root    LP 591.6980, bound 261.2276, converged False, 16 iterations, 462 columns, 1737.8 s
+[2026-11-16 11:57:52]   root    LP 591.6980, bound 261.2276, converged False, 16 iterations, 462 columns, 1737.8 s
+[2026-11-16 11:57:52]   ub      591.6980 km (integer LP at node 1)
+[2026-11-16 11:57:53] FINISH  Grand_N500_S9_0.15_Hiver: TIME_LIMIT (None) | J = 591.70 | bound = 547.46 | gap = 7.48% | root bound 261.23 | total 0h30m00s
+[2026-11-16 11:57:53] STATUS  53/99 done | 28 optimal | 22 time limits (3/5 in Grand) | 3 errors | elapsed 42h47m37s
+[2026-11-16 11:57:54] LAUNCH  [54/99] Grand_N500_S3_0.15_Ete (Grand, 76 loads)
+[2026-11-16 11:58:00]   prep    500->500 nodes, 2923 arcs, 3 sources, 76 loads
+[2026-11-16 11:59:01]   compact status 9, J 405.05, bound 344.79, 60.5 s
+[2026-11-16 11:59:03]   ub      405.0475 km (compact MILP start)
+[2026-11-16 12:28:00]   root    LP 405.0475, bound -1013.6067, converged False, 15 iterations, 325 columns, 1737.7 s
+[2026-11-16 12:28:00]   root    LP 405.0475, bound -1013.6067, converged False, 15 iterations, 325 columns, 1737.7 s
+[2026-11-16 12:28:01] FINISH  Grand_N500_S3_0.15_Ete: TIME_LIMIT (None) | J = 405.05 | bound = 344.79 | gap = 14.88% | root bound -1013.61 | total 0h30m00s
+[2026-11-16 12:28:01] STATUS  54/99 done | 28 optimal | 23 time limits (4/5 in Grand) | 3 errors | elapsed 43h17m45s
+[2026-11-16 12:28:01] LAUNCH  [55/99] Grand_N500_S6_0.15_Ete (Grand, 76 loads)
+[2026-11-16 12:28:05]   prep    500->500 nodes, 2898 arcs, 6 sources, 76 loads
+[2026-11-16 12:29:06]   compact status 9, J 451.87, bound 413.89, 60.6 s
+[2026-11-16 12:29:08]   ub      451.8675 km (compact MILP start)
+[2026-11-16 12:58:05]   root    LP 451.8675, bound -99.7509, converged False, 16 iterations, 422 columns, 1737.4 s
+[2026-11-16 12:58:05]   root    LP 451.8675, bound -99.7509, converged False, 16 iterations, 422 columns, 1737.4 s
+[2026-11-16 12:58:07] FINISH  Grand_N500_S6_0.15_Ete: TIME_LIMIT (None) | J = 451.87 | bound = 413.89 | gap = 8.40% | root bound -99.75 | total 0h30m00s
+[2026-11-16 12:58:07] STATUS  55/99 done | 28 optimal | 24 time limits (5/5 in Grand) | 3 errors | elapsed 43h47m51s
+[2026-11-16 12:58:07] CAMPAIGN END after 43h47m51s: 55 instances.

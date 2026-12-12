@@ -1,0 +1,63 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:52:54 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N60_S1_0.20_Hiver_A4.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  5
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1317 rows, 630 columns and 4743 nonzeros (Min)
+Model fingerprint: 0x53882a6a
+Model has 210 linear objective coefficients
+Variable types: 420 continuous, 210 integer (210 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 5e+01]
+  Objective range  [6e+03, 1e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 796720
+
+Presolve removed 350 rows and 61 columns
+Presolve time: 0.02s
+Presolved: 967 rows, 569 columns, 3923 nonzeros
+Variable types: 374 continuous, 195 integer (195 binary)
+
+Root relaxation: objective 7.157152e+05, 372 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 715715.188    0   18 796720.000 715715.188  10.2%     -    0s
+     0     0 722190.019    0   61 796720.000 722190.019  9.35%     -    0s
+H    0     0                    767002.00000 722198.262  5.84%     -    0s
+     0     0 725945.549    0   26 767002.000 725945.549  5.35%     -    0s
+H    0     0                    736196.00000 725964.356  1.39%     -    0s
+     0     0 726643.128    0   32 736196.000 726643.128  1.30%     -    0s
+     0     0 733016.362    0   41 736196.000 733016.362  0.43%     -    0s
+     0     0 733016.362    0    6 736196.000 733016.362  0.43%     -    0s
+     0     0 infeasible    0      736196.000 736196.000  0.00%     -    0s
+
+Explored 1 nodes (780 simplex iterations) in 0.10 seconds (0.08 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 3: 736196 767002 796720 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 7.361960000000e+05, best bound 7.361960000000e+05, gap 0.0000%
+
+User-callback calls 972, time in user-callback 0.00 sec

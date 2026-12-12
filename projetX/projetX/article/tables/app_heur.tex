@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Constructive heuristics on the 182 instances not proved infeasible: complete networks per class, coverage on Very large, median excess length over the best known.}
+\label{tab:heur}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Heuristic & S & M & L & XL & Cov. XL (\%) & $J$ excess (\%) \\
+\midrule
+H0 merge tree & 43 & 16 & 5 & 0 & 82.8 & 19.5 \\
+random & 35 & 11 & 0 & 0 & 67.6 & 82.7 \\
+savings & 42 & 26 & 8 & 0 & 87.5 & 15.2 \\
+sweep & 49 & 39 & 12 & 0 & 90.6 & 18.5 \\
+ToMATo & 26 & 7 & 0 & 0 & 54.3 & 37.2 \\
+repaired Voronoi & 52 & 30 & 11 & 0 & 90.9 & 31.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}

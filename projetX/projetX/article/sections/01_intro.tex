@@ -1,0 +1,43 @@
+\section{Introduction}\label{sec:intro}
+
+Distribution system operators extend their medium-voltage networks to connect new consumers and, increasingly,
+renewable producers. Each extension is a choice among candidate lines: the chosen lines must form radial
+feeders that leave the HV/MV substations (\emph{sources}) and reach every prosumer, while the length and the
+power carried by each feeder stay below operating limits. The investment cost is, to first order, the total
+length of the lines built.
+
+Expansion planning models in the power-systems literature describe this choice with many operating details:
+load levels, losses, reliability, investment stages and distributed generation. They are solved either by
+mixed-integer linear programming (MILP), with dedicated radiality constraints~\cite{MunozDelgado2015}, or by
+metaheuristics such as genetic algorithms~\cite{Bagheri2015}. Both are demonstrated on test systems of 24 to
+138 nodes. At the scale of a real planning area, with several thousand candidate nodes
+after reduction and several hundred prosumers, the combinatorial core of the problem becomes the bottleneck:
+\emph{which} prosumers share a feeder, and \emph{along which} lines. A common practical shortcut assigns each
+prosumer to its nearest substation, through Voronoi-like service areas~\cite{Madhusoodhanan2027,Erwig2000},
+and plans each area separately. Its weakness is the border between areas, where a prosumer may be cheaper or
+only feasible to serve from the neighbouring substation.
+
+This paper follows the simplified deterministic model proposed by EDF R\&D for this purpose: the electrical
+behaviour is summarised by feeder budgets (length, net power) and the objective is the total line length.
+The resulting problem is a capacitated rooted Steiner forest. It generalises the Steiner tree problem, solved
+to optimality by branch-and-cut on directed cut formulations~\cite{KochMartin1998}, and capacitated tree
+design problems such as the capacitated minimum spanning tree, for which compact flow formulations are
+classical~\cite{Gouveia1995}.
+
+\paragraph*{Contributions}
+\begin{enumerate}
+\item A formal statement of the problem, aligned with the reference model, and a proof that deciding
+feasibility is strongly NP-complete (\cref{sec:problem}).
+\item A compact arc formulation without feeder index, in which two downstream flows carry the length and the
+power of each subtree. It describes exactly the feasible networks, removes the $n!$ feeder symmetry of the
+reference model and proves optimality on instances three times larger (\cref{sec:models}).
+\item A study of lower bounds showing that directed cuts are decisive only when the \emph{back} side of each
+minimum cut is added, and that Lagrangian bounds by node cannot help, as predicted by
+Geoffrion's theorem~\cite{Geoffrion1974} (\cref{sec:bounds}).
+\item A complete solution method that returns, for every instance of the benchmark, an infeasibility proof, an
+optimal network, a feasible network with a certified gap, or at least a partial network without any violation (\cref{sec:algorithm}), and a
+computational study on \NbInst public instances, including the effect of service-area decomposition, negative
+results and an a posteriori check of the power--distance budget (\cref{sec:experiments}).
+\end{enumerate}
+Code, instances and all raw results are available at
+\url{https://github.com/Blackbull11/Network_Expansion_Planning_EDF}.

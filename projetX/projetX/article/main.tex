@@ -1,0 +1,78 @@
+% Network Expansion Planning by Steiner Forests with Feeder Budgets
+% Build: python make_assets.py  (tables, figures, macros), then pdflatex/bibtex main.
+\IfFileExists{IEEEtran.cls}{%
+  \documentclass[conference,10pt]{IEEEtran}\def\usingieee{1}%
+}{% fallback when IEEEtran is not installed: same two-column geometry
+  \documentclass[10pt,twocolumn,letterpaper]{article}%
+  \usepackage[margin=0.7in,columnsep=0.24in]{geometry}%
+  \usepackage{times}%
+}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,multirow,xcolor,xspace,float}
+\xspaceaddexceptions{\%}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\usepackage[capitalise,nameinlink]{cleveref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% pseudo-code without extra packages
+\floatstyle{ruled}
+\newfloat{algorithm}{t}{loa}
+\floatstyle{plain}
+\floatname{algorithm}{Algorithm}
+\crefname{algorithm}{Algorithm}{Algorithms}
+\newcommand{\kw}[1]{\textbf{#1}}
+\newenvironment{algo}{\small\begin{tabbing}\hspace*{1.1em}\=\hspace*{1.1em}\=\hspace*{1.1em}\=\kill}{\end{tabbing}}
+
+\newcommand{\Vs}{V^{s}}
+\newcommand{\Vc}{V^{c}}
+\newcommand{\Vt}{V^{t}}
+\newcommand{\Pmax}{P_{\max}}
+\newcommand{\Lmax}{L^{\mathrm{tree}}_{\max}}
+\newcommand{\din}{\delta^{-}}
+\newcommand{\dout}{\delta^{+}}
+\newcommand{\PO}{\textup{(P0)}\xspace}
+\newcommand{\PC}{\textup{(P1)}\xspace}
+
+\input{macros.tex}
+
+\begin{document}
+
+\title{Network Expansion Planning by Steiner Forests\\with Feeder Budgets}
+
+\ifdefined\usingieee
+\author{%
+\IEEEauthorblockN{Andrea Signoretti, J.~Ilan Nengsu, Jean-C\^ome Rouvillois}
+\IEEEauthorblockA{\'Ecole Polytechnique, Palaiseau, France}
+\and
+\IEEEauthorblockN{Sandie Balaguer, C\'ecile Rottner}
+\IEEEauthorblockA{EDF R\&D, 7 bd Gaspard Monge\\91120 Palaiseau, France}}
+\else
+\author{Andrea Signoretti, J.~Ilan Nengsu, Jean-C\^ome Rouvillois\\\small \'Ecole Polytechnique, Palaiseau, France
+\and Sandie Balaguer, C\'ecile Rottner\\\small EDF R\&D, 7 bd Gaspard Monge, 91120 Palaiseau, France}
+\date{}
+\fi
+
+\maketitle
+
+\input{sections/00_abstract}
+\input{sections/01_intro}
+\input{sections/02_problem}
+\input{sections/03_models}
+\input{sections/04_bounds}
+\input{sections/05_algorithm}
+\input{sections/06_experiments}
+\input{sections/07_conclusion}
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{refs}
+
+\appendix
+\input{sections/08_appendix}
+
+\end{document}

@@ -1,0 +1,65 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:55:45 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N60_S3_0.25_Hiver_A0.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  1
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 927 rows, 399 columns and 2736 nonzeros (Min)
+Model fingerprint: 0x835f583b
+Model has 133 linear objective coefficients
+Variable types: 266 continuous, 133 integer (133 binary)
+Coefficient statistics:
+  Matrix range     [9e-01, 5e+01]
+  Objective range  [9e+03, 2e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 512 rows and 165 columns
+Presolve time: 0.02s
+Presolved: 415 rows, 234 columns, 1506 nonzeros
+Variable types: 137 continuous, 97 integer (97 binary)
+
+Root relaxation: objective 1.515624e+06, 236 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1515624.17    0   13          - 1515624.17      -     -    0s
+H    0     0                    1620629.0000 1515624.17  6.48%     -    0s
+H    0     0                    1567622.0000 1515624.17  3.32%     -    0s
+H    0     0                    1521394.0000 1515624.17  0.38%     -    0s
+     0     0     cutoff    0      1521394.00 1521394.00  0.00%     -    0s
+
+Cutting planes:
+  Implied bound: 4
+  MIR: 2
+  Flow cover: 13
+  Flow path: 1
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 1 nodes (240 simplex iterations) in 0.03 seconds (0.02 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 3: 1.52139e+06 1.56762e+06 1.62063e+06 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.521394000000e+06, best bound 1.521394000000e+06, gap 0.0000%
+
+User-callback calls 1290, time in user-callback 0.02 sec

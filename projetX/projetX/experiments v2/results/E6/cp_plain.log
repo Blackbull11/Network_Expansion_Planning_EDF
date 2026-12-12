@@ -1,0 +1,22 @@
+=== cp_plain: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'cuts': False, 'backloop': False}, workers=1, stop_after=None
+[13:57:37] start compact_plus Moyen_N150_S2_0.15_Ete
+[14:01:27] done  compact_plus Moyen_N150_S2_0.15_Ete: OPTIMAL J=164.307 LB=164.307 t=228.7s failures=0
+[14:01:27] start compact_plus Moyen_N150_S2_0.20_Ete
+[14:04:11] done  compact_plus Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=162.6s failures=0
+[14:04:12] start compact_plus Moyen_N150_S2_0.25_Ete
+[14:09:15] done  compact_plus Moyen_N150_S2_0.25_Ete: FEASIBLE J=191.144 LB=188.764 t=301.1s failures=1
+[14:09:15] start compact_plus Moyen_N200_S2_0.25_Hiver
+[14:14:18] done  compact_plus Moyen_N200_S2_0.25_Hiver: FEASIBLE J=236.833 LB=234.698 t=300.9s failures=2
+[14:14:18] start compact_plus Moyen_N250_S6_0.25_Hiver
+[14:19:21] done  compact_plus Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=448.061 t=301.0s failures=3
+[14:19:21] start compact_plus Grand_N500_S3_0.15_Hiver
+[14:24:23] done  compact_plus Grand_N500_S3_0.15_Hiver: FEASIBLE J=433.985 LB=392.389 t=301.0s failures=4
+[14:24:24] start compact_plus Grand_N600_S6_0.20_Ete
+[14:29:19] VEILLE détectée (141 s) : relance de ['Grand_N600_S6_0.20_Ete']
+[14:29:21] start compact_plus Grand_N600_S6_0.20_Ete
+[14:34:24] done  compact_plus Grand_N600_S6_0.20_Ete: FEASIBLE J=612.626 LB=569.863 t=300.7s failures=5
+[14:34:25] start compact_plus TrèsGrand_N2000_S12_0.15_Ete
+[14:36:07] VEILLE détectée (73 s) : relance de ['TrèsGrand_N2000_S12_0.15_Ete']
+[14:36:09] start compact_plus TrèsGrand_N2000_S12_0.15_Ete
+[14:41:11] done  compact_plus TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1196.459 t=300.7s failures=6
+=== fin

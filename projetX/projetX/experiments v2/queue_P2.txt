@@ -1,0 +1,6 @@
+E6_cp_plain compact_plus --exp E6 --names ../panel_small.txt --time-limit 300 --threads 3 --workers 1 --tag cp_plain --cfg '{"cuts": false, "backloop": false}'
+E6_cp_cuts compact_plus --exp E6 --names ../panel_small.txt --time-limit 300 --threads 3 --workers 1 --tag cp_cuts --cfg '{"cuts": true, "backloop": false}'
+E6_cp_start compact_plus --exp E6 --names ../panel_small.txt --time-limit 300 --threads 3 --workers 1 --tag cp_cuts_start --cfg '{"cuts": true, "backloop": false, "start": "best_init"}'
+E6_cp_bl compact_plus --exp E6 --names ../panel_small.txt --time-limit 300 --threads 3 --workers 1 --tag cp_cuts_start_bl --cfg '{"cuts": true, "backloop": true, "start": "best_init"}'
+E6_cp_round compact_plus --exp E6 --names ../panel_small.txt --time-limit 300 --threads 3 --workers 1 --tag cp_cuts_start_bl_round --cfg '{"cuts": true, "backloop": true, "start": "best_init", "rounding": true}'
+E8_bp bp --exp E8 --names ../panel_small.txt --time-limit 600 --threads 3 --workers 1 --tag bp

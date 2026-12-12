@@ -1,0 +1,18 @@
+=== start_voronoi: 8 instances, cfg={'time_limit': 120.0, 'threads': 3, 'init': 'voronoi'}, workers=1, stop_after=None
+[00:05:56] start compact_init Moyen_N150_S2_0.15_Ete
+[00:07:58] done  compact_init Moyen_N150_S2_0.15_Ete: FEASIBLE J=164.307 LB=150.253 t=120.1s failures=1
+[00:07:59] start compact_init Moyen_N150_S2_0.20_Ete
+[00:10:00] done  compact_init Moyen_N150_S2_0.20_Ete: FEASIBLE J=193.818 LB=185.535 t=120.1s failures=2
+[00:10:01] start compact_init Moyen_N150_S2_0.25_Ete
+[00:12:02] done  compact_init Moyen_N150_S2_0.25_Ete: FEASIBLE J=191.144 LB=181.689 t=120.1s failures=3
+[00:12:03] start compact_init Moyen_N200_S2_0.25_Hiver
+[00:14:05] done  compact_init Moyen_N200_S2_0.25_Hiver: FEASIBLE J=236.833 LB=228.997 t=120.1s failures=4
+[00:14:05] start compact_init Moyen_N250_S6_0.25_Hiver
+[00:16:07] done  compact_init Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=441.517 t=120.1s failures=5
+[00:16:07] start compact_init Grand_N500_S3_0.15_Hiver
+[00:18:09] done  compact_init Grand_N500_S3_0.15_Hiver: FEASIBLE J=435.81 LB=374.018 t=120.1s failures=6
+[00:18:09] start compact_init Grand_N600_S6_0.20_Ete
+[00:20:11] done  compact_init Grand_N600_S6_0.20_Ete: FEASIBLE J=631.003 LB=555.752 t=120.1s failures=7
+[00:20:12] start compact_init TrèsGrand_N2000_S12_0.15_Ete
+[00:22:14] done  compact_init TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1148.923 t=120.1s failures=8
+=== fin

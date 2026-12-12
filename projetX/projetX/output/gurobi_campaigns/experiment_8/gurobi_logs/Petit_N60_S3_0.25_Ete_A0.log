@@ -1,0 +1,57 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:57:04 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N60_S3_0.25_Ete_A0.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  1
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 930 rows, 399 columns and 2970 nonzeros (Min)
+Model fingerprint: 0x18a23d50
+Model has 133 linear objective coefficients
+Variable types: 266 continuous, 133 integer (133 binary)
+Coefficient statistics:
+  Matrix range     [9e-01, 5e+01]
+  Objective range  [9e+03, 1e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 559 rows and 218 columns
+Presolve time: 0.01s
+Presolved: 371 rows, 181 columns, 1220 nonzeros
+Variable types: 110 continuous, 71 integer (71 binary)
+Found heuristic solution: objective 2017629.0000
+Found heuristic solution: objective 1957172.0000
+Found heuristic solution: objective 1945043.0000
+Found heuristic solution: objective 1904250.0000
+
+Root relaxation: objective 1.368759e+06, 123 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    1368759.0000 1368759.00  0.00%     -    0s
+
+Explored 1 nodes (123 simplex iterations) in 0.02 seconds (0.01 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 5: 1.36876e+06 1.90425e+06 1.94504e+06 ... 2.01763e+06
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.368759000000e+06, best bound 1.368759000000e+06, gap 0.0000%
+
+User-callback calls 1263, time in user-callback 0.00 sec

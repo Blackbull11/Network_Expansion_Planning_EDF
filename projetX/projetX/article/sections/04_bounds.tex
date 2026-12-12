@@ -1,0 +1,47 @@
+\section{Bounds and certificates}\label{sec:bounds}
+
+\subsection{Infeasibility screening}\label{sec:screen}
+Since every relaxation of the problem that is infeasible proves the instance infeasible, we use a hierarchy of
+cheap relaxations (\cref{tab:screen}). Two of them suffice on the benchmark. The \emph{reach} test checks that
+every prosumer is within $\Lmax$ of some source along paths avoiding other sources. The \emph{aggregate power}
+test needs one observation: two feeders of a source have distinct heads, so a source of degree $\deg(s)$ has at
+most $\min(n_s,\deg(s))$ feeders, and
+\begin{equation}\label{eq:n1b}
+\Bigl|\sum_{v\in\Vc}D_v\Bigr|\le\sum_{s\in\Vs}\min\bigl(K_s,\ \min(n_s,\deg(s))\,\Pmax\bigr)
+\end{equation}
+is necessary. Together, the two tests prove \NbInf of the \NbInst instances infeasible in negligible time,
+including \NbInfNew of the \NbMain instances of the main set, all in winter, whose sources have degree 3 to 7.
+The linear relaxation of \PC refutes exactly the same instances, and exact tests restricted to one or two
+sources find no other infeasibility.
+
+\subsection{Valid inequalities}
+The linear relaxation of \PC alone is weak (\cref{tab:bounds}): it reaches 56\% of the optimum, because it
+spreads each prosumer over several fractional paths. We strengthen it at the root with:
+\begin{itemize}
+\item \emph{Directed cuts.} For $S\subseteq V\setminus\Vs$ containing a prosumer, $x(\din(S))\ge1$. They are
+separated exactly by a maximum flow from the sources to each prosumer $t$ with capacities $\bar x$. A violated
+minimum cut defines two sets: the largest sink side (\emph{front} cut) and the smallest sink side, closest to
+$t$ (\emph{back} cut). Adding both, as in Steiner tree solvers~\cite{KochMartin1998}, is decisive here.
+\item \emph{Residual length.} $g_a\ge(L_a+\nu(j))\,x_a$: the subtree beyond a transshipment node must still
+reach a prosumer.
+\item \emph{Rounded capacity} (winter, $D\ge0$). $x(\din(S))\ge\lceil D(S)/\Pmax\rceil$, each feeder carrying
+at most $\Pmax$; candidate sets are clusters of prosumers merged by increasing distance (the merge tree of the
+0-dimensional persistence of the prosumers).
+\end{itemize}
+
+\subsection{Reduced-cost fixing}
+Let $z_{\mathrm{LP}}$ be the value of the root relaxation, $d_a$ the reduced cost of $x_a$ and $\bar J$ the
+length of the best known network. By LP duality every feasible $x$ satisfies $L^\top x\ge z_{\mathrm{LP}}+d_a x_a$,
+so an arc with $z_{\mathrm{LP}}+d_a>\bar J$ belongs to no better network and is removed. The bound is recomputed
+from the dual multipliers rather than read from the solver, so that it does not rest on its numerical
+tolerances.
+
+\subsection{Lagrangian and column generation bounds}
+Dualising the length and power conservations \eqref{c:len}--\eqref{c:pow} and the source constraints leaves
+``each node chooses at most one entering arc'', a problem with the integrality property: by Geoffrion's
+theorem~\cite{Geoffrion1974} its best bound is at most the LP bound of \PC, and we observed it below on all
+instances. Dualising instead the prosumer covering, transshipment and source constraints leaves, for each
+source, the choice of at most $n_s$ feasible feeders. This problem lacks the integrality property, and the
+corresponding Dantzig--Wolfe master over feeder columns has a much stronger relaxation, since it only mixes
+feeders that each respect the budgets. Its pricing problem, a prize-collecting Steiner tree with a length budget
+and a power window around a source, is however the bottleneck (\cref{sec:ablation}).

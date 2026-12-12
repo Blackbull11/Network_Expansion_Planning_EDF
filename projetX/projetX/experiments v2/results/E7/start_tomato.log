@@ -1,0 +1,22 @@
+=== start_tomato: 8 instances, cfg={'time_limit': 120.0, 'threads': 3, 'init': 'tomato'}, workers=1, stop_after=None
+[00:38:56] start compact_init Moyen_N150_S2_0.15_Ete
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:40:00] sur batterie (29 %) : aucun nouveau lancement
+[00:40:58] done  compact_init Moyen_N150_S2_0.15_Ete: FEASIBLE J=164.307 LB=152.177 t=120.0s failures=1
+[00:55:00] sur batterie (24 %) : aucun nouveau lancement
+[01:05:00] sur batterie (22 %) : aucun nouveau lancement
+[01:11:42] start compact_init Moyen_N150_S2_0.20_Ete
+[01:13:43] done  compact_init Moyen_N150_S2_0.20_Ete: FEASIBLE J=193.818 LB=186.745 t=120.0s failures=2
+[01:13:44] start compact_init Moyen_N150_S2_0.25_Ete
+[01:15:46] done  compact_init Moyen_N150_S2_0.25_Ete: FEASIBLE J=191.144 LB=183.797 t=120.4s failures=3
+[01:15:46] start compact_init Moyen_N200_S2_0.25_Hiver
+[01:17:48] done  compact_init Moyen_N200_S2_0.25_Hiver: FEASIBLE J=237.388 LB=229.122 t=120.0s failures=4
+[01:17:48] start compact_init Moyen_N250_S6_0.25_Hiver
+[01:19:50] done  compact_init Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=443.787 t=120.1s failures=5
+[01:19:50] start compact_init Grand_N500_S3_0.15_Hiver
+[01:21:52] done  compact_init Grand_N500_S3_0.15_Hiver: FEASIBLE J=456.11 LB=374.009 t=120.1s failures=6
+[01:21:53] start compact_init Grand_N600_S6_0.20_Ete
+[01:23:55] done  compact_init Grand_N600_S6_0.20_Ete: NO_SOLUTION J=None LB=555.698 t=120.1s failures=7
+[01:23:55] start compact_init TrèsGrand_N2000_S12_0.15_Ete
+[01:25:57] done  compact_init TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1148.081 t=120.1s failures=8
+=== fin

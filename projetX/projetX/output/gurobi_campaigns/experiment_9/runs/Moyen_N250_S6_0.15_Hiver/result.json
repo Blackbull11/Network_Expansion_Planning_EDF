@@ -1,0 +1,57 @@
+{
+ "instance": "Moyen_N250_S6_0.15_Hiver",
+ "block": "Moyen",
+ "n_loads": 38,
+ "n_nodes": 250,
+ "n_edges": 732,
+ "status": "OPTIMAL",
+ "proof": "compact start",
+ "J": 287.95649999999995,
+ "LB": 287.95649999999995,
+ "gap": 0.0,
+ "feasible": true,
+ "compact_J": 287.9565,
+ "compact_LB": 287.9564999999998,
+ "compact_status": 2,
+ "time_compact": 27.476437091827393,
+ "root_lp": 287.9565,
+ "root_lb": 105.76565199999993,
+ "root_converged": false,
+ "time_root": 120.07518744468689,
+ "root_columns": 227,
+ "enum_threshold": null,
+ "enum_columns": null,
+ "enum_complete": null,
+ "time_enum": null,
+ "nodes": 1,
+ "iterations": 4,
+ "pricings": 30,
+ "pricings_not_proven": 6,
+ "time_pricing": 120.00239753723145,
+ "columns": 227,
+ "max_lb_seen": 105.76565199999993,
+ "time_total": 148.49071264266968,
+ "error": null,
+ "trace": [
+  [
+   2.15,
+   287.9565,
+   -2477.7866518435185
+  ],
+  [
+   27.79,
+   287.9565,
+   -135.5803
+  ],
+  [
+   85.95,
+   287.9565,
+   -30.131020000000078
+  ],
+  [
+   120.07,
+   287.9565,
+   105.76565199999993
+  ]
+ ]
+}

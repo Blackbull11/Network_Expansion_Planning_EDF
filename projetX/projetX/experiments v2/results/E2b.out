@@ -1,0 +1,8 @@
+=== feasibility_b: 216 instances, cfg={'time_limit': 3000.0, 'threads': 3}, workers=3, stop_after=None
+[22:53:45] start feasibility_b Grand_N600_S3_0.15_Hiver
+[22:53:45] start feasibility_b Grand_N600_S6_0.15_Ete
+[22:53:45] start feasibility_b Grand_N600_S6_0.15_Hiver
+[22:53:47] done  feasibility_b Grand_N600_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[22:53:47] done  feasibility_b Grand_N600_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[22:53:47] done  feasibility_b Grand_N600_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+=== fin

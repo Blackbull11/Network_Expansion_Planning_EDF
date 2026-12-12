@@ -1,0 +1,210 @@
+=== bounds: 104 instances, cfg={'time_limit': 1200.0, 'threads': 2, 'cut_time': 120, 'lr1_time': 30}, workers=1, stop_after=None
+[23:27:21] start bounds Petit_N60_S1_0.15_Ete
+[23:27:24] done  bounds Petit_N60_S1_0.15_Ete: BOUND J=None LB=None t=1.2s failures=1
+[23:27:24] start bounds Petit_N60_S2_0.15_Ete
+[23:27:26] done  bounds Petit_N60_S2_0.15_Ete: BOUND J=None LB=None t=0.9s failures=2
+[23:27:27] start bounds Petit_N60_S3_0.15_Ete
+[23:27:29] done  bounds Petit_N60_S3_0.15_Ete: BOUND J=None LB=None t=0.9s failures=3
+[23:27:30] start bounds Petit_N60_S1_0.15_Hiver
+[23:27:32] done  bounds Petit_N60_S1_0.15_Hiver: BOUND J=None LB=None t=0.8s failures=4
+[23:27:32] start bounds Petit_N60_S2_0.15_Hiver
+[23:27:35] done  bounds Petit_N60_S2_0.15_Hiver: BOUND J=None LB=None t=1.1s failures=5
+[23:27:35] start bounds Petit_N60_S3_0.15_Hiver
+[23:27:38] done  bounds Petit_N60_S3_0.15_Hiver: BOUND J=None LB=None t=1.1s failures=6
+[23:27:38] start bounds Petit_N75_S1_0.15_Hiver
+[23:27:41] done  bounds Petit_N75_S1_0.15_Hiver: BOUND J=None LB=None t=1.1s failures=7
+[23:27:41] start bounds Petit_N75_S2_0.15_Hiver
+[23:27:44] done  bounds Petit_N75_S2_0.15_Hiver: BOUND J=None LB=None t=1.2s failures=8
+[23:27:44] start bounds Petit_N75_S3_0.15_Hiver
+[23:27:47] done  bounds Petit_N75_S3_0.15_Hiver: BOUND J=None LB=None t=1.2s failures=9
+[23:27:47] start bounds Petit_N60_S1_0.20_Ete
+[23:27:49] done  bounds Petit_N60_S1_0.20_Ete: BOUND J=None LB=None t=0.8s failures=10
+[23:27:50] start bounds Petit_N60_S1_0.20_Hiver
+[23:27:52] done  bounds Petit_N60_S1_0.20_Hiver: BOUND J=None LB=None t=0.9s failures=11
+[23:27:52] start bounds Petit_N60_S2_0.20_Ete
+[23:27:54] done  bounds Petit_N60_S2_0.20_Ete: BOUND J=None LB=None t=0.9s failures=12
+[23:27:55] start bounds Petit_N60_S2_0.20_Hiver
+[23:27:57] done  bounds Petit_N60_S2_0.20_Hiver: BOUND J=None LB=None t=1.0s failures=13
+[23:27:57] start bounds Petit_N60_S3_0.20_Ete
+[23:28:00] done  bounds Petit_N60_S3_0.20_Ete: BOUND J=None LB=None t=1.2s failures=14
+[23:28:00] start bounds Petit_N60_S3_0.20_Hiver
+[23:28:03] done  bounds Petit_N60_S3_0.20_Hiver: BOUND J=None LB=None t=1.3s failures=15
+[23:28:03] start bounds Petit_N75_S1_0.15_Ete
+[23:28:06] done  bounds Petit_N75_S1_0.15_Ete: BOUND J=None LB=None t=1.4s failures=16
+[23:28:06] start bounds Petit_N75_S2_0.15_Ete
+[23:28:09] done  bounds Petit_N75_S2_0.15_Ete: BOUND J=None LB=None t=1.2s failures=17
+[23:28:09] start bounds Petit_N75_S3_0.15_Ete
+[23:28:12] done  bounds Petit_N75_S3_0.15_Ete: BOUND J=None LB=None t=1.5s failures=18
+[23:28:13] start bounds Petit_N90_S1_0.15_Ete
+[23:28:16] done  bounds Petit_N90_S1_0.15_Ete: BOUND J=None LB=None t=1.6s failures=19
+[23:28:16] start bounds Petit_N90_S1_0.15_Hiver
+[23:28:20] done  bounds Petit_N90_S1_0.15_Hiver: BOUND J=None LB=None t=2.3s failures=20
+[23:28:21] start bounds Petit_N90_S2_0.15_Ete
+[23:28:26] done  bounds Petit_N90_S2_0.15_Ete: BOUND J=None LB=None t=3.4s failures=21
+[23:28:26] start bounds Petit_N90_S2_0.15_Hiver
+[23:28:29] done  bounds Petit_N90_S2_0.15_Hiver: BOUND J=None LB=None t=1.4s failures=22
+[23:28:30] start bounds Petit_N90_S3_0.15_Ete
+[23:28:33] done  bounds Petit_N90_S3_0.15_Ete: BOUND J=None LB=None t=1.7s failures=23
+[23:28:33] start bounds Petit_N90_S3_0.15_Hiver
+[23:28:36] done  bounds Petit_N90_S3_0.15_Hiver: BOUND J=None LB=None t=1.7s failures=24
+[23:28:37] start bounds Petit_N60_S1_0.25_Hiver
+[23:28:39] done  bounds Petit_N60_S1_0.25_Hiver: BOUND J=None LB=None t=0.9s failures=25
+[23:28:39] start bounds Petit_N60_S2_0.25_Hiver
+[23:28:42] done  bounds Petit_N60_S2_0.25_Hiver: BOUND J=None LB=None t=1.1s failures=26
+[23:28:43] start bounds Petit_N60_S3_0.25_Hiver
+[23:28:45] done  bounds Petit_N60_S3_0.25_Hiver: BOUND J=None LB=None t=1.0s failures=27
+[23:28:45] start bounds Petit_N75_S1_0.20_Hiver
+[23:28:48] done  bounds Petit_N75_S1_0.20_Hiver: BOUND J=None LB=None t=1.4s failures=28
+[23:28:49] start bounds Petit_N75_S2_0.20_Hiver
+[23:28:51] done  bounds Petit_N75_S2_0.20_Hiver: BOUND J=None LB=None t=1.5s failures=29
+[23:28:52] start bounds Petit_N75_S3_0.20_Hiver
+[23:28:55] done  bounds Petit_N75_S3_0.20_Hiver: BOUND J=None LB=None t=1.9s failures=30
+[23:28:55] start bounds Petit_N60_S1_0.25_Ete
+[23:28:57] done  bounds Petit_N60_S1_0.25_Ete: BOUND J=None LB=None t=0.8s failures=31
+[23:28:58] start bounds Petit_N60_S2_0.25_Ete
+[23:29:00] done  bounds Petit_N60_S2_0.25_Ete: BOUND J=None LB=None t=1.0s failures=32
+[23:29:00] start bounds Petit_N60_S3_0.25_Ete
+[23:29:03] done  bounds Petit_N60_S3_0.25_Ete: BOUND J=None LB=None t=1.1s failures=33
+[23:29:03] start bounds Petit_N75_S1_0.20_Ete
+[23:29:06] done  bounds Petit_N75_S1_0.20_Ete: BOUND J=None LB=None t=1.1s failures=34
+[23:29:06] start bounds Petit_N75_S2_0.20_Ete
+[23:29:09] done  bounds Petit_N75_S2_0.20_Ete: BOUND J=None LB=None t=1.3s failures=35
+[23:29:09] start bounds Petit_N75_S3_0.20_Ete
+[23:29:12] done  bounds Petit_N75_S3_0.20_Ete: BOUND J=None LB=None t=1.5s failures=36
+[23:29:13] start bounds Petit_N75_S1_0.25_Ete
+[23:29:15] done  bounds Petit_N75_S1_0.25_Ete: BOUND J=None LB=None t=1.2s failures=37
+[23:29:16] start bounds Petit_N75_S2_0.25_Ete
+[23:29:19] done  bounds Petit_N75_S2_0.25_Ete: BOUND J=None LB=None t=1.7s failures=38
+[23:29:20] start bounds Petit_N75_S3_0.25_Ete
+[23:29:22] done  bounds Petit_N75_S3_0.25_Ete: BOUND J=None LB=None t=1.3s failures=39
+[23:29:23] start bounds Petit_N90_S1_0.20_Ete
+[23:29:26] done  bounds Petit_N90_S1_0.20_Ete: BOUND J=None LB=None t=1.3s failures=40
+[23:29:26] start bounds Petit_N90_S1_0.20_Hiver
+[23:29:29] done  bounds Petit_N90_S1_0.20_Hiver: BOUND J=None LB=None t=1.5s failures=41
+[23:29:30] start bounds Petit_N90_S2_0.20_Ete
+[23:29:33] done  bounds Petit_N90_S2_0.20_Ete: BOUND J=None LB=None t=1.7s failures=42
+[23:29:33] start bounds Petit_N90_S2_0.20_Hiver
+[23:29:36] done  bounds Petit_N90_S2_0.20_Hiver: BOUND J=None LB=None t=1.9s failures=43
+[23:29:37] start bounds Petit_N90_S3_0.20_Ete
+[23:29:40] done  bounds Petit_N90_S3_0.20_Ete: BOUND J=None LB=None t=1.9s failures=44
+[23:29:41] start bounds Petit_N90_S3_0.20_Hiver
+[23:29:44] done  bounds Petit_N90_S3_0.20_Hiver: BOUND J=None LB=None t=2.0s failures=45
+[23:29:44] start bounds Petit_N75_S1_0.25_Hiver
+[23:29:47] done  bounds Petit_N75_S1_0.25_Hiver: BOUND J=None LB=None t=1.4s failures=46
+[23:29:48] start bounds Petit_N75_S2_0.25_Hiver
+[23:29:50] done  bounds Petit_N75_S2_0.25_Hiver: BOUND J=None LB=None t=1.2s failures=47
+[23:29:51] start bounds Petit_N75_S3_0.25_Hiver
+[23:29:54] done  bounds Petit_N75_S3_0.25_Hiver: BOUND J=None LB=None t=2.2s failures=48
+[23:29:55] start bounds Petit_N90_S1_0.25_Ete
+[23:29:58] done  bounds Petit_N90_S1_0.25_Ete: BOUND J=None LB=None t=1.7s failures=49
+[23:29:58] start bounds Petit_N90_S1_0.25_Hiver
+[23:30:03] done  bounds Petit_N90_S1_0.25_Hiver: BOUND J=None LB=None t=3.0s failures=50
+[23:30:04] start bounds Petit_N90_S2_0.25_Ete
+[23:30:07] done  bounds Petit_N90_S2_0.25_Ete: BOUND J=None LB=None t=1.5s failures=51
+[23:30:07] start bounds Petit_N90_S2_0.25_Hiver
+[23:30:11] done  bounds Petit_N90_S2_0.25_Hiver: BOUND J=None LB=None t=1.9s failures=52
+[23:30:11] start bounds Petit_N90_S3_0.25_Ete
+[23:30:15] done  bounds Petit_N90_S3_0.25_Ete: BOUND J=None LB=None t=2.1s failures=53
+[23:30:15] start bounds Petit_N90_S3_0.25_Hiver
+[23:30:20] done  bounds Petit_N90_S3_0.25_Hiver: BOUND J=None LB=None t=3.5s failures=54
+[23:30:21] start bounds Moyen_N150_S2_0.15_Ete
+[23:30:31] done  bounds Moyen_N150_S2_0.15_Ete: BOUND J=None LB=None t=9.1s failures=55
+[23:30:32] start bounds Moyen_N150_S2_0.15_Hiver
+[23:30:42] done  bounds Moyen_N150_S2_0.15_Hiver: BOUND J=None LB=None t=8.8s failures=56
+[23:30:42] start bounds Moyen_N150_S4_0.15_Ete
+[23:30:50] done  bounds Moyen_N150_S4_0.15_Ete: BOUND J=None LB=None t=6.4s failures=57
+[23:30:50] start bounds Moyen_N150_S4_0.15_Hiver
+[23:30:58] done  bounds Moyen_N150_S4_0.15_Hiver: BOUND J=None LB=None t=6.1s failures=58
+[23:30:58] start bounds Moyen_N150_S6_0.15_Ete
+[23:31:05] done  bounds Moyen_N150_S6_0.15_Ete: BOUND J=None LB=None t=5.6s failures=59
+[23:31:06] start bounds Moyen_N150_S6_0.15_Hiver
+[23:31:15] done  bounds Moyen_N150_S6_0.15_Hiver: BOUND J=None LB=None t=7.7s failures=60
+[23:31:15] start bounds Moyen_N150_S2_0.20_Ete
+[23:31:27] done  bounds Moyen_N150_S2_0.20_Ete: BOUND J=None LB=None t=9.9s failures=61
+[23:31:27] start bounds Moyen_N150_S2_0.20_Hiver
+[23:31:38] done  bounds Moyen_N150_S2_0.20_Hiver: BOUND J=None LB=None t=9.7s failures=62
+[23:31:39] start bounds Moyen_N150_S4_0.20_Ete
+[23:31:50] done  bounds Moyen_N150_S4_0.20_Ete: BOUND J=None LB=None t=9.1s failures=63
+[23:31:50] start bounds Moyen_N150_S4_0.20_Hiver
+[23:32:01] done  bounds Moyen_N150_S4_0.20_Hiver: BOUND J=None LB=None t=8.9s failures=64
+[23:32:01] start bounds Moyen_N150_S6_0.20_Ete
+[23:32:12] done  bounds Moyen_N150_S6_0.20_Ete: BOUND J=None LB=None t=9.2s failures=65
+[23:32:12] start bounds Moyen_N150_S6_0.20_Hiver
+[23:32:25] done  bounds Moyen_N150_S6_0.20_Hiver: BOUND J=None LB=None t=11.0s failures=66
+[23:32:25] start bounds Moyen_N200_S2_0.15_Ete
+[23:32:40] done  bounds Moyen_N200_S2_0.15_Ete: BOUND J=None LB=None t=13.8s failures=67
+[23:32:41] start bounds Moyen_N200_S2_0.15_Hiver
+[23:33:03] done  bounds Moyen_N200_S2_0.15_Hiver: BOUND J=None LB=None t=21.3s failures=68
+[23:33:04] start bounds Moyen_N200_S6_0.15_Ete
+[23:33:15] done  bounds Moyen_N200_S6_0.15_Ete: BOUND J=None LB=None t=9.8s failures=69
+[23:33:15] start bounds Moyen_N200_S6_0.15_Hiver
+[23:33:35] done  bounds Moyen_N200_S6_0.15_Hiver: BOUND J=None LB=None t=18.3s failures=70
+[23:33:36] start bounds Moyen_N150_S2_0.25_Ete
+[23:33:48] done  bounds Moyen_N150_S2_0.25_Ete: BOUND J=None LB=None t=10.8s failures=71
+[23:33:49] start bounds Moyen_N150_S2_0.25_Hiver
+[23:34:03] done  bounds Moyen_N150_S2_0.25_Hiver: BOUND J=None LB=None t=12.4s failures=72
+[23:34:03] start bounds Moyen_N150_S4_0.25_Ete
+[23:34:18] done  bounds Moyen_N150_S4_0.25_Ete: BOUND J=None LB=None t=13.0s failures=73
+[23:34:18] start bounds Moyen_N150_S4_0.25_Hiver
+[23:34:33] done  bounds Moyen_N150_S4_0.25_Hiver: BOUND J=None LB=None t=12.8s failures=74
+[23:34:33] start bounds Moyen_N150_S6_0.25_Ete
+[23:34:44] done  bounds Moyen_N150_S6_0.25_Ete: BOUND J=None LB=None t=9.3s failures=75
+[23:34:44] start bounds Moyen_N250_S2_0.15_Ete
+[23:35:04] done  bounds Moyen_N250_S2_0.15_Ete: BOUND J=None LB=None t=18.4s failures=76
+[23:35:05] start bounds Moyen_N250_S2_0.15_Hiver
+[23:35:22] done  bounds Moyen_N250_S2_0.15_Hiver: BOUND J=None LB=None t=16.4s failures=77
+[23:35:23] start bounds Moyen_N250_S4_0.15_Ete
+[23:35:45] done  bounds Moyen_N250_S4_0.15_Ete: BOUND J=None LB=None t=20.7s failures=78
+[23:35:45] start bounds Moyen_N250_S4_0.15_Hiver
+[23:36:15] done  bounds Moyen_N250_S4_0.15_Hiver: BOUND J=None LB=None t=27.9s failures=79
+[23:36:16] start bounds Moyen_N250_S6_0.15_Ete
+[23:36:37] done  bounds Moyen_N250_S6_0.15_Ete: BOUND J=None LB=None t=20.5s failures=80
+[23:36:38] start bounds Moyen_N250_S6_0.15_Hiver
+[23:36:59] done  bounds Moyen_N250_S6_0.15_Hiver: BOUND J=None LB=None t=20.4s failures=81
+[23:37:00] start bounds Moyen_N200_S2_0.20_Ete
+[23:37:15] done  bounds Moyen_N200_S2_0.20_Ete: BOUND J=None LB=None t=14.1s failures=82
+[23:37:16] start bounds Moyen_N200_S2_0.20_Hiver
+[23:37:31] done  bounds Moyen_N200_S2_0.20_Hiver: BOUND J=None LB=None t=13.8s failures=83
+[23:37:31] start bounds Moyen_N200_S4_0.20_Ete
+[23:37:43] done  bounds Moyen_N200_S4_0.20_Ete: BOUND J=None LB=None t=11.1s failures=84
+[23:37:44] start bounds Moyen_N200_S4_0.20_Hiver
+[23:37:58] done  bounds Moyen_N200_S4_0.20_Hiver: BOUND J=None LB=None t=12.9s failures=85
+[23:37:59] start bounds Moyen_N200_S6_0.20_Ete
+[23:38:15] done  bounds Moyen_N200_S6_0.20_Ete: BOUND J=None LB=None t=14.8s failures=86
+[23:38:15] start bounds Moyen_N200_S6_0.20_Hiver
+[23:38:31] done  bounds Moyen_N200_S6_0.20_Hiver: BOUND J=None LB=None t=14.2s failures=87
+[23:38:31] start bounds Moyen_N200_S2_0.25_Ete
+[23:38:49] done  bounds Moyen_N200_S2_0.25_Ete: BOUND J=None LB=None t=16.2s failures=88
+[23:38:49] start bounds Moyen_N200_S2_0.25_Hiver
+[23:39:08] done  bounds Moyen_N200_S2_0.25_Hiver: BOUND J=None LB=None t=17.8s failures=89
+[23:39:09] start bounds Moyen_N200_S4_0.25_Ete
+[23:39:25] done  bounds Moyen_N200_S4_0.25_Ete: BOUND J=None LB=None t=14.5s failures=90
+[23:39:25] start bounds Moyen_N200_S6_0.25_Ete
+[23:39:44] done  bounds Moyen_N200_S6_0.25_Ete: BOUND J=None LB=None t=17.3s failures=91
+[23:39:44] start bounds Moyen_N200_S6_0.25_Hiver
+[23:40:05] done  bounds Moyen_N200_S6_0.25_Hiver: BOUND J=None LB=None t=19.4s failures=92
+[23:40:06] start bounds Moyen_N250_S2_0.20_Ete
+[23:40:31] done  bounds Moyen_N250_S2_0.20_Ete: BOUND J=None LB=None t=23.9s failures=93
+[23:40:32] start bounds Moyen_N250_S2_0.20_Hiver
+[23:40:55] done  bounds Moyen_N250_S2_0.20_Hiver: BOUND J=None LB=None t=22.3s failures=94
+[23:40:56] start bounds Moyen_N250_S4_0.20_Ete
+[23:41:14] done  bounds Moyen_N250_S4_0.20_Ete: BOUND J=None LB=None t=16.8s failures=95
+[23:41:14] start bounds Moyen_N250_S4_0.20_Hiver
+[23:41:38] done  bounds Moyen_N250_S4_0.20_Hiver: BOUND J=None LB=None t=22.3s failures=96
+[23:41:39] start bounds Moyen_N250_S6_0.20_Ete
+[23:41:58] done  bounds Moyen_N250_S6_0.20_Ete: BOUND J=None LB=None t=18.4s failures=97
+[23:41:59] start bounds Moyen_N250_S6_0.20_Hiver
+[23:42:20] done  bounds Moyen_N250_S6_0.20_Hiver: BOUND J=None LB=None t=19.9s failures=98
+[23:42:21] start bounds Moyen_N250_S2_0.25_Ete
+[23:42:40] done  bounds Moyen_N250_S2_0.25_Ete: BOUND J=None LB=None t=18.6s failures=99
+[23:42:41] start bounds Moyen_N250_S2_0.25_Hiver
+[23:43:08] done  bounds Moyen_N250_S2_0.25_Hiver: BOUND J=None LB=None t=25.6s failures=100
+[23:43:09] start bounds Moyen_N250_S4_0.25_Ete
+[23:43:29] done  bounds Moyen_N250_S4_0.25_Ete: BOUND J=None LB=None t=18.4s failures=101
+[23:43:29] start bounds Moyen_N250_S4_0.25_Hiver
+[23:43:53] done  bounds Moyen_N250_S4_0.25_Hiver: BOUND J=None LB=None t=22.5s failures=102
+[23:43:53] start bounds Moyen_N250_S6_0.25_Ete
+[23:44:15] done  bounds Moyen_N250_S6_0.25_Ete: BOUND J=None LB=None t=20.8s failures=103
+[23:44:16] start bounds Moyen_N250_S6_0.25_Hiver
+[23:44:41] done  bounds Moyen_N250_S6_0.25_Hiver: BOUND J=None LB=None t=23.7s failures=104
+=== fin

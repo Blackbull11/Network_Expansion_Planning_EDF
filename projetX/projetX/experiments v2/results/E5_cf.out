@@ -1,0 +1,18 @@
+=== dec_compact_final: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'model': 'compact', 'final': True}, workers=1, stop_after=None
+[16:08:15] start decomp Moyen_N150_S2_0.15_Ete
+[16:13:16] done  decomp Moyen_N150_S2_0.15_Ete: FEASIBLE J=164.307 LB=152.509 t=300.0s failures=1
+[16:13:17] start decomp Moyen_N150_S2_0.20_Ete
+[16:17:24] done  decomp Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=246.0s failures=1
+[16:17:24] start decomp Moyen_N150_S2_0.25_Ete
+[16:22:26] done  decomp Moyen_N150_S2_0.25_Ete: FEASIBLE J=191.144 LB=184.25 t=300.2s failures=2
+[16:22:27] start decomp Moyen_N200_S2_0.25_Hiver
+[16:27:29] done  decomp Moyen_N200_S2_0.25_Hiver: FEASIBLE J=236.833 LB=230.495 t=300.1s failures=3
+[16:27:29] start decomp Moyen_N250_S6_0.25_Hiver
+[16:32:31] done  decomp Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=447.294 t=300.1s failures=4
+[16:32:31] start decomp Grand_N500_S3_0.15_Hiver
+[16:37:33] done  decomp Grand_N500_S3_0.15_Hiver: FEASIBLE J=430.266 LB=387.438 t=300.1s failures=5
+[16:37:34] start decomp Grand_N600_S6_0.20_Ete
+[16:42:35] done  decomp Grand_N600_S6_0.20_Ete: FEASIBLE J=618.875 LB=563.182 t=300.1s failures=6
+[16:42:36] start decomp TrèsGrand_N2000_S12_0.15_Ete
+[16:47:37] done  decomp TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1141.222 t=300.1s failures=7
+=== fin

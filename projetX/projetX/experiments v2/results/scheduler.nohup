@@ -1,0 +1,75 @@
+[23:59:21] ordonnanceur : 27 campagnes en attente, capacité 16 cœurs
+[23:59:21] externes ['E3_naive', 'E3_naive_ws', 'E3_compact', 'E3_compact_ws', 'E8_bnb', 'L2'] ; en cours [] ; en attente 27
+[00:02:21] externes ['E3_naive', 'E3_naive_ws', 'E3_compact', 'E3_compact_ws', 'L2'] ; en cours [] ; en attente 27
+[13:21:35] lance E9_PM (5 cœurs) ; occupés 16/16
+[13:21:35] externes ['E3_naive_ws', 'E3_compact', 'E3_compact_ws', 'L2'] ; en cours ['E9_PM'] ; en attente 26
+[13:57:36] lance E9_GT (5 cœurs) ; occupés 12/16
+[13:57:36] lance E6_cp_plain (3 cœurs) ; occupés 15/16
+[13:57:36] externes ['L2'] ; en cours ['E9_PM', 'E9_GT', 'E6_cp_plain'] ; en attente 24
+[14:41:40] fin E6_cp_plain (code 0)
+[14:41:40] lance E6_cp_cuts (3 cœurs) ; occupés 15/16
+[14:41:40] externes ['L2'] ; en cours ['E9_PM', 'E9_GT', 'E6_cp_cuts'] ; en attente 23
+[15:18:13] lance E6_cp_start (3 cœurs) ; occupés 16/16
+[15:18:13] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_cp_cuts', 'E6_cp_start'] ; en attente 22
+[15:39:13] fin E6_cp_cuts (code 0)
+[15:39:13] lance E8_bp (3 cœurs) ; occupés 16/16
+[15:39:13] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_cp_start', 'E8_bp'] ; en attente 21
+[15:57:14] fin E6_cp_start (code 0)
+[15:57:14] lance E5_c (3 cœurs) ; occupés 16/16
+[15:57:14] externes [] ; en cours ['E9_PM', 'E9_GT', 'E8_bp', 'E5_c'] ; en attente 20
+[16:08:14] fin E5_c (code 0)
+[16:08:14] lance E5_cf (3 cœurs) ; occupés 16/16
+[16:08:14] externes [] ; en cours ['E9_PM', 'E9_GT', 'E8_bp', 'E5_cf'] ; en attente 19
+[16:33:14] fin E8_bp (code 0)
+[16:33:14] lance E5_n (3 cœurs) ; occupés 16/16
+[16:33:14] externes [] ; en cours ['E9_PM', 'E9_GT', 'E5_cf', 'E5_n'] ; en attente 18
+[16:47:44] fin E5_cf (code 0)
+[16:47:44] lance E5_nh (3 cœurs) ; occupés 16/16
+[16:47:44] externes [] ; en cours ['E9_PM', 'E9_GT', 'E5_n', 'E5_nh'] ; en attente 17
+[16:49:44] fin E5_n (code 0)
+[16:49:44] lance E5_nf (3 cœurs) ; occupés 16/16
+[16:49:44] externes [] ; en cours ['E9_PM', 'E9_GT', 'E5_nh', 'E5_nf'] ; en attente 16
+[17:03:14] fin E5_nh (code 0)
+[17:03:14] lance E5_nhf (3 cœurs) ; occupés 16/16
+[17:03:14] externes [] ; en cours ['E9_PM', 'E9_GT', 'E5_nf', 'E5_nhf'] ; en attente 15
+[20:42:28] fin E5_nf (code 0)
+[20:42:28] lance E6_sym_none (3 cœurs) ; occupés 16/16
+[20:42:28] externes [] ; en cours ['E9_PM', 'E9_GT', 'E5_nhf', 'E6_sym_none'] ; en attente 14
+[20:57:28] fin E5_nhf (code 0)
+[20:57:28] lance E6_sym_order (3 cœurs) ; occupés 16/16
+[20:57:28] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_sym_none', 'E6_sym_order'] ; en attente 13
+[21:34:28] fin E6_sym_none (code 0)
+[21:34:28] lance E6_sym_lex (3 cœurs) ; occupés 16/16
+[21:34:28] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_sym_order', 'E6_sym_lex'] ; en attente 12
+[21:48:58] fin E6_sym_order (code 0)
+[21:48:58] lance E6_sym_head (3 cœurs) ; occupés 16/16
+[21:48:58] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_sym_lex', 'E6_sym_head'] ; en attente 11
+[23:40:25] fin E6_sym_lex (code 0)
+[23:40:25] lance E8_bp_petit (3 cœurs) ; occupés 16/16
+[23:40:25] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_sym_head', 'E8_bp_petit'] ; en attente 10
+[23:49:25] fin E8_bp_petit (code 0)
+[23:49:25] lance E7_none (3 cœurs) ; occupés 16/16
+[23:49:25] externes [] ; en cours ['E9_PM', 'E9_GT', 'E6_sym_head', 'E7_none'] ; en attente 9
+[23:52:25] fin E6_sym_head (code 0)
+[23:52:25] lance E7_random (3 cœurs) ; occupés 16/16
+[23:52:25] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_none', 'E7_random'] ; en attente 8
+[00:05:55] fin E7_none (code 0)
+[00:05:55] lance E7_voronoi (3 cœurs) ; occupés 16/16
+[00:05:55] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_random', 'E7_voronoi'] ; en attente 7
+[00:08:55] fin E7_random (code 0)
+[00:08:55] lance E7_sweep (3 cœurs) ; occupés 16/16
+[00:08:55] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_voronoi', 'E7_sweep'] ; en attente 6
+[00:22:25] fin E7_voronoi (code 0)
+[00:22:25] lance E7_savings (3 cœurs) ; occupés 16/16
+[00:22:25] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_sweep', 'E7_savings'] ; en attente 5
+[00:25:25] fin E7_sweep (code 0)
+[00:25:25] lance E7_mergetree (3 cœurs) ; occupés 16/16
+[00:25:25] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_savings', 'E7_mergetree'] ; en attente 4
+[00:38:55] fin E7_savings (code 0)
+[00:38:55] lance E7_tomato (3 cœurs) ; occupés 16/16
+[00:38:55] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_mergetree', 'E7_tomato'] ; en attente 3
+[00:41:56] fin E7_mergetree (code 0)
+[00:41:56] lance E4_panel (3 cœurs) ; occupés 16/16
+[00:41:56] externes [] ; en cours ['E9_PM', 'E9_GT', 'E7_tomato', 'E4_panel'] ; en attente 2
+[01:26:26] fin E7_tomato (code 0)
+[01:26:26] externes [] ; en cours ['E9_PM', 'E9_GT', 'E4_panel'] ; en attente 2

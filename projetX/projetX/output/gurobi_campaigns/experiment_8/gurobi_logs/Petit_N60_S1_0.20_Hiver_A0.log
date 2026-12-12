@@ -1,0 +1,77 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 16:52:54 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\Petit_N60_S1_0.20_Hiver_A0.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  1
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1317 rows, 630 columns and 4743 nonzeros (Min)
+Model fingerprint: 0x3e63e083
+Model has 210 linear objective coefficients
+Variable types: 420 continuous, 210 integer (210 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 5e+01]
+  Objective range  [6e+03, 1e+05]
+  Bounds range     [1e+00, 5e+01]
+  RHS range        [1e+00, 7e+01]
+
+Presolve removed 350 rows and 61 columns
+Presolve time: 0.02s
+Presolved: 967 rows, 569 columns, 3923 nonzeros
+Variable types: 374 continuous, 195 integer (195 binary)
+
+Root relaxation: objective 7.157152e+05, 376 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 715715.188    0   18          - 715715.188      -     -    0s
+H    0     0                    828423.00000 715715.188  13.6%     -    0s
+H    0     0                    810006.00000 715715.188  11.6%     -    0s
+H    0     0                    801294.00000 715715.188  10.7%     -    0s
+     0     0 721819.832    0   52 801294.000 721819.832  9.92%     -    0s
+H    0     0                    767002.00000 722169.488  5.85%     -    0s
+     0     0 726315.120    0   20 767002.000 726315.120  5.30%     -    0s
+H    0     0                    736196.00000 726319.406  1.34%     -    0s
+     0     0 727074.347    0   32 736196.000 727074.347  1.24%     -    0s
+     0     0 727109.220    0   32 736196.000 727109.220  1.23%     -    0s
+     0     0 727822.194    0   39 736196.000 727822.194  1.14%     -    0s
+     0     0 727822.194    0   22 736196.000 727822.194  1.14%     -    0s
+     0     0 733149.500    0   13 736196.000 733149.500  0.41%     -    0s
+     0     0 733361.051    0   14 736196.000 733361.051  0.39%     -    0s
+     0     0 infeasible    0      736196.000 736196.000  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 7
+  Implied bound: 9
+  MIR: 9
+  Flow cover: 17
+  Flow path: 2
+  Network: 7
+  RLT: 3
+  Relax-and-lift: 6
+
+Explored 1 nodes (979 simplex iterations) in 0.15 seconds (0.10 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 5: 736196 767002 801294 ... 828423
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 7.361960000000e+05, best bound 7.361960000000e+05, gap 0.0000%
+
+User-callback calls 1007, time in user-callback 0.00 sec

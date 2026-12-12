@@ -1,0 +1,43 @@
+=== E10 [truite] : 11 instances non résolues
+workers = 4 (truite, x86_64, Python 3.14.3)
+[10:56:01] start attack Grand_N700_S3_0.25_Ete
+[10:56:01] start attack TrèsGrand_N2000_S18_0.20_Hiver
+[10:56:01] start attack TrèsGrand_N2000_S18_0.25_Ete
+[10:56:01] start attack TrèsGrand_N3000_S18_0.20_Hiver
+[11:26:14] done  attack TrèsGrand_N2000_S18_0.20_Hiver: PARTIAL J=None LB=2110.683 t=1811.2s failures=1
+[11:26:14] start attack TrèsGrand_N3000_S18_0.25_Ete
+[11:26:17] done  attack TrèsGrand_N2000_S18_0.25_Ete: PARTIAL J=None LB=2260.388 t=1814.2s failures=2
+[11:26:17] start attack TrèsGrand_N2000_S15_0.15_Hiver
+[11:26:36] done  attack Grand_N700_S3_0.25_Ete: FEASIBLE J=574.893 LB=522.455 t=1833.9s failures=3
+[11:26:37] start attack TrèsGrand_N4000_S15_0.15_Hiver
+[11:28:27] done  attack TrèsGrand_N3000_S18_0.20_Hiver: PARTIAL J=None LB=2760.692 t=1943.8s failures=4
+[11:28:27] start attack TrèsGrand_N2000_S12_0.15_Ete
+[11:56:36] done  attack TrèsGrand_N2000_S15_0.15_Hiver: PARTIAL J=None LB=1646.208 t=1818.1s failures=5
+[11:56:37] start attack TrèsGrand_N2000_S12_0.20_Hiver
+[11:56:56] done  attack TrèsGrand_N3000_S18_0.25_Ete: PARTIAL J=None LB=2698.373 t=1840.2s failures=6
+[11:56:56] start attack TrèsGrand_N2000_S12_0.25_Ete
+[11:59:09] done  attack TrèsGrand_N2000_S12_0.15_Ete: PARTIAL J=None LB=1379.887 t=1840.1s failures=7
+[11:59:09] start attack TrèsGrand_N3000_S12_0.25_Ete
+[11:59:12] done  attack TrèsGrand_N3000_S12_0.25_Ete: ERROR J=None LB=None t=0.0s failures=8
+[12:06:07] done  attack TrèsGrand_N4000_S15_0.15_Hiver: KILLED J=None LB=None t=2370.5s failures=9
+/users/eleves-a/2024/andrea.signoretti/.local/share/uv/python/cpython-3.14.3-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-w7tuc3uk', '/mp-5yi5jofo', '/mp-g322pwp8', '/mp-eq_zfcaz', '/mp-g_g70syy', '/mp-2_cdmexs'}
+  warnings.warn(
+=== E10 [truite] : 16 instances non résolues
+workers = 4 (truite, x86_64, Python 3.14.3)
+[12:12:14] start attack TrèsGrand_N2000_S12_0.20_Hiver
+[12:12:14] start attack TrèsGrand_N2000_S12_0.25_Ete
+[12:12:14] start attack TrèsGrand_N3000_S12_0.25_Ete
+[12:12:14] start attack TrèsGrand_N4000_S18_0.20_Ete
+[12:42:46] done  attack TrèsGrand_N3000_S12_0.25_Ete: FEASIBLE J=2531.786 LB=2114.789 t=1831.2s failures=9
+[12:42:47] start attack TrèsGrand_N3000_S12_0.15_Ete
+[12:42:56] done  attack TrèsGrand_N2000_S12_0.20_Hiver: PARTIAL J=None LB=1930.161 t=1840.2s failures=10
+[12:42:56] done  attack TrèsGrand_N2000_S12_0.25_Ete: PARTIAL J=None LB=1840.487 t=1840.1s failures=11
+[12:42:56] start attack TrèsGrand_N3000_S12_0.20_Ete
+[12:42:56] start attack TrèsGrand_N4000_S12_0.20_Ete
+[12:44:03] done  attack TrèsGrand_N4000_S18_0.20_Ete: PARTIAL J=None LB=2730.036 t=1907.3s failures=12
+[12:44:03] start attack TrèsGrand_N4000_S15_0.20_Ete
+[13:12:51] done  attack TrèsGrand_N3000_S12_0.15_Ete: FEASIBLE J=1830.903 LB=1581.717 t=1802.7s failures=13
+[13:13:20] done  attack TrèsGrand_N3000_S12_0.20_Ete: FEASIBLE J=2069.456 LB=1839.964 t=1822.5s failures=14
+[13:13:38] done  attack TrèsGrand_N4000_S12_0.20_Ete: PARTIAL J=None LB=2046.821 t=1840.2s failures=15
+[13:14:45] done  attack TrèsGrand_N4000_S15_0.20_Ete: PARTIAL J=None LB=2357.759 t=1840.2s failures=16
+=== fin

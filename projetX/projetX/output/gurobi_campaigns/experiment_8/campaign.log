@@ -1,0 +1,767 @@
+[2026-11-09 16:41:30] VALIDATION: gate 1, the 18 Petit_N60 optima of Experiment 5
+[2026-11-09 16:41:40] VALIDATION: gate 2, the optima proven in Experiment 6, with and without the reductions
+[2026-11-09 16:46:13] VALIDATION: gate 4, the 4 smallest instances proven infeasible independently (Experiment 3)
+[2026-11-09 16:50:28] VALIDATION: all checks passed (62 checks), details in validation.csv
+[2026-11-09 16:50:59] ========================================================================================
+[2026-11-09 16:50:59] CAMPAIGN START: 190 instances in order (Petit, Moyen, Grand, TrèsGrand), 6 arms of 2 threads, 1200 s race limit. Stop after 5 time limits.
+[2026-11-09 16:50:59] Validation passed: 62 checks (validation.csv). Already done and skipped: 0.
+[2026-11-09 16:50:59] LAUNCH  [1/190] Petit_N60_S1_0.15_Ete (Petit, 8 loads)
+[2026-11-09 16:51:02]   prep    60->60 nodes, 166->166 edges, 325 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:51:08]   starts  4/4 heuristic starts valid in 6.2 s (portfolio): A1=79.66, A2=79.66, A3=79.66, A4=79.66
+[2026-11-09 16:51:14]   bound   LP 54.51 -> root 71.28 (41 directed, 1 feeder cuts), regional 76.31, best start 79.66, arcs eliminated 10, components 1
+[2026-11-09 16:51:17]   race    optimal at 2.0 s by external_bound, best arm A0, J = 76.31 km
+[2026-11-09 16:51:17] FINISH  Petit_N60_S1_0.15_Ete: OPTIMAL | J = 76.31 km | bound = 76.31 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m15s
+[2026-11-09 16:51:17] STATUS  1/190 done | 1 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m25s
+[2026-11-09 16:51:17] LAUNCH  [2/190] Petit_N60_S2_0.15_Ete (Petit, 8 loads)
+[2026-11-09 16:51:18]   prep    60->60 nodes, 166->166 edges, 308 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:51:21]   starts  4/4 heuristic starts valid in 2.4 s (portfolio): A1=93.95, A2=93.95, A3=91.19, A4=91.19
+[2026-11-09 16:51:22]   bound   LP 79.93 -> root 91.19 (34 directed, 1 feeder cuts), regional 91.19, best start 91.19, arcs eliminated 158, components 1
+[2026-11-09 16:51:24]   race    optimal at 1.8 s by arm_proof, best arm A0, J = 91.19 km
+[2026-11-09 16:51:24] FINISH  Petit_N60_S2_0.15_Ete: OPTIMAL | J = 91.19 km | bound = 91.19 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:51:24] STATUS  2/190 done | 2 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m32s
+[2026-11-09 16:51:24] LAUNCH  [3/190] Petit_N60_S3_0.15_Ete (Petit, 8 loads)
+[2026-11-09 16:51:26]   prep    60->60 nodes, 166->166 edges, 265 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:51:28]   starts  4/4 heuristic starts valid in 2.4 s (portfolio): A1=76.03, A2=76.03, A3=70.51, A4=70.51
+[2026-11-09 16:51:29]   bound   LP 62.78 -> root 70.51 (14 directed, 0 feeder cuts), regional 70.51, best start 70.51, arcs eliminated 210, components 1
+[2026-11-09 16:51:31]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 70.51 km
+[2026-11-09 16:51:31] FINISH  Petit_N60_S3_0.15_Ete: OPTIMAL | J = 70.51 km | bound = 70.51 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:51:31] STATUS  3/190 done | 3 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m39s
+[2026-11-09 16:51:31] LAUNCH  [4/190] Petit_N60_S1_0.15_Hiver (Petit, 9 loads)
+[2026-11-09 16:51:33]   prep    60->60 nodes, 166->166 edges, 325 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:51:44]   starts  1/4 heuristic starts valid in 10.6 s (portfolio): A4=77.21
+[2026-11-09 16:51:45]   bound   LP 57.43 -> root 66.47 (63 directed, 6 feeder cuts), regional 69.59, best start 77.21, arcs eliminated 5, components 1
+[2026-11-09 16:51:48]   race    optimal at 1.8 s by arm_proof, best arm A0, J = 69.60 km
+[2026-11-09 16:51:48] FINISH  Petit_N60_S1_0.15_Hiver: OPTIMAL | J = 69.60 km | bound = 69.60 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m15s
+[2026-11-09 16:51:48] STATUS  4/190 done | 4 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h00m56s
+[2026-11-09 16:51:48] LAUNCH  [5/190] Petit_N60_S2_0.15_Hiver (Petit, 9 loads)
+[2026-11-09 16:51:49]   prep    60->60 nodes, 166->166 edges, 311 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:51:52]   starts  4/4 heuristic starts valid in 2.3 s (portfolio): A1=112.61, A2=112.61, A3=97.32, A4=97.32
+[2026-11-09 16:51:55]   bound   LP 69.84 -> root 88.71 (52 directed, 7 feeder cuts), regional 95.79, best start 95.79, arcs eliminated 33, components 1
+[2026-11-09 16:51:57]   race    optimal at 1.5 s by external_bound, best arm A0, J = 95.79 km
+[2026-11-09 16:51:57] FINISH  Petit_N60_S2_0.15_Hiver: OPTIMAL | J = 95.79 km | bound = 95.79 | rule = external_bound | best arm = A0 | race 2 s, total 0h00m08s
+[2026-11-09 16:51:57] STATUS  5/190 done | 5 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m06s
+[2026-11-09 16:51:57] LAUNCH  [6/190] Petit_N60_S3_0.15_Hiver (Petit, 9 loads)
+[2026-11-09 16:51:59]   prep    60->60 nodes, 166->166 edges, 286 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:02]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=141.31, A2=141.31, A3=100.29, A4=100.29
+[2026-11-09 16:52:02]   bound   LP 86.94 -> root 100.29 (46 directed, 1 feeder cuts), regional 100.29, best start 100.29, arcs eliminated 181, components 1
+[2026-11-09 16:52:04]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 100.29 km
+[2026-11-09 16:52:05] FINISH  Petit_N60_S3_0.15_Hiver: OPTIMAL | J = 100.29 km | bound = 100.29 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:52:05] STATUS  6/190 done | 6 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m13s
+[2026-11-09 16:52:05] LAUNCH  [7/190] Petit_N75_S1_0.15_Hiver (Petit, 11 loads)
+[2026-11-09 16:52:06]   prep    75->74 nodes, 210->208 edges, 408 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:12]   starts  4/4 heuristic starts valid in 5.1 s (portfolio): A1=75.99, A2=75.99, A3=75.99, A4=75.99
+[2026-11-09 16:52:14]   bound   LP 62.82 -> root 68.21 (89 directed, 18 feeder cuts), regional 72.52, best start 75.99, arcs eliminated 19, components 1
+[2026-11-09 16:52:17]   race    optimal at 1.5 s by external_bound, best arm A0, J = 72.52 km
+[2026-11-09 16:52:17] FINISH  Petit_N75_S1_0.15_Hiver: OPTIMAL | J = 72.52 km | bound = 72.52 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m10s
+[2026-11-09 16:52:17] STATUS  7/190 done | 7 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m25s
+[2026-11-09 16:52:17] LAUNCH  [8/190] Petit_N75_S2_0.15_Hiver (Petit, 11 loads)
+[2026-11-09 16:52:18]   prep    75->75 nodes, 212->212 edges, 403 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:25]   starts  4/4 heuristic starts valid in 7.1 s (portfolio): A1=99.83, A2=99.83, A3=99.83, A4=99.83
+[2026-11-09 16:52:29]   bound   LP 70.85 -> root 91.39 (63 directed, 3 feeder cuts), regional 97.01, best start 99.83, arcs eliminated 27, components 1
+[2026-11-09 16:52:31]   race    optimal at 1.5 s by external_bound, best arm A0, J = 97.01 km
+[2026-11-09 16:52:31] FINISH  Petit_N75_S2_0.15_Hiver: OPTIMAL | J = 97.01 km | bound = 97.01 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m13s
+[2026-11-09 16:52:31] STATUS  8/190 done | 8 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m40s
+[2026-11-09 16:52:31] LAUNCH  [9/190] Petit_N75_S3_0.15_Hiver (Petit, 11 loads)
+[2026-11-09 16:52:33]   prep    75->75 nodes, 212->212 edges, 346 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:35]   starts  4/4 heuristic starts valid in 2.7 s (portfolio): A1=124.18, A2=125.24, A3=105.81, A4=105.81
+[2026-11-09 16:52:36]   bound   LP 88.72 -> root 102.67 (61 directed, 8 feeder cuts), regional 102.67, best start 103.95, arcs eliminated 168, components 1
+[2026-11-09 16:52:38]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 102.67 km
+[2026-11-09 16:52:38] FINISH  Petit_N75_S3_0.15_Hiver: OPTIMAL | J = 102.67 km | bound = 102.67 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m06s
+[2026-11-09 16:52:38] STATUS  9/190 done | 9 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m46s
+[2026-11-09 16:52:38] LAUNCH  [10/190] Petit_N60_S1_0.20_Ete (Petit, 12 loads)
+[2026-11-09 16:52:40]   prep    60->60 nodes, 167->167 edges, 323 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:43]   starts  4/4 heuristic starts valid in 3.1 s (portfolio): A1=70.42, A2=70.42, A3=70.42, A4=70.42
+[2026-11-09 16:52:43]   bound   LP 62.40 -> root 68.72 (30 directed, 0 feeder cuts), regional 68.72, best start 70.42, arcs eliminated 131, components 1
+[2026-11-09 16:52:45]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 68.72 km
+[2026-11-09 16:52:45] FINISH  Petit_N60_S1_0.20_Ete: OPTIMAL | J = 68.72 km | bound = 68.72 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:52:45] STATUS  10/190 done | 10 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h01m53s
+[2026-11-09 16:52:45] LAUNCH  [11/190] Petit_N60_S1_0.20_Hiver (Petit, 12 loads)
+[2026-11-09 16:52:46]   prep    60->60 nodes, 168->168 edges, 329 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:52]   starts  4/4 heuristic starts valid in 5.7 s (portfolio): A1=79.85, A2=79.85, A3=79.67, A4=79.67
+[2026-11-09 16:52:53]   bound   LP 65.82 -> root 71.57 (31 directed, 15 feeder cuts), regional 73.62, best start 73.62, arcs eliminated 119, components 1
+[2026-11-09 16:52:54]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 73.62 km
+[2026-11-09 16:52:55] FINISH  Petit_N60_S1_0.20_Hiver: OPTIMAL | J = 73.62 km | bound = 73.62 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m08s
+[2026-11-09 16:52:55] STATUS  11/190 done | 11 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m03s
+[2026-11-09 16:52:55] LAUNCH  [12/190] Petit_N60_S2_0.20_Ete (Petit, 12 loads)
+[2026-11-09 16:52:57]   prep    60->60 nodes, 164->164 edges, 307 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:52:59]   starts  4/4 heuristic starts valid in 2.5 s (portfolio): A1=104.07, A2=104.07, A3=100.54, A4=100.54
+[2026-11-09 16:53:00]   bound   LP 75.55 -> root 86.75 (38 directed, 1 feeder cuts), regional 88.13, best start 88.13, arcs eliminated 137, components 1
+[2026-11-09 16:53:02]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 88.13 km
+[2026-11-09 16:53:02] FINISH  Petit_N60_S2_0.20_Ete: OPTIMAL | J = 88.13 km | bound = 88.13 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:53:02] STATUS  12/190 done | 12 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m10s
+[2026-11-09 16:53:02] LAUNCH  [13/190] Petit_N60_S2_0.20_Hiver (Petit, 12 loads)
+[2026-11-09 16:53:04]   prep    60->60 nodes, 166->166 edges, 315 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:08]   starts  4/4 heuristic starts valid in 4.5 s (portfolio): A1=104.13, A2=104.13, A3=101.42, A4=101.42
+[2026-11-09 16:53:09]   bound   LP 84.41 -> root 100.53 (66 directed, 2 feeder cuts), regional 101.42, best start 101.42, arcs eliminated 187, components 1
+[2026-11-09 16:53:11]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 101.42 km
+[2026-11-09 16:53:11] FINISH  Petit_N60_S2_0.20_Hiver: OPTIMAL | J = 101.42 km | bound = 101.42 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m07s
+[2026-11-09 16:53:11] STATUS  13/190 done | 13 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m19s
+[2026-11-09 16:53:11] LAUNCH  [14/190] Petit_N60_S3_0.20_Ete (Petit, 12 loads)
+[2026-11-09 16:53:13]   prep    60->60 nodes, 165->165 edges, 300 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:15]   starts  4/4 heuristic starts valid in 1.7 s (portfolio): A1=142.15, A2=142.15, A3=139.50, A4=139.50
+[2026-11-09 16:53:15]   bound   LP 116.13 -> root 138.61 (51 directed, 13 feeder cuts), regional 138.84, best start 138.84, arcs eliminated 167, components 1
+[2026-11-09 16:53:17]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 138.84 km
+[2026-11-09 16:53:17] FINISH  Petit_N60_S3_0.20_Ete: OPTIMAL | J = 138.84 km | bound = 138.84 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m04s
+[2026-11-09 16:53:17] STATUS  14/190 done | 14 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m25s
+[2026-11-09 16:53:17] LAUNCH  [15/190] Petit_N60_S3_0.20_Hiver (Petit, 12 loads)
+[2026-11-09 16:53:19]   prep    60->60 nodes, 170->170 edges, 298 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:22]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=134.32, A2=134.32, A3=134.01, A4=134.01
+[2026-11-09 16:53:23]   bound   LP 94.17 -> root 125.77 (55 directed, 33 feeder cuts), regional 128.27, best start 129.17, arcs eliminated 94, components 1
+[2026-11-09 16:53:24]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 128.27 km
+[2026-11-09 16:53:25] FINISH  Petit_N60_S3_0.20_Hiver: OPTIMAL | J = 128.27 km | bound = 128.27 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:53:25] STATUS  15/190 done | 15 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m33s
+[2026-11-09 16:53:25] LAUNCH  [16/190] Petit_N75_S1_0.15_Ete (Petit, 12 loads)
+[2026-11-09 16:53:27]   prep    75->75 nodes, 210->210 edges, 415 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:33]   starts  4/4 heuristic starts valid in 6.5 s (portfolio): A1=77.18, A2=77.18, A3=74.50, A4=74.50
+[2026-11-09 16:53:34]   bound   LP 57.93 -> root 72.56 (152 directed, 0 feeder cuts), regional 73.61, best start 74.50, arcs eliminated 111, components 1
+[2026-11-09 16:53:37]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 73.62 km
+[2026-11-09 16:53:37] FINISH  Petit_N75_S1_0.15_Ete: OPTIMAL | J = 73.62 km | bound = 73.62 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m10s
+[2026-11-09 16:53:37] STATUS  16/190 done | 16 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m45s
+[2026-11-09 16:53:37] LAUNCH  [17/190] Petit_N75_S2_0.15_Ete (Petit, 12 loads)
+[2026-11-09 16:53:39]   prep    75->75 nodes, 212->212 edges, 398 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:41]   starts  4/4 heuristic starts valid in 2.1 s (portfolio): A1=129.95, A2=129.95, A3=128.92, A4=128.92
+[2026-11-09 16:53:43]   bound   LP 97.24 -> root 119.41 (92 directed, 1 feeder cuts), regional 123.33, best start 124.73, arcs eliminated 69, components 1
+[2026-11-09 16:53:46]   race    optimal at 1.3 s by external_bound, best arm A0, J = 123.33 km
+[2026-11-09 16:53:47] FINISH  Petit_N75_S2_0.15_Ete: OPTIMAL | J = 123.33 km | bound = 123.33 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m07s
+[2026-11-09 16:53:47] STATUS  17/190 done | 17 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h02m55s
+[2026-11-09 16:53:47] LAUNCH  [18/190] Petit_N75_S3_0.15_Ete (Petit, 12 loads)
+[2026-11-09 16:53:48]   prep    75->75 nodes, 211->211 edges, 384 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:51]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=126.45, A2=126.45, A3=126.45, A4=126.45
+[2026-11-09 16:53:52]   bound   LP 100.40 -> root 117.96 (50 directed, 9 feeder cuts), regional 120.48, best start 120.48, arcs eliminated 120, components 1
+[2026-11-09 16:53:54]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 120.48 km
+[2026-11-09 16:53:54] FINISH  Petit_N75_S3_0.15_Ete: OPTIMAL | J = 120.48 km | bound = 120.48 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m06s
+[2026-11-09 16:53:54] STATUS  18/190 done | 18 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m03s
+[2026-11-09 16:53:54] LAUNCH  [19/190] Petit_N90_S1_0.15_Ete (Petit, 14 loads)
+[2026-11-09 16:53:56]   prep    90->90 nodes, 257->257 edges, 506 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:53:58]   starts  4/4 heuristic starts valid in 1.8 s (portfolio): A1=78.07, A2=78.07, A3=78.07, A4=78.07
+[2026-11-09 16:53:58]   bound   LP 68.17 -> root 78.07 (138 directed, 0 feeder cuts), regional 78.07, best start 78.07, arcs eliminated 273, components 1
+[2026-11-09 16:54:00]   race    optimal at 1.6 s by arm_proof, best arm A0, J = 78.07 km
+[2026-11-09 16:54:00] FINISH  Petit_N90_S1_0.15_Ete: OPTIMAL | J = 78.07 km | bound = 78.07 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m04s
+[2026-11-09 16:54:00] STATUS  19/190 done | 19 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m09s
+[2026-11-09 16:54:00] LAUNCH  [20/190] Petit_N90_S1_0.15_Hiver (Petit, 14 loads)
+[2026-11-09 16:54:02]   prep    90->90 nodes, 259->259 edges, 503 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:54:08]   starts  4/4 heuristic starts valid in 6.6 s (portfolio): A1=73.45, A2=73.45, A3=73.41, A4=73.41
+[2026-11-09 16:54:09]   bound   LP 57.84 -> root 71.36 (93 directed, 16 feeder cuts), regional 73.18, best start 73.41, arcs eliminated 108, components 1
+[2026-11-09 16:54:11]   race    optimal at 1.5 s by external_bound, best arm A0, J = 73.18 km
+[2026-11-09 16:54:12] FINISH  Petit_N90_S1_0.15_Hiver: OPTIMAL | J = 73.18 km | bound = 73.18 | rule = external_bound | best arm = A0 | race 2 s, total 0h00m10s
+[2026-11-09 16:54:12] STATUS  20/190 done | 20 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m20s
+[2026-11-09 16:54:12] LAUNCH  [21/190] Petit_N90_S2_0.15_Ete (Petit, 14 loads)
+[2026-11-09 16:54:13]   prep    90->90 nodes, 255->255 edges, 481 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:54:23]   starts  4/4 heuristic starts valid in 9.4 s (portfolio): A1=153.32, A2=153.32, A3=152.52, A4=152.52
+[2026-11-09 16:54:25]   bound   LP 109.20 -> root 128.61 (77 directed, 20 feeder cuts), regional 132.94, best start 139.30, arcs eliminated 5, components 1
+[2026-11-09 16:54:28]   race    optimal at 1.5 s by external_bound, best arm A0, J = 132.94 km
+[2026-11-09 16:54:28] FINISH  Petit_N90_S2_0.15_Ete: OPTIMAL | J = 132.94 km | bound = 132.94 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m14s
+[2026-11-09 16:54:28] STATUS  21/190 done | 21 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m36s
+[2026-11-09 16:54:28] LAUNCH  [22/190] Petit_N90_S2_0.15_Hiver (Petit, 14 loads)
+[2026-11-09 16:54:30]   prep    90->90 nodes, 257->257 edges, 455 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:54:32]   starts  4/4 heuristic starts valid in 2.5 s (portfolio): A1=107.36, A2=107.36, A3=99.27, A4=99.27
+[2026-11-09 16:54:34]   bound   LP 86.76 -> root 94.46 (59 directed, 26 feeder cuts), regional 97.20, best start 98.97, arcs eliminated 89, components 1
+[2026-11-09 16:54:37]   race    optimal at 1.8 s by external_bound, best arm A0, J = 97.20 km
+[2026-11-09 16:54:37] FINISH  Petit_N90_S2_0.15_Hiver: OPTIMAL | J = 97.20 km | bound = 97.20 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m07s
+[2026-11-09 16:54:37] STATUS  22/190 done | 22 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h03m45s
+[2026-11-09 16:54:37] LAUNCH  [23/190] Petit_N90_S3_0.15_Ete (Petit, 14 loads)
+[2026-11-09 16:54:39]   prep    90->90 nodes, 254->254 edges, 446 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:54:43]   starts  4/4 heuristic starts valid in 4.0 s (portfolio): A1=145.84, A2=150.20, A3=138.19, A4=129.53
+[2026-11-09 16:54:49]   bound   LP 105.15 -> root 120.14 (129 directed, 7 feeder cuts), regional 125.01, best start 125.62, arcs eliminated 74, components 1
+[2026-11-09 16:54:54]   race    optimal at 1.5 s by external_bound, best arm A0, J = 125.01 km
+[2026-11-09 16:54:54] FINISH  Petit_N90_S3_0.15_Ete: OPTIMAL | J = 125.01 km | bound = 125.01 | rule = external_bound | best arm = A0 | race 5 s, total 0h00m15s
+[2026-11-09 16:54:54] STATUS  23/190 done | 23 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h04m02s
+[2026-11-09 16:54:54] LAUNCH  [24/190] Petit_N90_S3_0.15_Hiver (Petit, 14 loads)
+[2026-11-09 16:54:56]   prep    90->90 nodes, 255->255 edges, 450 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:54:58]   starts  4/4 heuristic starts valid in 2.4 s (portfolio): A1=122.97, A2=122.97, A3=122.47, A4=122.47
+[2026-11-09 16:54:59]   bound   LP 94.81 -> root 122.21 (80 directed, 14 feeder cuts), regional 122.21, best start 122.47, arcs eliminated 262, components 1
+[2026-11-09 16:55:01]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 122.21 km
+[2026-11-09 16:55:01] FINISH  Petit_N90_S3_0.15_Hiver: OPTIMAL | J = 122.21 km | bound = 122.21 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:55:01] STATUS  24/190 done | 24 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h04m09s
+[2026-11-09 16:55:01] LAUNCH  [25/190] Petit_N60_S1_0.25_Hiver (Petit, 15 loads)
+[2026-11-09 16:55:03]   prep    60->60 nodes, 166->166 edges, 326 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:55:12]   starts  3/4 heuristic starts valid in 8.5 s (portfolio): A2=91.73, A3=89.58, A4=89.58
+[2026-11-09 16:55:18]   bound   LP 63.18 -> root 80.17 (73 directed, 10 feeder cuts), regional 85.22, best start 88.48, arcs eliminated 6, components 1
+[2026-11-09 16:55:22]   race    optimal at 1.5 s by external_bound, best arm A0, J = 85.22 km
+[2026-11-09 16:55:22] FINISH  Petit_N60_S1_0.25_Hiver: OPTIMAL | J = 85.22 km | bound = 85.22 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m19s
+[2026-11-09 16:55:22] STATUS  25/190 done | 25 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h04m30s
+[2026-11-09 16:55:22] LAUNCH  [26/190] Petit_N60_S2_0.25_Hiver (Petit, 15 loads)
+[2026-11-09 16:55:24]   prep    60->60 nodes, 167->167 edges, 320 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:55:30]   starts  4/4 heuristic starts valid in 6.3 s (portfolio): A1=150.01, A2=150.01, A3=139.36, A4=139.36
+[2026-11-09 16:55:33]   bound   LP 120.64 -> root 130.13 (35 directed, 15 feeder cuts), regional 136.67, best start 138.95, arcs eliminated 20, components 1
+[2026-11-09 16:55:37]   race    optimal at 2.0 s by external_bound, best arm A0, J = 136.67 km
+[2026-11-09 16:55:37] FINISH  Petit_N60_S2_0.25_Hiver: OPTIMAL | J = 136.67 km | bound = 136.67 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m13s
+[2026-11-09 16:55:37] STATUS  26/190 done | 26 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h04m45s
+[2026-11-09 16:55:37] LAUNCH  [27/190] Petit_N60_S3_0.25_Hiver (Petit, 15 loads)
+[2026-11-09 16:55:39]   prep    60->60 nodes, 168->168 edges, 300 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:55:44]   starts  4/4 heuristic starts valid in 4.9 s (portfolio): A1=171.72, A2=171.72, A3=160.70, A4=160.70
+[2026-11-09 16:55:44]   bound   LP 135.87 -> root 151.54 (27 directed, 21 feeder cuts), regional 152.14, best start 152.14, arcs eliminated 167, components 1
+[2026-11-09 16:55:46]   race    optimal at 1.3 s by arm_proof, best arm A0, J = 152.14 km
+[2026-11-09 16:55:46] FINISH  Petit_N60_S3_0.25_Hiver: OPTIMAL | J = 152.14 km | bound = 152.14 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m07s
+[2026-11-09 16:55:46] STATUS  27/190 done | 27 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h04m54s
+[2026-11-09 16:55:46] LAUNCH  [28/190] Petit_N75_S1_0.20_Hiver (Petit, 15 loads)
+[2026-11-09 16:55:48]   prep    75->75 nodes, 209->209 edges, 412 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:56:00]   starts  0/4 heuristic starts valid in 12.1 s (portfolio): 
+[2026-11-09 16:56:06]   bound   LP 78.95 -> root 81.61 (38 directed, 14 feeder cuts), regional 85.23, best start none, arcs eliminated None, components 1
+[2026-11-09 16:56:12]   race    optimal at 3.5 s by arm_proof, best arm A0, J = 89.11 km
+[2026-11-09 16:56:12] FINISH  Petit_N75_S1_0.20_Hiver: OPTIMAL | J = 89.11 km | bound = 89.11 | rule = arm_proof | best arm = A0 | race 6 s, total 0h00m24s
+[2026-11-09 16:56:12] STATUS  28/190 done | 28 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h05m21s
+[2026-11-09 16:56:12] LAUNCH  [29/190] Petit_N75_S2_0.20_Hiver (Petit, 15 loads)
+[2026-11-09 16:56:14]   prep    75->75 nodes, 213->213 edges, 406 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:56:17]   starts  4/4 heuristic starts valid in 2.8 s (portfolio): A1=135.97, A2=135.97, A3=130.76, A4=130.76
+[2026-11-09 16:56:22]   bound   LP 109.03 -> root 122.60 (57 directed, 23 feeder cuts), regional 127.53, best start 127.53, arcs eliminated 40, components 1
+[2026-11-09 16:56:26]   race    optimal at 1.5 s by external_bound, best arm A0, J = 127.53 km
+[2026-11-09 16:56:26] FINISH  Petit_N75_S2_0.20_Hiver: OPTIMAL | J = 127.53 km | bound = 127.53 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m12s
+[2026-11-09 16:56:26] STATUS  29/190 done | 29 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h05m35s
+[2026-11-09 16:56:27] LAUNCH  [30/190] Petit_N75_S3_0.20_Hiver (Petit, 15 loads)
+[2026-11-09 16:56:28]   prep    75->75 nodes, 213->213 edges, 383 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:56:30]   starts  4/4 heuristic starts valid in 1.4 s (portfolio): A1=161.35, A2=161.35, A3=151.12, A4=151.12
+[2026-11-09 16:56:30]   bound   LP 126.29 -> root 145.76 (63 directed, 21 feeder cuts), regional 149.12, best start 151.12, arcs eliminated 51, components 1
+[2026-11-09 16:56:32]   race    optimal at 1.0 s by arm_proof, best arm A0, J = 149.12 km
+[2026-11-09 16:56:32] FINISH  Petit_N75_S3_0.20_Hiver: OPTIMAL | J = 149.12 km | bound = 149.12 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m03s
+[2026-11-09 16:56:32] STATUS  30/190 done | 30 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h05m40s
+[2026-11-09 16:56:32] LAUNCH  [31/190] Petit_N60_S1_0.25_Ete (Petit, 16 loads)
+[2026-11-09 16:56:33]   prep    60->60 nodes, 167->167 edges, 326 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:56:40]   starts  4/4 heuristic starts valid in 6.8 s (portfolio): A1=95.22, A2=95.22, A3=95.22, A4=93.38
+[2026-11-09 16:56:43]   bound   LP 75.88 -> root 88.15 (47 directed, 1 feeder cuts), regional 91.94, best start 93.38, arcs eliminated 30, components 1
+[2026-11-09 16:56:46]   race    optimal at 1.5 s by external_bound, best arm A0, J = 91.94 km
+[2026-11-09 16:56:46] FINISH  Petit_N60_S1_0.25_Ete: OPTIMAL | J = 91.94 km | bound = 91.94 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m12s
+[2026-11-09 16:56:46] STATUS  31/190 done | 31 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h05m54s
+[2026-11-09 16:56:46] LAUNCH  [32/190] Petit_N60_S2_0.25_Ete (Petit, 16 loads)
+[2026-11-09 16:56:48]   prep    60->59 nodes, 163->161 edges, 291 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:56:55]   starts  4/4 heuristic starts valid in 6.8 s (portfolio): A1=123.51, A2=123.51, A3=123.51, A4=123.51
+[2026-11-09 16:56:55]   bound   LP 98.68 -> root 108.18 (46 directed, 1 feeder cuts), regional 108.65, best start 110.76, arcs eliminated 94, components 1
+[2026-11-09 16:56:57]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 108.65 km
+[2026-11-09 16:56:57] FINISH  Petit_N60_S2_0.25_Ete: OPTIMAL | J = 108.65 km | bound = 108.65 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m09s
+[2026-11-09 16:56:57] STATUS  32/190 done | 32 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h06m05s
+[2026-11-09 16:56:57] LAUNCH  [33/190] Petit_N60_S3_0.25_Ete (Petit, 16 loads)
+[2026-11-09 16:56:59]   prep    60->60 nodes, 167->167 edges, 307 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:57:02]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=141.69, A2=141.69, A3=136.90, A4=136.90
+[2026-11-09 16:57:02]   bound   LP 122.66 -> root 136.88 (37 directed, 17 feeder cuts), regional 136.88, best start 136.90, arcs eliminated 174, components 1
+[2026-11-09 16:57:04]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 136.88 km
+[2026-11-09 16:57:04] FINISH  Petit_N60_S3_0.25_Ete: OPTIMAL | J = 136.88 km | bound = 136.88 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:57:04] STATUS  33/190 done | 33 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h06m13s
+[2026-11-09 16:57:05] LAUNCH  [34/190] Petit_N75_S1_0.20_Ete (Petit, 16 loads)
+[2026-11-09 16:57:06]   prep    75->75 nodes, 210->210 edges, 414 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:57:12]   starts  4/4 heuristic starts valid in 5.5 s (portfolio): A1=83.13, A2=83.13, A3=82.83, A4=82.83
+[2026-11-09 16:57:13]   bound   LP 63.81 -> root 77.48 (94 directed, 0 feeder cuts), regional 80.07, best start 82.83, arcs eliminated 41, components 1
+[2026-11-09 16:57:15]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 80.07 km
+[2026-11-09 16:57:16] FINISH  Petit_N75_S1_0.20_Ete: OPTIMAL | J = 80.07 km | bound = 80.07 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m09s
+[2026-11-09 16:57:16] STATUS  34/190 done | 34 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h06m24s
+[2026-11-09 16:57:16] LAUNCH  [35/190] Petit_N75_S2_0.20_Ete (Petit, 16 loads)
+[2026-11-09 16:57:17]   prep    75->75 nodes, 209->209 edges, 396 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:57:20]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=109.25, A2=109.25, A3=108.41, A4=108.41
+[2026-11-09 16:57:20]   bound   LP 89.97 -> root 106.22 (71 directed, 6 feeder cuts), regional 106.22, best start 108.41, arcs eliminated 156, components 1
+[2026-11-09 16:57:22]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 106.22 km
+[2026-11-09 16:57:23] FINISH  Petit_N75_S2_0.20_Ete: OPTIMAL | J = 106.22 km | bound = 106.22 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:57:23] STATUS  35/190 done | 35 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h06m31s
+[2026-11-09 16:57:23] LAUNCH  [36/190] Petit_N75_S3_0.20_Ete (Petit, 16 loads)
+[2026-11-09 16:57:25]   prep    75->75 nodes, 210->210 edges, 388 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:57:28]   starts  4/4 heuristic starts valid in 3.1 s (portfolio): A1=205.46, A2=205.46, A3=205.46, A4=190.68
+[2026-11-09 16:57:32]   bound   LP 164.23 -> root 175.92 (52 directed, 19 feeder cuts), regional 190.23, best start 190.45, arcs eliminated 3, components 1
+[2026-11-09 16:57:35]   race    optimal at 1.8 s by external_bound, best arm A0, J = 190.23 km
+[2026-11-09 16:57:36] FINISH  Petit_N75_S3_0.20_Ete: OPTIMAL | J = 190.23 km | bound = 190.23 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m11s
+[2026-11-09 16:57:36] STATUS  36/190 done | 36 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h06m44s
+[2026-11-09 16:57:36] LAUNCH  [37/190] Petit_N75_S1_0.25_Ete (Petit, 18 loads)
+[2026-11-09 16:57:38]   prep    75->75 nodes, 211->211 edges, 414 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:57:44]   starts  4/4 heuristic starts valid in 6.8 s (portfolio): A1=112.39, A2=112.39, A3=111.61, A4=111.61
+[2026-11-09 16:57:51]   bound   LP 92.18 -> root 100.75 (92 directed, 6 feeder cuts), regional 103.80, best start 109.00, arcs eliminated 9, components 1
+[2026-11-09 16:57:56]   race    optimal at 3.3 s by arm_proof, best arm A0, J = 106.31 km
+[2026-11-09 16:57:57] FINISH  Petit_N75_S1_0.25_Ete: OPTIMAL | J = 106.31 km | bound = 106.31 | rule = arm_proof | best arm = A0 | race 6 s, total 0h00m19s
+[2026-11-09 16:57:57] STATUS  37/190 done | 37 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h07m05s
+[2026-11-09 16:57:57] LAUNCH  [38/190] Petit_N75_S2_0.25_Ete (Petit, 18 loads)
+[2026-11-09 16:57:59]   prep    75->75 nodes, 212->212 edges, 399 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:58:06]   starts  4/4 heuristic starts valid in 7.0 s (portfolio): A1=121.27, A2=121.27, A3=114.84, A4=114.84
+[2026-11-09 16:58:07]   bound   LP 102.23 -> root 112.06 (56 directed, 1 feeder cuts), regional 114.69, best start 114.74, arcs eliminated 106, components 1
+[2026-11-09 16:58:09]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 114.70 km
+[2026-11-09 16:58:09] FINISH  Petit_N75_S2_0.25_Ete: OPTIMAL | J = 114.70 km | bound = 114.70 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m10s
+[2026-11-09 16:58:09] STATUS  38/190 done | 38 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h07m17s
+[2026-11-09 16:58:09] LAUNCH  [39/190] Petit_N75_S3_0.25_Ete (Petit, 18 loads)
+[2026-11-09 16:58:11]   prep    75->75 nodes, 208->208 edges, 366 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:58:13]   starts  4/4 heuristic starts valid in 2.4 s (portfolio): A1=146.19, A2=146.19, A3=139.03, A4=139.03
+[2026-11-09 16:58:14]   bound   LP 120.86 -> root 133.14 (38 directed, 18 feeder cuts), regional 133.14, best start 133.14, arcs eliminated 195, components 1
+[2026-11-09 16:58:16]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 133.14 km
+[2026-11-09 16:58:16] FINISH  Petit_N75_S3_0.25_Ete: OPTIMAL | J = 133.14 km | bound = 133.14 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m05s
+[2026-11-09 16:58:16] STATUS  39/190 done | 39 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h07m24s
+[2026-11-09 16:58:16] LAUNCH  [40/190] Petit_N90_S1_0.20_Ete (Petit, 18 loads)
+[2026-11-09 16:58:18]   prep    90->90 nodes, 257->257 edges, 505 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:58:26]   starts  4/4 heuristic starts valid in 7.9 s (portfolio): A1=82.10, A2=82.10, A3=80.63, A4=80.63
+[2026-11-09 16:58:26]   bound   LP 66.13 -> root 78.72 (73 directed, 0 feeder cuts), regional 79.17, best start 80.63, arcs eliminated 118, components 1
+[2026-11-09 16:58:28]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 79.17 km
+[2026-11-09 16:58:29] FINISH  Petit_N90_S1_0.20_Ete: OPTIMAL | J = 79.17 km | bound = 79.17 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m11s
+[2026-11-09 16:58:29] STATUS  40/190 done | 40 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h07m37s
+[2026-11-09 16:58:29] LAUNCH  [41/190] Petit_N90_S1_0.20_Hiver (Petit, 18 loads)
+[2026-11-09 16:58:31]   prep    90->90 nodes, 258->258 edges, 507 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:58:46]   starts  0/4 heuristic starts valid in 16.0 s (portfolio): 
+[2026-11-09 16:58:53]   bound   LP 73.63 -> root 84.02 (55 directed, 21 feeder cuts), regional 89.11, best start none, arcs eliminated None, components 1
+[2026-11-09 16:59:00]   race    optimal at 5.8 s by arm_proof, best arm A0, J = 90.71 km
+[2026-11-09 16:59:00] FINISH  Petit_N90_S1_0.20_Hiver: OPTIMAL | J = 90.71 km | bound = 90.71 | rule = arm_proof | best arm = A0 | race 7 s, total 0h00m29s
+[2026-11-09 16:59:00] STATUS  41/190 done | 41 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h08m08s
+[2026-11-09 16:59:00] LAUNCH  [42/190] Petit_N90_S2_0.20_Ete (Petit, 18 loads)
+[2026-11-09 16:59:02]   prep    90->90 nodes, 256->256 edges, 470 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:59:10]   starts  4/4 heuristic starts valid in 7.5 s (portfolio): A1=98.08, A2=98.08, A3=97.37, A4=97.37
+[2026-11-09 16:59:11]   bound   LP 82.74 -> root 95.08 (77 directed, 1 feeder cuts), regional 96.82, best start 97.37, arcs eliminated 166, components 1
+[2026-11-09 16:59:13]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 96.82 km
+[2026-11-09 16:59:13] FINISH  Petit_N90_S2_0.20_Ete: OPTIMAL | J = 96.82 km | bound = 96.82 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m11s
+[2026-11-09 16:59:13] STATUS  42/190 done | 42 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h08m21s
+[2026-11-09 16:59:13] LAUNCH  [43/190] Petit_N90_S2_0.20_Hiver (Petit, 18 loads)
+[2026-11-09 16:59:15]   prep    90->90 nodes, 256->256 edges, 485 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:59:23]   starts  4/4 heuristic starts valid in 7.8 s (portfolio): A1=153.89, A2=153.89, A3=143.75, A4=143.75
+[2026-11-09 16:59:27]   bound   LP 112.85 -> root 132.88 (100 directed, 21 feeder cuts), regional 136.67, best start 136.67, arcs eliminated 83, components 1
+[2026-11-09 16:59:31]   race    optimal at 1.5 s by external_bound, best arm A0, J = 136.67 km
+[2026-11-09 16:59:31] FINISH  Petit_N90_S2_0.20_Hiver: OPTIMAL | J = 136.67 km | bound = 136.67 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m16s
+[2026-11-09 16:59:31] STATUS  43/190 done | 43 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h08m40s
+[2026-11-09 16:59:31] LAUNCH  [44/190] Petit_N90_S3_0.20_Ete (Petit, 18 loads)
+[2026-11-09 16:59:33]   prep    90->90 nodes, 257->257 edges, 476 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 16:59:41]   starts  4/4 heuristic starts valid in 7.8 s (portfolio): A1=170.13, A2=170.13, A3=169.82, A4=169.82
+[2026-11-09 16:59:48]   bound   LP 138.15 -> root 154.52 (105 directed, 6 feeder cuts), regional 158.54, best start 167.96, arcs eliminated 10, components 1
+[2026-11-09 16:59:56]   race    optimal at 4.5 s by arm_proof, best arm A0, J = 167.96 km
+[2026-11-09 16:59:56] FINISH  Petit_N90_S3_0.20_Ete: OPTIMAL | J = 167.96 km | bound = 167.96 | rule = arm_proof | best arm = A0 | race 8 s, total 0h00m22s
+[2026-11-09 16:59:56] STATUS  44/190 done | 44 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h09m04s
+[2026-11-09 16:59:56] LAUNCH  [45/190] Petit_N90_S3_0.20_Hiver (Petit, 18 loads)
+[2026-11-09 16:59:58]   prep    90->90 nodes, 256->256 edges, 473 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:00:06]   starts  4/4 heuristic starts valid in 8.4 s (portfolio): A1=171.44, A2=171.44, A3=163.42, A4=163.42
+[2026-11-09 17:00:08]   bound   LP 127.40 -> root 155.39 (92 directed, 36 feeder cuts), regional 158.40, best start 158.40, arcs eliminated 127, components 1
+[2026-11-09 17:00:11]   race    optimal at 1.5 s by external_bound, best arm A0, J = 158.40 km
+[2026-11-09 17:00:11] FINISH  Petit_N90_S3_0.20_Hiver: OPTIMAL | J = 158.40 km | bound = 158.40 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m13s
+[2026-11-09 17:00:11] STATUS  45/190 done | 45 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h09m19s
+[2026-11-09 17:00:11] LAUNCH  [46/190] Petit_N75_S1_0.25_Hiver (Petit, 19 loads)
+[2026-11-09 17:00:13]   prep    75->75 nodes, 212->212 edges, 415 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:00:21]   starts  4/4 heuristic starts valid in 8.5 s (portfolio): A1=96.44, A2=96.44, A3=95.79, A4=95.79
+[2026-11-09 17:00:26]   bound   LP 81.00 -> root 87.31 (71 directed, 23 feeder cuts), regional 94.22, best start 94.22, arcs eliminated 14, components 1
+[2026-11-09 17:00:31]   race    optimal at 2.8 s by arm_proof, best arm A0, J = 94.22 km
+[2026-11-09 17:00:31] FINISH  Petit_N75_S1_0.25_Hiver: OPTIMAL | J = 94.22 km | bound = 94.22 | rule = arm_proof | best arm = A0 | race 5 s, total 0h00m18s
+[2026-11-09 17:00:31] STATUS  46/190 done | 46 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h09m39s
+[2026-11-09 17:00:31] LAUNCH  [47/190] Petit_N75_S2_0.25_Hiver (Petit, 19 loads)
+[2026-11-09 17:00:33]   prep    75->75 nodes, 213->213 edges, 400 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:00:40]   starts  4/4 heuristic starts valid in 7.1 s (portfolio): A1=132.40, A2=132.40, A3=126.41, A4=126.41
+[2026-11-09 17:00:41]   bound   LP 121.13 -> root 125.29 (60 directed, 24 feeder cuts), regional 126.41, best start 126.41, arcs eliminated 160, components 1
+[2026-11-09 17:00:42]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 126.41 km
+[2026-11-09 17:00:43] FINISH  Petit_N75_S2_0.25_Hiver: OPTIMAL | J = 126.41 km | bound = 126.41 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m10s
+[2026-11-09 17:00:43] STATUS  47/190 done | 47 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h09m51s
+[2026-11-09 17:00:43] LAUNCH  [48/190] Petit_N75_S3_0.25_Hiver (Petit, 19 loads)
+[2026-11-09 17:00:45]   prep    75->75 nodes, 211->211 edges, 375 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:00:48]   starts  4/4 heuristic starts valid in 3.1 s (portfolio): A1=191.64, A2=191.64, A3=186.66, A4=186.66
+[2026-11-09 17:00:53]   bound   LP 167.81 -> root 179.20 (74 directed, 35 feeder cuts), regional 186.23, best start 186.66, arcs eliminated 42, components 1
+[2026-11-09 17:00:56]   race    optimal at 1.5 s by external_bound, best arm A0, J = 186.23 km
+[2026-11-09 17:00:56] FINISH  Petit_N75_S3_0.25_Hiver: OPTIMAL | J = 186.23 km | bound = 186.23 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m11s
+[2026-11-09 17:00:56] STATUS  48/190 done | 48 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h10m04s
+[2026-11-09 17:00:56] LAUNCH  [49/190] Petit_N90_S1_0.25_Ete (Petit, 22 loads)
+[2026-11-09 17:00:58]   prep    90->90 nodes, 255->255 edges, 503 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:01:04]   starts  4/4 heuristic starts valid in 5.8 s (portfolio): A1=112.50, A2=112.96, A3=111.96, A4=111.96
+[2026-11-09 17:01:06]   bound   LP 90.14 -> root 109.45 (126 directed, 5 feeder cuts), regional 111.22, best start 111.49, arcs eliminated 92, components 1
+[2026-11-09 17:01:10]   race    optimal at 1.5 s by external_bound, best arm A0, J = 111.22 km
+[2026-11-09 17:01:10] FINISH  Petit_N90_S1_0.25_Ete: OPTIMAL | J = 111.22 km | bound = 111.22 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m12s
+[2026-11-09 17:01:10] STATUS  49/190 done | 49 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h10m18s
+[2026-11-09 17:01:10] LAUNCH  [50/190] Petit_N90_S1_0.25_Hiver (Petit, 22 loads)
+[2026-11-09 17:01:12]   prep    90->90 nodes, 254->254 edges, 503 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:01:30]   starts  0/4 heuristic starts valid in 17.8 s (portfolio): 
+[2026-11-09 17:01:36]   bound   LP 88.92 -> root 95.79 (92 directed, 27 feeder cuts), regional 97.91, best start none, arcs eliminated None, components 1
+[2026-11-09 17:01:43]   race    optimal at 3.5 s by arm_proof, best arm A0, J = 101.50 km
+[2026-11-09 17:01:43] FINISH  Petit_N90_S1_0.25_Hiver: OPTIMAL | J = 101.50 km | bound = 101.50 | rule = arm_proof | best arm = A0 | race 7 s, total 0h00m31s
+[2026-11-09 17:01:43] STATUS  50/190 done | 50 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h10m51s
+[2026-11-09 17:01:43] LAUNCH  [51/190] Petit_N90_S2_0.25_Ete (Petit, 22 loads)
+[2026-11-09 17:01:45]   prep    90->90 nodes, 256->256 edges, 473 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:01:53]   starts  4/4 heuristic starts valid in 8.1 s (portfolio): A1=146.13, A2=146.13, A3=145.92, A4=145.92
+[2026-11-09 17:01:54]   bound   LP 135.99 -> root 142.29 (44 directed, 15 feeder cuts), regional 144.72, best start 145.92, arcs eliminated 96, components 1
+[2026-11-09 17:01:56]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 144.72 km
+[2026-11-09 17:01:56] FINISH  Petit_N90_S2_0.25_Ete: OPTIMAL | J = 144.72 km | bound = 144.72 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m11s
+[2026-11-09 17:01:56] STATUS  51/190 done | 51 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h11m05s
+[2026-11-09 17:01:56] LAUNCH  [52/190] Petit_N90_S2_0.25_Hiver (Petit, 22 loads)
+[2026-11-09 17:01:58]   prep    90->90 nodes, 255->255 edges, 475 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:02:06]   starts  4/4 heuristic starts valid in 7.7 s (portfolio): A1=173.00, A2=173.00, A3=172.09, A4=172.09
+[2026-11-09 17:02:07]   bound   LP 134.01 -> root 145.05 (87 directed, 29 feeder cuts), regional 148.63, best start 162.84, arcs eliminated 2, components 1
+[2026-11-09 17:02:10]   race    optimal at 1.5 s by external_bound, best arm A0, J = 148.63 km
+[2026-11-09 17:02:10] FINISH  Petit_N90_S2_0.25_Hiver: OPTIMAL | J = 148.63 km | bound = 148.63 | rule = external_bound | best arm = A0 | race 2 s, total 0h00m12s
+[2026-11-09 17:02:10] STATUS  52/190 done | 52 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h11m18s
+[2026-11-09 17:02:10] LAUNCH  [53/190] Petit_N90_S3_0.25_Ete (Petit, 22 loads)
+[2026-11-09 17:02:12]   prep    90->90 nodes, 256->256 edges, 471 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:02:22]   starts  4/4 heuristic starts valid in 10.6 s (portfolio): A1=174.10, A2=174.10, A3=166.49, A4=166.49
+[2026-11-09 17:02:25]   bound   LP 135.32 -> root 150.66 (37 directed, 20 feeder cuts), regional 156.74, best start 156.83, arcs eliminated 78, components 1
+[2026-11-09 17:02:28]   race    optimal at 1.5 s by external_bound, best arm A0, J = 156.74 km
+[2026-11-09 17:02:28] FINISH  Petit_N90_S3_0.25_Ete: OPTIMAL | J = 156.74 km | bound = 156.74 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m16s
+[2026-11-09 17:02:28] STATUS  53/190 done | 53 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h11m36s
+[2026-11-09 17:02:28] LAUNCH  [54/190] Petit_N90_S3_0.25_Hiver (Petit, 22 loads)
+[2026-11-09 17:02:30]   prep    90->90 nodes, 257->257 edges, 475 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:02:33]   starts  4/4 heuristic starts valid in 2.6 s (portfolio): A1=200.89, A2=200.89, A3=194.50, A4=192.25
+[2026-11-09 17:02:37]   bound   LP 153.34 -> root 172.20 (60 directed, 46 feeder cuts), regional 180.09, best start 185.84, arcs eliminated 7, components 1
+[2026-11-09 17:02:42]   race    optimal at 1.5 s by external_bound, best arm A0, J = 180.09 km
+[2026-11-09 17:02:42] FINISH  Petit_N90_S3_0.25_Hiver: OPTIMAL | J = 180.09 km | bound = 180.09 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m11s
+[2026-11-09 17:02:42] STATUS  54/190 done | 54 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h11m50s
+[2026-11-09 17:02:42] LAUNCH  [55/190] Moyen_N150_S2_0.15_Ete (Moyen, 22 loads)
+[2026-11-09 17:02:44]   prep    150->150 nodes, 437->437 edges, 844 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:02:53]   starts  4/4 heuristic starts valid in 9.6 s (portfolio): A1=177.22, A2=177.22, A3=172.57, A4=172.57
+[2026-11-09 17:03:02]   bound   LP 123.25 -> root 151.63 (193 directed, 18 feeder cuts), regional 155.01, best start 172.57, arcs eliminated 1, components 1
+[2026-11-09 17:03:45]   race    optimal at 13.0 s by arm_proof, best arm A0, J = 164.31 km
+[2026-11-09 17:03:45] FINISH  Moyen_N150_S2_0.15_Ete: OPTIMAL | J = 164.31 km | bound = 164.31 | rule = arm_proof | best arm = A0 | race 43 s, total 0h01m02s
+[2026-11-09 17:03:45] STATUS  55/190 done | 55 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h12m54s
+[2026-11-09 17:03:45] LAUNCH  [56/190] Moyen_N150_S2_0.15_Hiver (Moyen, 22 loads)
+[2026-11-09 17:03:47]   prep    150->150 nodes, 433->433 edges, 814 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:04:03]   starts  2/4 heuristic starts valid in 15.8 s (portfolio): A3=176.04, A4=174.98
+[2026-11-09 17:04:10]   bound   LP 130.35 -> root 153.11 (134 directed, 38 feeder cuts), regional 155.26, best start 167.48, arcs eliminated 2, components 1
+[2026-11-09 17:05:23]   race    optimal at 50.6 s by arm_proof, best arm A0, J = 161.91 km
+[2026-11-09 17:05:23] FINISH  Moyen_N150_S2_0.15_Hiver: OPTIMAL | J = 161.91 km | bound = 161.91 | rule = arm_proof | best arm = A0 | race 73 s, total 0h01m36s
+[2026-11-09 17:05:23] STATUS  56/190 done | 56 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h14m31s
+[2026-11-09 17:05:23] LAUNCH  [57/190] Moyen_N150_S4_0.15_Ete (Moyen, 22 loads)
+[2026-11-09 17:05:25]   prep    150->150 nodes, 436->436 edges, 805 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:05:28]   starts  4/4 heuristic starts valid in 3.1 s (portfolio): A1=219.78, A2=219.78, A3=215.79, A4=212.96
+[2026-11-09 17:05:34]   bound   LP 168.25 -> root 193.27 (131 directed, 34 feeder cuts), regional 198.96, best start 206.23, arcs eliminated 10, components 1
+[2026-11-09 17:05:38]   race    optimal at 1.8 s by external_bound, best arm A0, J = 198.96 km
+[2026-11-09 17:05:39] FINISH  Moyen_N150_S4_0.15_Ete: OPTIMAL | J = 198.96 km | bound = 198.96 | rule = external_bound | best arm = A0 | race 4 s, total 0h00m14s
+[2026-11-09 17:05:39] STATUS  57/190 done | 57 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h14m47s
+[2026-11-09 17:05:39] LAUNCH  [58/190] Moyen_N150_S4_0.15_Hiver (Moyen, 22 loads)
+[2026-11-09 17:05:41]   prep    150->150 nodes, 437->437 edges, 801 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:05:49]   starts  4/4 heuristic starts valid in 8.1 s (portfolio): A1=192.19, A2=194.06, A3=191.77, A4=188.53
+[2026-11-09 17:05:50]   bound   LP 153.76 -> root 184.50 (112 directed, 51 feeder cuts), regional 186.52, best start 186.52, arcs eliminated 349, components 1
+[2026-11-09 17:05:53]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 186.52 km
+[2026-11-09 17:05:53] FINISH  Moyen_N150_S4_0.15_Hiver: OPTIMAL | J = 186.52 km | bound = 186.52 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m12s
+[2026-11-09 17:05:53] STATUS  58/190 done | 58 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h15m01s
+[2026-11-09 17:05:53] LAUNCH  [59/190] Moyen_N150_S6_0.15_Ete (Moyen, 22 loads)
+[2026-11-09 17:05:55]   prep    150->150 nodes, 435->435 edges, 640 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:05:58]   starts  4/4 heuristic starts valid in 3.3 s (portfolio): A1=196.23, A2=196.23, A3=194.17, A4=194.17
+[2026-11-09 17:05:59]   bound   LP 155.64 -> root 173.07 (65 directed, 26 feeder cuts), regional 173.10, best start 180.87, arcs eliminated 97, components 1
+[2026-11-09 17:06:01]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 173.10 km
+[2026-11-09 17:06:02] FINISH  Moyen_N150_S6_0.15_Ete: OPTIMAL | J = 173.10 km | bound = 173.10 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m07s
+[2026-11-09 17:06:02] STATUS  59/190 done | 59 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h15m10s
+[2026-11-09 17:06:02] LAUNCH  [60/190] Moyen_N150_S6_0.15_Hiver (Moyen, 22 loads)
+[2026-11-09 17:06:03]   prep    150->150 nodes, 433->433 edges, 707 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:06:15]   starts  4/4 heuristic starts valid in 11.2 s (portfolio): A1=284.56, A2=284.56, A3=262.37, A4=261.42
+[2026-11-09 17:06:18]   bound   LP 198.82 -> root 212.91 (59 directed, 32 feeder cuts), regional 225.04, best start 225.41, arcs eliminated 38, components 1
+[2026-11-09 17:06:22]   race    optimal at 1.5 s by external_bound, best arm A0, J = 225.04 km
+[2026-11-09 17:06:22] FINISH  Moyen_N150_S6_0.15_Hiver: OPTIMAL | J = 225.04 km | bound = 225.04 | rule = external_bound | best arm = A0 | race 3 s, total 0h00m18s
+[2026-11-09 17:06:22] STATUS  60/190 done | 60 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h15m30s
+[2026-11-09 17:06:22] LAUNCH  [61/190] Moyen_N150_S2_0.20_Ete (Moyen, 30 loads)
+[2026-11-09 17:06:24]   prep    150->150 nodes, 436->436 edges, 849 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:06:41]   starts  4/4 heuristic starts valid in 17.6 s (portfolio): A1=207.47, A2=207.47, A3=207.30, A4=207.30
+[2026-11-09 17:06:48]   bound   LP 158.37 -> root 184.88 (175 directed, 22 feeder cuts), regional 186.28, best start 193.84, arcs eliminated 20, components 1
+[2026-11-09 17:07:08]   race    optimal at 11.8 s by arm_proof, best arm A0, J = 193.82 km
+[2026-11-09 17:07:08] FINISH  Moyen_N150_S2_0.20_Ete: OPTIMAL | J = 193.82 km | bound = 193.82 | rule = arm_proof | best arm = A0 | race 19 s, total 0h00m44s
+[2026-11-09 17:07:08] STATUS  61/190 done | 61 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h16m16s
+[2026-11-09 17:07:08] LAUNCH  [62/190] Moyen_N150_S2_0.20_Hiver (Moyen, 30 loads)
+[2026-11-09 17:07:10]   prep    150->150 nodes, 434->434 edges, 836 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:07:21]   starts  2/4 heuristic starts valid in 11.8 s (portfolio): A1=223.35, A4=219.14
+[2026-11-09 17:07:29]   bound   LP 146.54 -> root 173.35 (215 directed, 46 feeder cuts), regional 176.12, best start 194.29, arcs eliminated 1, components 1
+[2026-11-09 17:09:47]   race    optimal at 106.8 s by arm_proof, best arm A0, J = 185.03 km
+[2026-11-09 17:09:47] FINISH  Moyen_N150_S2_0.20_Hiver: OPTIMAL | J = 185.03 km | bound = 185.03 | rule = arm_proof | best arm = A0 | race 138 s, total 0h02m37s
+[2026-11-09 17:09:47] STATUS  62/190 done | 62 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h18m55s
+[2026-11-09 17:09:47] LAUNCH  [63/190] Moyen_N150_S4_0.20_Ete (Moyen, 30 loads)
+[2026-11-09 17:09:49]   prep    150->150 nodes, 434->434 edges, 818 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:10:01]   starts  4/4 heuristic starts valid in 11.6 s (portfolio): A1=220.09, A2=225.02, A3=218.42, A4=218.42
+[2026-11-09 17:10:05]   bound   LP 173.90 -> root 201.97 (137 directed, 20 feeder cuts), regional 204.78, best start 210.59, arcs eliminated 38, components 1
+[2026-11-09 17:10:19]   race    optimal at 7.5 s by arm_proof, best arm A0, J = 209.68 km
+[2026-11-09 17:10:19] FINISH  Moyen_N150_S4_0.20_Ete: OPTIMAL | J = 209.68 km | bound = 209.68 | rule = arm_proof | best arm = A0 | race 13 s, total 0h00m29s
+[2026-11-09 17:10:19] STATUS  63/190 done | 63 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h19m27s
+[2026-11-09 17:10:19] LAUNCH  [64/190] Moyen_N150_S4_0.20_Hiver (Moyen, 30 loads)
+[2026-11-09 17:10:21]   prep    150->150 nodes, 435->435 edges, 826 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:10:33]   starts  4/4 heuristic starts valid in 12.2 s (portfolio): A1=268.64, A2=268.64, A3=252.58, A4=252.58
+[2026-11-09 17:10:40]   bound   LP 214.31 -> root 241.71 (147 directed, 58 feeder cuts), regional 244.15, best start 249.79, arcs eliminated 50, components 1
+[2026-11-09 17:10:48]   race    optimal at 4.5 s by arm_proof, best arm A0, J = 247.61 km
+[2026-11-09 17:10:48] FINISH  Moyen_N150_S4_0.20_Hiver: OPTIMAL | J = 247.61 km | bound = 247.61 | rule = arm_proof | best arm = A0 | race 8 s, total 0h00m27s
+[2026-11-09 17:10:48] STATUS  64/190 done | 64 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h19m56s
+[2026-11-09 17:10:48] LAUNCH  [65/190] Moyen_N150_S6_0.20_Ete (Moyen, 30 loads)
+[2026-11-09 17:10:50]   prep    150->150 nodes, 433->433 edges, 766 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:11:11]   starts  0/4 heuristic starts valid in 21.1 s (portfolio): 
+[2026-11-09 17:11:15]   bound   LP 246.64 -> root 278.10 (70 directed, 22 feeder cuts), regional 293.47, best start none, arcs eliminated None, components 1
+[2026-11-09 17:11:20]   race    optimal at 2.3 s by external_bound, best arm A0, J = 293.47 km
+[2026-11-09 17:11:20] FINISH  Moyen_N150_S6_0.20_Ete: OPTIMAL | J = 293.47 km | bound = 293.47 | rule = external_bound | best arm = A0 | race 5 s, total 0h00m30s
+[2026-11-09 17:11:20] STATUS  65/190 done | 65 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h20m29s
+[2026-11-09 17:11:20] LAUNCH  [66/190] Moyen_N150_S6_0.20_Hiver (Moyen, 30 loads)
+[2026-11-09 17:11:22]   prep    150->150 nodes, 433->433 edges, 763 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:11:26]   starts  4/4 heuristic starts valid in 3.5 s (portfolio): A1=298.30, A2=298.30, A3=270.86, A4=270.86
+[2026-11-09 17:11:27]   bound   LP 239.29 -> root 259.67 (92 directed, 49 feeder cuts), regional 260.47, best start 260.47, arcs eliminated 352, components 1
+[2026-11-09 17:11:29]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 260.47 km
+[2026-11-09 17:11:29] FINISH  Moyen_N150_S6_0.20_Hiver: OPTIMAL | J = 260.47 km | bound = 260.47 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m06s
+[2026-11-09 17:11:29] STATUS  66/190 done | 66 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h20m37s
+[2026-11-09 17:11:29] LAUNCH  [67/190] Moyen_N200_S2_0.15_Ete (Moyen, 30 loads)
+[2026-11-09 17:11:31]   prep    200->200 nodes, 585->585 edges, 1146 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:11:40]   starts  4/4 heuristic starts valid in 9.4 s (portfolio): A1=212.17, A2=216.84, A3=205.66, A4=205.66
+[2026-11-09 17:11:47]   bound   LP 144.99 -> root 180.78 (211 directed, 19 feeder cuts), regional 183.86, best start 200.06, arcs eliminated 1, components 1
+[2026-11-09 17:19:01]   race    optimal at 248.7 s by arm_proof, best arm A0, J = 193.06 km
+[2026-11-09 17:19:01] FINISH  Moyen_N200_S2_0.15_Ete: OPTIMAL | J = 193.06 km | bound = 193.06 | rule = arm_proof | best arm = A0 | race 434 s, total 0h07m30s
+[2026-11-09 17:19:01] STATUS  67/190 done | 67 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h28m09s
+[2026-11-09 17:19:01] LAUNCH  [68/190] Moyen_N200_S2_0.15_Hiver (Moyen, 30 loads)
+[2026-11-09 17:19:02]   prep    200->200 nodes, 583->583 edges, 1149 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:19:12]   starts  4/4 heuristic starts valid in 9.7 s (portfolio): A1=180.78, A2=190.76, A3=183.87, A4=180.78
+[2026-11-09 17:19:18]   bound   LP 134.85 -> root 167.80 (192 directed, 54 feeder cuts), regional 169.70, best start 175.07, arcs eliminated 25, components 1
+[2026-11-09 17:19:28]   race    optimal at 6.5 s by arm_proof, best arm A0, J = 171.07 km
+[2026-11-09 17:19:29] FINISH  Moyen_N200_S2_0.15_Hiver: OPTIMAL | J = 171.07 km | bound = 171.07 | rule = arm_proof | best arm = A0 | race 10 s, total 0h00m27s
+[2026-11-09 17:19:29] STATUS  68/190 done | 68 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h28m37s
+[2026-11-09 17:19:29] LAUNCH  [69/190] Moyen_N200_S6_0.15_Ete (Moyen, 30 loads)
+[2026-11-09 17:19:31]   prep    200->200 nodes, 585->585 edges, 1053 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:19:34]   starts  4/4 heuristic starts valid in 3.0 s (portfolio): A1=296.92, A2=296.92, A3=278.68, A4=276.00
+[2026-11-09 17:19:36]   bound   LP 208.37 -> root 249.22 (179 directed, 27 feeder cuts), regional 249.49, best start 251.84, arcs eliminated 388, components 1
+[2026-11-09 17:19:38]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 249.49 km
+[2026-11-09 17:19:39] FINISH  Moyen_N200_S6_0.15_Ete: OPTIMAL | J = 249.49 km | bound = 249.49 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m07s
+[2026-11-09 17:19:39] STATUS  69/190 done | 69 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h28m47s
+[2026-11-09 17:19:39] LAUNCH  [70/190] Moyen_N200_S6_0.15_Hiver (Moyen, 30 loads)
+[2026-11-09 17:19:41]   prep    200->200 nodes, 583->583 edges, 1054 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:19:46]   starts  4/4 heuristic starts valid in 5.2 s (portfolio): A1=278.75, A2=278.75, A3=274.03, A4=274.03
+[2026-11-09 17:19:48]   bound   LP 218.63 -> root 261.68 (121 directed, 61 feeder cuts), regional 263.13, best start 263.58, arcs eliminated 464, components 1
+[2026-11-09 17:19:50]   race    optimal at 1.5 s by arm_proof, best arm A0, J = 263.13 km
+[2026-11-09 17:19:50] FINISH  Moyen_N200_S6_0.15_Hiver: OPTIMAL | J = 263.13 km | bound = 263.13 | rule = arm_proof | best arm = A0 | race 2 s, total 0h00m09s
+[2026-11-09 17:19:50] STATUS  70/190 done | 70 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h28m58s
+[2026-11-09 17:19:50] LAUNCH  [71/190] Moyen_N150_S2_0.25_Ete (Moyen, 38 loads)
+[2026-11-09 17:19:52]   prep    150->150 nodes, 432->432 edges, 831 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:20:10]   starts  4/4 heuristic starts valid in 17.7 s (portfolio): A1=201.55, A2=201.55, A3=195.98, A4=195.98
+[2026-11-09 17:20:15]   bound   LP 143.20 -> root 182.06 (184 directed, 26 feeder cuts), regional 182.83, best start 191.25, arcs eliminated 7, components 1
+[2026-11-09 17:21:23]   race    optimal at 34.1 s by arm_proof, best arm A0, J = 191.14 km
+[2026-11-09 17:21:24] FINISH  Moyen_N150_S2_0.25_Ete: OPTIMAL | J = 191.14 km | bound = 191.14 | rule = arm_proof | best arm = A0 | race 68 s, total 0h01m31s
+[2026-11-09 17:21:24] STATUS  71/190 done | 71 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h30m32s
+[2026-11-09 17:21:24] LAUNCH  [72/190] Moyen_N150_S2_0.25_Hiver (Moyen, 38 loads)
+[2026-11-09 17:21:26]   prep    150->150 nodes, 433->433 edges, 842 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:21:57]   starts  0/4 heuristic starts valid in 31.1 s (portfolio): 
+[2026-11-09 17:22:02]   bound   LP 181.17 -> root 196.06 (109 directed, 59 feeder cuts), regional 204.43, best start none, arcs eliminated None, components 1
+[2026-11-09 17:26:09]   race    optimal at 123.3 s by arm_proof, best arm A0, J = 213.35 km
+[2026-11-09 17:26:09] FINISH  Moyen_N150_S2_0.25_Hiver: OPTIMAL | J = 213.35 km | bound = 213.35 | rule = arm_proof | best arm = A0 | race 247 s, total 0h04m43s
+[2026-11-09 17:26:09] STATUS  72/190 done | 72 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h35m17s
+[2026-11-09 17:26:09] LAUNCH  [73/190] Moyen_N150_S4_0.25_Ete (Moyen, 38 loads)
+[2026-11-09 17:26:11]   prep    150->150 nodes, 434->434 edges, 812 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:26:20]   starts  4/4 heuristic starts valid in 8.7 s (portfolio): A1=295.68, A2=295.68, A3=282.36, A4=282.36
+[2026-11-09 17:26:27]   bound   LP 227.03 -> root 262.91 (203 directed, 42 feeder cuts), regional 265.72, best start 277.49, arcs eliminated 10, components 1
+[2026-11-09 17:26:44]   race    optimal at 13.0 s by arm_proof, best arm A0, J = 273.61 km
+[2026-11-09 17:26:45] FINISH  Moyen_N150_S4_0.25_Ete: OPTIMAL | J = 273.61 km | bound = 273.61 | rule = arm_proof | best arm = A0 | race 17 s, total 0h00m33s
+[2026-11-09 17:26:45] STATUS  73/190 done | 73 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h35m53s
+[2026-11-09 17:26:45] LAUNCH  [74/190] Moyen_N150_S4_0.25_Hiver (Moyen, 38 loads)
+[2026-11-09 17:26:46]   prep    150->150 nodes, 435->435 edges, 824 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:26:55]   starts  4/4 heuristic starts valid in 8.3 s (portfolio): A1=304.23, A2=304.23, A3=287.54, A4=287.54
+[2026-11-09 17:27:00]   bound   LP 249.59 -> root 265.43 (64 directed, 60 feeder cuts), regional 269.09, best start 273.36, arcs eliminated 37, components 1
+[2026-11-09 17:27:09]   race    optimal at 5.3 s by arm_proof, best arm A0, J = 272.49 km
+[2026-11-09 17:27:10] FINISH  Moyen_N150_S4_0.25_Hiver: OPTIMAL | J = 272.49 km | bound = 272.49 | rule = arm_proof | best arm = A0 | race 9 s, total 0h00m23s
+[2026-11-09 17:27:10] STATUS  74/190 done | 74 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h36m18s
+[2026-11-09 17:27:10] LAUNCH  [75/190] Moyen_N150_S6_0.25_Ete (Moyen, 38 loads)
+[2026-11-09 17:27:11]   prep    150->150 nodes, 434->434 edges, 770 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:27:23]   starts  4/4 heuristic starts valid in 11.7 s (portfolio): A1=365.67, A2=365.67, A3=355.31, A4=355.31
+[2026-11-09 17:27:27]   bound   LP 279.48 -> root 297.48 (99 directed, 61 feeder cuts), regional 315.68, best start 343.85, arcs eliminated 0, components 1
+[2026-11-09 17:27:49]   race    optimal at 11.5 s by arm_proof, best arm A0, J = 338.43 km
+[2026-11-09 17:27:49] FINISH  Moyen_N150_S6_0.25_Ete: OPTIMAL | J = 338.43 km | bound = 338.43 | rule = arm_proof | best arm = A0 | race 22 s, total 0h00m38s
+[2026-11-09 17:27:49] STATUS  75/190 done | 75 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h36m57s
+[2026-11-09 17:27:49] LAUNCH  [76/190] Moyen_N250_S2_0.15_Ete (Moyen, 38 loads)
+[2026-11-09 17:27:51]   prep    250->250 nodes, 735->735 edges, 1450 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:28:14]   starts  4/4 heuristic starts valid in 23.6 s (portfolio): A1=225.23, A2=218.61, A3=212.79, A4=212.79
+[2026-11-09 17:28:23]   bound   LP 152.33 -> root 191.53 (413 directed, 18 feeder cuts), regional 191.87, best start 212.52, arcs eliminated 0, components 1
+[2026-11-09 17:29:05]   race    optimal at 20.5 s by arm_proof, best arm A0, J = 196.41 km
+[2026-11-09 17:29:05] FINISH  Moyen_N250_S2_0.15_Ete: OPTIMAL | J = 196.41 km | bound = 196.41 | rule = arm_proof | best arm = A0 | race 42 s, total 0h01m15s
+[2026-11-09 17:29:05] STATUS  76/190 done | 76 optimal | 0 infeasible | 0/5 time limits | 0 memory stops | 0 errors | elapsed 0h38m14s
+[2026-11-09 17:29:05] LAUNCH  [77/190] Moyen_N250_S2_0.15_Hiver (Moyen, 38 loads)
+[2026-11-09 17:29:07]   prep    250->250 nodes, 732->732 edges, 1447 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:29:33]   starts  4/4 heuristic starts valid in 26.1 s (portfolio): A1=252.20, A2=252.20, A3=247.79, A4=247.79
+[2026-11-09 17:29:42]   bound   LP 193.28 -> root 221.99 (365 directed, 72 feeder cuts), regional 225.16, best start 247.70, arcs eliminated 0, components 1
+[2026-11-09 17:49:44]   race    no proof at 1202 s: best J = 234.54, bound = 231.98, gap = 1.09%
+[2026-11-09 17:49:44] FINISH  Moyen_N250_S2_0.15_Hiver: TIME_LIMIT | J = 234.54 km | bound = 231.98 | rule = None | best arm = A0 | race 1202 s, total 0h20m37s
+[2026-11-09 17:49:44] STATUS  77/190 done | 76 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 0h58m52s
+[2026-11-09 17:49:44] LAUNCH  [78/190] Moyen_N250_S4_0.15_Ete (Moyen, 38 loads)
+[2026-11-09 17:49:46]   prep    250->250 nodes, 732->732 edges, 1429 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:50:14]   starts  4/4 heuristic starts valid in 28.2 s (portfolio): A1=332.15, A2=332.15, A3=303.86, A4=303.86
+[2026-11-09 17:50:25]   bound   LP 229.61 -> root 270.23 (332 directed, 46 feeder cuts), regional 273.82, best start 285.98, arcs eliminated 6, components 1
+[2026-11-09 17:54:12]   race    optimal at 124.6 s by arm_proof, best arm A0, J = 283.37 km
+[2026-11-09 17:54:12] FINISH  Moyen_N250_S4_0.15_Ete: OPTIMAL | J = 283.37 km | bound = 283.37 | rule = arm_proof | best arm = A0 | race 226 s, total 0h04m26s
+[2026-11-09 17:54:12] STATUS  78/190 done | 77 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h03m20s
+[2026-11-09 17:54:12] LAUNCH  [79/190] Moyen_N250_S4_0.15_Hiver (Moyen, 38 loads)
+[2026-11-09 17:54:13]   prep    250->250 nodes, 731->731 edges, 1413 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:54:33]   starts  4/4 heuristic starts valid in 19.7 s (portfolio): A1=307.94, A2=308.38, A3=289.62, A4=289.62
+[2026-11-09 17:54:44]   bound   LP 235.59 -> root 275.14 (269 directed, 58 feeder cuts), regional 276.40, best start 285.18, arcs eliminated 21, components 1
+[2026-11-09 17:58:33]   race    optimal at 114.1 s by arm_proof, best arm A0, J = 283.20 km
+[2026-11-09 17:58:34] FINISH  Moyen_N250_S4_0.15_Hiver: OPTIMAL | J = 283.20 km | bound = 283.20 | rule = arm_proof | best arm = A0 | race 229 s, total 0h04m20s
+[2026-11-09 17:58:34] STATUS  79/190 done | 78 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h07m42s
+[2026-11-09 17:58:34] LAUNCH  [80/190] Moyen_N250_S6_0.15_Ete (Moyen, 38 loads)
+[2026-11-09 17:58:35]   prep    250->250 nodes, 733->733 edges, 1359 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 17:58:56]   starts  4/4 heuristic starts valid in 20.6 s (portfolio): A1=382.48, A2=382.48, A3=371.27, A4=371.27
+[2026-11-09 17:59:08]   bound   LP 276.39 -> root 342.82 (254 directed, 73 feeder cuts), regional 346.83, best start 369.91, arcs eliminated 0, components 1
+[2026-11-09 18:19:10]   race    optimal at 683.7 s by arm_proof, best arm A0, J = 365.69 km
+[2026-11-09 18:19:11] FINISH  Moyen_N250_S6_0.15_Ete: OPTIMAL | J = 365.69 km | bound = 365.69 | rule = arm_proof | best arm = A0 | race 1202 s, total 0h20m35s
+[2026-11-09 18:19:11] STATUS  80/190 done | 79 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h28m19s
+[2026-11-09 18:19:11] LAUNCH  [81/190] Moyen_N250_S6_0.15_Hiver (Moyen, 38 loads)
+[2026-11-09 18:19:12]   prep    250->250 nodes, 732->732 edges, 1307 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:19:27]   starts  4/4 heuristic starts valid in 15.2 s (portfolio): A1=324.50, A2=325.85, A3=291.05, A4=291.05
+[2026-11-09 18:19:34]   bound   LP 228.85 -> root 281.24 (218 directed, 79 feeder cuts), regional 282.80, best start 289.69, arcs eliminated 42, components 1
+[2026-11-09 18:19:52]   race    optimal at 13.5 s by arm_proof, best arm A0, J = 287.96 km
+[2026-11-09 18:19:52] FINISH  Moyen_N250_S6_0.15_Hiver: OPTIMAL | J = 287.96 km | bound = 287.96 | rule = arm_proof | best arm = A0 | race 17 s, total 0h00m40s
+[2026-11-09 18:19:52] STATUS  81/190 done | 80 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h29m00s
+[2026-11-09 18:19:52] LAUNCH  [82/190] Moyen_N200_S2_0.20_Ete (Moyen, 40 loads)
+[2026-11-09 18:19:53]   prep    200->200 nodes, 585->585 edges, 1149 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:20:19]   starts  4/4 heuristic starts valid in 25.5 s (portfolio): A1=219.18, A2=224.24, A3=223.37, A4=219.18
+[2026-11-09 18:20:27]   bound   LP 148.60 -> root 196.08 (277 directed, 23 feeder cuts), regional 197.22, best start 210.86, arcs eliminated 2, components 1
+[2026-11-09 18:39:54]   race    optimal at 637.2 s by arm_proof, best arm A0, J = 204.88 km
+[2026-11-09 18:39:54] FINISH  Moyen_N200_S2_0.20_Ete: OPTIMAL | J = 204.88 km | bound = 204.88 | rule = arm_proof | best arm = A0 | race 1166 s, total 0h20m01s
+[2026-11-09 18:39:54] STATUS  82/190 done | 81 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h49m02s
+[2026-11-09 18:39:54] LAUNCH  [83/190] Moyen_N200_S2_0.20_Hiver (Moyen, 40 loads)
+[2026-11-09 18:39:55]   prep    200->200 nodes, 587->587 edges, 1153 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:40:14]   starts  4/4 heuristic starts valid in 18.5 s (portfolio): A1=226.62, A2=270.28, A3=264.95, A4=226.62
+[2026-11-09 18:40:21]   bound   LP 186.14 -> root 209.66 (345 directed, 62 feeder cuts), regional 213.50, best start 217.93, arcs eliminated 19, components 1
+[2026-11-09 18:45:09]   race    optimal at 185.4 s by arm_proof, best arm A0, J = 217.66 km
+[2026-11-09 18:45:10] FINISH  Moyen_N200_S2_0.20_Hiver: OPTIMAL | J = 217.66 km | bound = 217.66 | rule = arm_proof | best arm = A0 | race 288 s, total 0h05m14s
+[2026-11-09 18:45:10] STATUS  83/190 done | 82 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h54m18s
+[2026-11-09 18:45:10] LAUNCH  [84/190] Moyen_N200_S4_0.20_Ete (Moyen, 40 loads)
+[2026-11-09 18:45:11]   prep    200->200 nodes, 581->581 edges, 1048 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:45:28]   starts  4/4 heuristic starts valid in 17.3 s (portfolio): A1=372.76, A2=372.76, A3=333.71, A4=333.71
+[2026-11-09 18:45:34]   bound   LP 241.25 -> root 270.35 (154 directed, 43 feeder cuts), regional 277.74, best start 331.35, arcs eliminated 0, components 1
+[2026-11-09 18:46:03]   race    optimal at 13.8 s by arm_proof, best arm A0, J = 301.68 km
+[2026-11-09 18:46:04] FINISH  Moyen_N200_S4_0.20_Ete: OPTIMAL | J = 301.68 km | bound = 301.68 | rule = arm_proof | best arm = A0 | race 29 s, total 0h00m52s
+[2026-11-09 18:46:04] STATUS  84/190 done | 83 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h55m12s
+[2026-11-09 18:46:04] LAUNCH  [85/190] Moyen_N200_S4_0.20_Hiver (Moyen, 40 loads)
+[2026-11-09 18:46:05]   prep    200->200 nodes, 586->586 edges, 1050 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:46:33]   starts  4/4 heuristic starts valid in 28.2 s (portfolio): A1=386.28, A2=386.28, A3=386.28, A4=386.28
+[2026-11-09 18:46:40]   bound   LP 295.92 -> root 323.72 (164 directed, 85 feeder cuts), regional 332.99, best start 373.13, arcs eliminated 0, components 1
+[2026-11-09 18:46:45]   race    optimal at 2.8 s by arm_proof, best arm A0, J = 334.00 km
+[2026-11-09 18:46:45] FINISH  Moyen_N200_S4_0.20_Hiver: OPTIMAL | J = 334.00 km | bound = 334.00 | rule = arm_proof | best arm = A0 | race 5 s, total 0h00m40s
+[2026-11-09 18:46:45] STATUS  85/190 done | 84 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h55m54s
+[2026-11-09 18:46:45] LAUNCH  [86/190] Moyen_N200_S6_0.20_Ete (Moyen, 40 loads)
+[2026-11-09 18:46:47]   prep    200->200 nodes, 583->583 edges, 1083 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:47:11]   starts  4/4 heuristic starts valid in 24.0 s (portfolio): A1=336.24, A2=336.24, A3=332.22, A4=328.56
+[2026-11-09 18:47:16]   bound   LP 261.35 -> root 296.89 (127 directed, 25 feeder cuts), regional 298.15, best start 323.22, arcs eliminated 1, components 1
+[2026-11-09 18:50:22]   race    optimal at 92.5 s by arm_proof, best arm A0, J = 316.02 km
+[2026-11-09 18:50:22] FINISH  Moyen_N200_S6_0.20_Ete: OPTIMAL | J = 316.02 km | bound = 316.02 | rule = arm_proof | best arm = A0 | race 185 s, total 0h03m35s
+[2026-11-09 18:50:22] STATUS  86/190 done | 85 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 1h59m30s
+[2026-11-09 18:50:22] LAUNCH  [87/190] Moyen_N200_S6_0.20_Hiver (Moyen, 40 loads)
+[2026-11-09 18:50:23]   prep    200->200 nodes, 586->586 edges, 1075 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:50:40]   starts  4/4 heuristic starts valid in 17.0 s (portfolio): A1=360.26, A2=360.26, A3=337.97, A4=337.97
+[2026-11-09 18:50:48]   bound   LP 275.67 -> root 314.17 (171 directed, 70 feeder cuts), regional 317.42, best start 323.08, arcs eliminated 53, components 1
+[2026-11-09 18:50:57]   race    optimal at 4.5 s by arm_proof, best arm A0, J = 321.43 km
+[2026-11-09 18:50:57] FINISH  Moyen_N200_S6_0.20_Hiver: OPTIMAL | J = 321.43 km | bound = 321.43 | rule = arm_proof | best arm = A0 | race 8 s, total 0h00m34s
+[2026-11-09 18:50:57] STATUS  87/190 done | 86 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 2h00m05s
+[2026-11-09 18:50:57] LAUNCH  [88/190] Moyen_N200_S2_0.25_Ete (Moyen, 50 loads)
+[2026-11-09 18:50:59]   prep    200->200 nodes, 584->584 edges, 1155 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:51:26]   starts  4/4 heuristic starts valid in 27.3 s (portfolio): A1=224.97, A2=224.97, A3=222.18, A4=222.18
+[2026-11-09 18:51:33]   bound   LP 185.05 -> root 208.28 (233 directed, 34 feeder cuts), regional 211.14, best start 222.18, arcs eliminated 4, components 1
+[2026-11-09 18:57:04]   race    optimal at 164.8 s by arm_proof, best arm A0, J = 217.84 km
+[2026-11-09 18:57:04] FINISH  Moyen_N200_S2_0.25_Ete: OPTIMAL | J = 217.84 km | bound = 217.84 | rule = arm_proof | best arm = A0 | race 330 s, total 0h06m05s
+[2026-11-09 18:57:04] STATUS  88/190 done | 87 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 2h06m12s
+[2026-11-09 18:57:04] LAUNCH  [89/190] Moyen_N200_S2_0.25_Hiver (Moyen, 50 loads)
+[2026-11-09 18:57:05]   prep    200->200 nodes, 579->579 edges, 1144 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 18:57:57]   starts  0/4 heuristic starts valid in 51.7 s (portfolio): 
+[2026-11-09 18:58:03]   bound   LP 205.79 -> root 225.60 (165 directed, 79 feeder cuts), regional 227.05, best start none, arcs eliminated None, components 1
+[2026-11-09 19:47:48]   race    machine suspended: the run is discarded and the instance will be restarted
+[2026-11-09 19:47:49]   retry   Moyen_N200_S2_0.25_Hiver: machine suspended during the run
+[2026-11-09 19:48:19] LAUNCH  [89/190] Moyen_N200_S2_0.25_Hiver (Moyen, 50 loads), attempt 2
+[2026-11-09 19:48:21]   prep    200->200 nodes, 579->579 edges, 1144 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 19:49:17]   starts  0/4 heuristic starts valid in 56.0 s (portfolio): 
+[2026-11-09 19:49:23]   bound   LP 205.79 -> root 225.60 (165 directed, 79 feeder cuts), regional 227.05, best start none, arcs eliminated None, components 1
+[2026-11-09 19:55:37]   race    optimal at 249.0 s by arm_proof, best arm A0, J = 236.65 km
+[2026-11-09 19:55:37] FINISH  Moyen_N200_S2_0.25_Hiver: OPTIMAL | J = 236.65 km | bound = 236.65 | rule = arm_proof | best arm = A0 | race 374 s, total 0h07m17s
+[2026-11-09 19:55:37] STATUS  89/190 done | 88 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 3h04m46s
+[2026-11-09 19:55:37] LAUNCH  [90/190] Moyen_N200_S4_0.25_Ete (Moyen, 50 loads)
+[2026-11-09 19:55:39]   prep    200->200 nodes, 585->585 edges, 1049 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 19:56:13]   starts  4/4 heuristic starts valid in 34.4 s (portfolio): A1=445.18, A2=445.77, A3=435.16, A4=435.16
+[2026-11-09 19:56:17]   bound   LP 338.73 -> root 353.68 (118 directed, 63 feeder cuts), regional 376.44, best start 419.98, arcs eliminated 0, components 1
+[2026-11-09 19:58:43]   race    optimal at 122.1 s by arm_proof, best arm A0, J = 407.23 km
+[2026-11-09 19:58:43] FINISH  Moyen_N200_S4_0.25_Ete: OPTIMAL | J = 407.23 km | bound = 407.23 | rule = arm_proof | best arm = A0 | race 146 s, total 0h03m04s
+[2026-11-09 19:58:43] STATUS  90/190 done | 89 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 3h07m52s
+[2026-11-09 19:58:43] LAUNCH  [91/190] Moyen_N200_S6_0.25_Ete (Moyen, 50 loads)
+[2026-11-09 19:58:45]   prep    200->200 nodes, 585->585 edges, 1088 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 19:59:07]   starts  4/4 heuristic starts valid in 21.7 s (portfolio): A1=421.19, A2=421.19, A3=408.31, A4=408.31
+[2026-11-09 19:59:17]   bound   LP 324.96 -> root 360.10 (145 directed, 59 feeder cuts), regional 368.43, best start 397.88, arcs eliminated 0, components 1
+[2026-11-09 20:00:05]   race    optimal at 16.8 s by arm_proof, best arm A0, J = 382.92 km
+[2026-11-09 20:00:05] FINISH  Moyen_N200_S6_0.25_Ete: OPTIMAL | J = 382.92 km | bound = 382.92 | rule = arm_proof | best arm = A0 | race 47 s, total 0h01m20s
+[2026-11-09 20:00:05] STATUS  91/190 done | 90 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 3h09m14s
+[2026-11-09 20:00:05] LAUNCH  [92/190] Moyen_N200_S6_0.25_Hiver (Moyen, 50 loads)
+[2026-11-09 20:00:07]   prep    200->200 nodes, 581->581 edges, 1085 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 20:00:29]   starts  4/4 heuristic starts valid in 21.5 s (portfolio): A1=388.48, A2=388.48, A3=368.41, A4=368.41
+[2026-11-09 20:00:34]   bound   LP 321.03 -> root 353.57 (129 directed, 102 feeder cuts), regional 356.90, best start 367.98, arcs eliminated 8, components 1
+[2026-11-09 20:01:05]   race    optimal at 10.8 s by arm_proof, best arm A0, J = 367.89 km
+[2026-11-09 20:01:05] FINISH  Moyen_N200_S6_0.25_Hiver: OPTIMAL | J = 367.89 km | bound = 367.89 | rule = arm_proof | best arm = A0 | race 30 s, total 0h00m58s
+[2026-11-09 20:01:05] STATUS  92/190 done | 91 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 3h10m13s
+[2026-11-09 20:01:05] LAUNCH  [93/190] Moyen_N250_S2_0.20_Ete (Moyen, 50 loads)
+[2026-11-09 20:01:07]   prep    250->250 nodes, 733->733 edges, 1446 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 20:01:28]   starts  4/4 heuristic starts valid in 21.1 s (portfolio): A1=237.62, A2=237.62, A3=222.05, A4=222.05
+[2026-11-09 20:01:39]   bound   LP 171.07 -> root 211.68 (274 directed, 30 feeder cuts), regional 213.22, best start 222.05, arcs eliminated 10, components 1
+[2026-11-09 20:19:02]   race    optimal at 785.5 s by arm_proof, best arm A0, J = 220.77 km
+[2026-11-09 20:19:02] FINISH  Moyen_N250_S2_0.20_Ete: OPTIMAL | J = 220.77 km | bound = 220.77 | rule = arm_proof | best arm = A0 | race 1042 s, total 0h17m55s
+[2026-11-09 20:19:02] STATUS  93/190 done | 92 optimal | 0 infeasible | 1/5 time limits | 0 memory stops | 0 errors | elapsed 3h28m10s
+[2026-11-09 20:19:02] LAUNCH  [94/190] Moyen_N250_S2_0.20_Hiver (Moyen, 50 loads)
+[2026-11-09 20:19:04]   prep    250->250 nodes, 730->730 edges, 1439 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 20:20:10]   starts  0/4 heuristic starts valid in 66.1 s (portfolio): 
+[2026-11-09 20:20:19]   bound   LP 200.52 -> root 229.47 (415 directed, 67 feeder cuts), regional 231.91, best start none, arcs eliminated None, components 1
+[2026-11-09 20:40:21]   race    no proof at 1202 s: best J = 243.25, bound = 238.76, gap = 1.85%
+[2026-11-09 20:40:22] FINISH  Moyen_N250_S2_0.20_Hiver: TIME_LIMIT | J = 243.25 km | bound = 238.76 | rule = None | best arm = A0 | race 1202 s, total 0h21m17s
+[2026-11-09 20:40:22] STATUS  94/190 done | 92 optimal | 0 infeasible | 2/5 time limits | 0 memory stops | 0 errors | elapsed 3h49m30s
+[2026-11-09 20:40:22] LAUNCH  [95/190] Moyen_N250_S4_0.20_Ete (Moyen, 50 loads)
+[2026-11-09 20:40:23]   prep    250->250 nodes, 729->729 edges, 1400 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 20:40:46]   starts  4/4 heuristic starts valid in 22.6 s (portfolio): A1=322.58, A2=322.58, A3=318.65, A4=318.65
+[2026-11-09 20:40:54]   bound   LP 255.25 -> root 308.17 (353 directed, 65 feeder cuts), regional 310.71, best start 316.15, arcs eliminated 45, components 1
+[2026-11-09 20:43:32]   race    optimal at 118.1 s by arm_proof, best arm A0, J = 315.92 km
+[2026-11-09 20:43:33] FINISH  Moyen_N250_S4_0.20_Ete: OPTIMAL | J = 315.92 km | bound = 315.92 | rule = arm_proof | best arm = A0 | race 158 s, total 0h03m09s
+[2026-11-09 20:43:33] STATUS  95/190 done | 93 optimal | 0 infeasible | 2/5 time limits | 0 memory stops | 0 errors | elapsed 3h52m41s
+[2026-11-09 20:43:33] LAUNCH  [96/190] Moyen_N250_S4_0.20_Hiver (Moyen, 50 loads)
+[2026-11-09 20:43:34]   prep    250->250 nodes, 733->733 edges, 1413 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 20:44:11]   starts  4/4 heuristic starts valid in 37.0 s (portfolio): A1=360.41, A2=360.41, A3=355.22, A4=355.22
+[2026-11-09 20:44:23]   bound   LP 286.92 -> root 325.05 (275 directed, 102 feeder cuts), regional 327.33, best start 346.14, arcs eliminated 3, components 1
+[2026-11-09 22:09:57]   race    machine suspended: the run is discarded and the instance will be restarted
+[2026-11-09 22:09:58]   retry   Moyen_N250_S4_0.20_Hiver: machine suspended during the run
+[2026-11-09 22:10:28] LAUNCH  [96/190] Moyen_N250_S4_0.20_Hiver (Moyen, 50 loads), attempt 2
+[2026-11-09 22:10:30]   retry   Moyen_N250_S4_0.20_Hiver: no result, exit code 0x1
+[2026-11-09 22:11:00] LAUNCH  [96/190] Moyen_N250_S4_0.20_Hiver (Moyen, 50 loads), attempt 3
+[2026-11-09 22:11:02]   retry   Moyen_N250_S4_0.20_Hiver: no result, exit code 0x1
+[2026-11-09 22:11:02] FINISH  Moyen_N250_S4_0.20_Hiver: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 1h27m29s
+[2026-11-09 22:11:02] STATUS  96/190 done | 93 optimal | 0 infeasible | 2/5 time limits | 0 memory stops | 1 errors | elapsed 5h20m10s
+[2026-11-09 22:11:02] LAUNCH  [97/190] Moyen_N250_S6_0.20_Ete (Moyen, 50 loads)
+[2026-11-09 22:11:05]   retry   Moyen_N250_S6_0.20_Ete: no result, exit code 0x1
+[2026-11-09 22:11:35] LAUNCH  [97/190] Moyen_N250_S6_0.20_Ete (Moyen, 50 loads), attempt 2
+[2026-11-09 22:12:20]   retry   Moyen_N250_S6_0.20_Ete: no result, exit code 0x1
+[2026-11-09 22:12:50] LAUNCH  [97/190] Moyen_N250_S6_0.20_Ete (Moyen, 50 loads), attempt 3
+[2026-11-09 22:13:02]   retry   Moyen_N250_S6_0.20_Ete: no result, exit code 0x1
+[2026-11-09 22:13:02] FINISH  Moyen_N250_S6_0.20_Ete: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h01m59s
+[2026-11-09 22:13:02] STATUS  97/190 done | 93 optimal | 0 infeasible | 2/5 time limits | 0 memory stops | 2 errors | elapsed 5h22m10s
+[2026-11-09 22:13:02] LAUNCH  [98/190] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads)
+[2026-11-09 22:13:44]   retry   Moyen_N250_S6_0.20_Hiver: no result, exit code 0x1
+[2026-11-09 22:14:14] LAUNCH  [98/190] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads), attempt 2
+[2026-11-09 22:14:47]   retry   Moyen_N250_S6_0.20_Hiver: no result, exit code 0x1
+[2026-11-09 22:15:17] LAUNCH  [98/190] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads), attempt 3
+[2026-11-09 22:15:39]   retry   Moyen_N250_S6_0.20_Hiver: no result, exit code 0x1
+[2026-11-09 22:15:39] FINISH  Moyen_N250_S6_0.20_Hiver: ERROR | J = none km | bound = none | rule = None | best arm = None | race 0 s, total 0h02m37s
+[2026-11-09 22:15:39] STATUS  98/190 done | 93 optimal | 0 infeasible | 2/5 time limits | 0 memory stops | 3 errors | elapsed 5h24m47s
+[2026-11-09 22:15:39] LAUNCH  [99/190] Moyen_N250_S2_0.25_Ete (Moyen, 62 loads)
+[2026-11-09 22:16:06]   retry   Moyen_N250_S2_0.25_Ete: no result, exit code 0x1
+[2026-11-09 22:16:36] LAUNCH  [99/190] Moyen_N250_S2_0.25_Ete (Moyen, 62 loads), attempt 2
+[2026-11-09 22:16:38]   prep    250->250 nodes, 733->733 edges, 1444 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 22:17:09]   starts  4/4 heuristic starts valid in 31.2 s (portfolio): A1=282.38, A2=278.57, A3=272.52, A4=272.52
+[2026-11-09 22:17:20]   bound   LP 189.21 -> root 232.51 (435 directed, 31 feeder cuts), regional 234.21, best start 264.79, arcs eliminated 0, components 1
+[2026-11-09 22:37:23]   race    no proof at 1202 s: best J = 249.80, bound = 240.03, gap = 3.91%
+[2026-11-09 22:37:23] FINISH  Moyen_N250_S2_0.25_Ete: TIME_LIMIT | J = 249.80 km | bound = 240.03 | rule = None | best arm = A0 | race 1202 s, total 0h20m45s
+[2026-11-09 22:37:23] STATUS  99/190 done | 93 optimal | 0 infeasible | 3/5 time limits | 0 memory stops | 3 errors | elapsed 5h46m31s
+[2026-11-09 22:37:23] LAUNCH  [100/190] Moyen_N250_S2_0.25_Hiver (Moyen, 62 loads)
+[2026-11-09 22:37:25]   prep    250->250 nodes, 733->733 edges, 1447 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 22:38:43]   starts  0/4 heuristic starts valid in 78.3 s (portfolio): 
+[2026-11-09 22:38:53]   bound   LP 254.70 -> root 286.49 (339 directed, 93 feeder cuts), regional 289.34, best start none, arcs eliminated None, components 1
+[2026-11-09 22:56:18]   race    optimal at 522.0 s by arm_proof, best arm A0, J = 298.54 km
+[2026-11-09 22:56:18] FINISH  Moyen_N250_S2_0.25_Hiver: OPTIMAL | J = 298.54 km | bound = 298.54 | rule = arm_proof | best arm = A0 | race 1045 s, total 0h18m53s
+[2026-11-09 22:56:18] STATUS  100/190 done | 94 optimal | 0 infeasible | 3/5 time limits | 0 memory stops | 3 errors | elapsed 6h05m26s
+[2026-11-09 22:56:18] LAUNCH  [101/190] Moyen_N250_S4_0.25_Ete (Moyen, 62 loads)
+[2026-11-09 22:56:20]   prep    250->250 nodes, 731->731 edges, 1415 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-09 22:56:48]   starts  4/4 heuristic starts valid in 27.9 s (portfolio): A1=395.69, A2=430.50, A3=387.25, A4=387.25
+[2026-11-09 22:57:02]   bound   LP 297.89 -> root 341.95 (408 directed, 53 feeder cuts), regional 346.10, best start 378.17, arcs eliminated 0, components 1
+[2026-11-09 23:09:47]   retry   Moyen_N250_S4_0.25_Ete: no result, exit code 0x40010004
+[2026-11-10 01:20:27] NOTE    Campaign process lost in the reboot of 2026-11-09 23:10. The 3 ERROR records of 22:11-22:15 (Moyen_N250_S4_0.20_Hiver, Moyen_N250_S6_0.20_Ete, Moyen_N250_S6_0.20_Hiver) were Gurobi licence failures after a standby, not solver results: removed and queued again with Moyen_N250_S4_0.25_Ete.
+[2026-11-10 01:20:45] ========================================================================================
+[2026-11-10 01:20:45] CAMPAIGN START: 190 instances in order (Petit, Moyen, Grand, TrèsGrand), 6 arms of 2 threads, 1200 s race limit. Stop after 5 time limits.
+[2026-11-10 01:20:45] Validation passed: 62 checks (validation.csv). Already done and skipped: 97.
+[2026-11-10 01:21:02] LAUNCH [96/190] Moyen_N250_S4_0.20_Hiver (Moyen, 50 loads)
+[2026-11-10 01:21:04]   prep    250->250 nodes, 733->733 edges, 1413 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-10 01:21:37]   starts  4/4 heuristic starts valid in 32.6 s (portfolio): A1=360.41, A2=360.41, A3=355.22, A4=355.22
+[2026-11-10 01:21:47]   bound   LP 286.92 -> root 325.05 (275 directed, 102 feeder cuts), regional 327.57, best start 346.14, arcs eliminated 3, components 1
+[2026-11-10 01:37:45]   race    optimal at 596.9 s by arm_proof, best arm A0, J = 336.92 km
+[2026-11-10 01:37:45] FINISH  Moyen_N250_S4_0.20_Hiver: OPTIMAL | J = 336.92 km | bound = 336.92 | rule = arm_proof | best arm = A0 | race 957 s, total 0h16m41s
+[2026-11-10 01:37:45] STATUS  98/190 done | 95 optimal | 0 infeasible | 3/5 time limits | 0 memory stops | 0 errors | elapsed 0h17m07s
+[2026-11-10 01:37:45] LAUNCH [97/190] Moyen_N250_S6_0.20_Ete (Moyen, 50 loads)
+[2026-11-10 01:37:47]   prep    250->250 nodes, 733->733 edges, 1365 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-10 01:38:16]   starts  4/4 heuristic starts valid in 29.7 s (portfolio): A1=417.60, A2=417.60, A3=403.53, A4=403.53
+[2026-11-10 01:38:24]   bound   LP 328.72 -> root 362.52 (309 directed, 85 feeder cuts), regional 365.64, best start 398.14, arcs eliminated 0, components 1
+[2026-11-10 01:41:12]   race    optimal at 110.6 s by arm_proof, best arm A0, J = 387.37 km
+[2026-11-10 01:41:13] FINISH  Moyen_N250_S6_0.20_Ete: OPTIMAL | J = 387.37 km | bound = 387.37 | rule = arm_proof | best arm = A0 | race 168 s, total 0h03m26s
+[2026-11-10 01:41:13] STATUS  99/190 done | 96 optimal | 0 infeasible | 3/5 time limits | 0 memory stops | 0 errors | elapsed 0h20m34s
+[2026-11-10 01:41:13] LAUNCH [98/190] Moyen_N250_S6_0.20_Hiver (Moyen, 50 loads)
+[2026-11-10 01:41:14]   prep    250->250 nodes, 734->734 edges, 1326 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-10 01:41:36]   starts  4/4 heuristic starts valid in 22.6 s (portfolio): A1=420.78, A2=464.01, A3=420.00, A4=420.00
+[2026-11-10 01:41:50]   bound   LP 308.57 -> root 351.23 (247 directed, 100 feeder cuts), regional 362.22, best start 375.58, arcs eliminated 0, components 1
+[2026-11-10 01:43:24]   race    optimal at 58.0 s by arm_proof, best arm A0, J = 364.87 km
+[2026-11-10 01:43:24] FINISH  Moyen_N250_S6_0.20_Hiver: OPTIMAL | J = 364.87 km | bound = 364.87 | rule = arm_proof | best arm = A0 | race 93 s, total 0h02m10s
+[2026-11-10 01:43:24] STATUS  100/190 done | 97 optimal | 0 infeasible | 3/5 time limits | 0 memory stops | 0 errors | elapsed 0h22m46s
+[2026-11-10 01:43:24] LAUNCH [101/190] Moyen_N250_S4_0.25_Ete (Moyen, 62 loads)
+[2026-11-10 01:43:26]   prep    250->250 nodes, 731->731 edges, 1415 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-10 01:43:49]   starts  4/4 heuristic starts valid in 23.0 s (portfolio): A1=395.69, A2=430.50, A3=387.25, A4=387.25
+[2026-11-10 01:44:03]   bound   LP 297.89 -> root 341.95 (408 directed, 53 feeder cuts), regional 346.10, best start 378.17, arcs eliminated 0, components 1
+[2026-11-10 02:04:05]   race    no proof at 1202 s: best J = 363.24, bound = 355.40, gap = 2.16%
+[2026-11-10 02:04:05] FINISH  Moyen_N250_S4_0.25_Ete: TIME_LIMIT | J = 363.24 km | bound = 355.40 | rule = None | best arm = A0 | race 1202 s, total 0h20m39s
+[2026-11-10 02:04:05] STATUS  101/190 done | 97 optimal | 0 infeasible | 4/5 time limits | 0 memory stops | 0 errors | elapsed 0h43m27s
+[2026-11-10 02:04:05] LAUNCH [102/190] Moyen_N250_S4_0.25_Hiver (Moyen, 62 loads)
+[2026-11-10 02:04:07]   prep    250->250 nodes, 731->731 edges, 1418 arcs, pendant blocks 0 (0 loads absorbed), granularity 0.0001 km
+[2026-11-10 02:04:53]   starts  4/4 heuristic starts valid in 45.9 s (portfolio): A1=434.90, A2=417.09, A3=412.19, A4=412.19
+[2026-11-10 02:05:04]   bound   LP 325.78 -> root 353.81 (237 directed, 119 feeder cuts), regional 359.78, best start 391.03, arcs eliminated 0, components 1
+[2026-11-10 02:25:06]   race    no proof at 1202 s: best J = 376.41, bound = 371.64, gap = 1.27%
+[2026-11-10 02:25:07] FINISH  Moyen_N250_S4_0.25_Hiver: TIME_LIMIT | J = 376.41 km | bound = 371.64 | rule = None | best arm = A0 | race 1202 s, total 0h20m59s
+[2026-11-10 02:25:07] STATUS  102/190 done | 97 optimal | 0 infeasible | 5/5 time limits | 0 memory stops | 0 errors | elapsed 1h04m29s
+[2026-11-10 02:25:07] CAMPAIGN END: target of time limits reached. 102 instances: 97 optimal, 0 infeasible, 5 time limits, 0 memory stops, 0 errors, in 1h04m29s.

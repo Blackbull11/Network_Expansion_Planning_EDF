@@ -1,0 +1,94 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 15:27:33 2026
+
+Set parameter LogFile to value "C:\Users\siand\dev\X_3A\RO_EDF\Network_Expansion_Planning_EDF\projetX\projetX\output\gurobi_campaigns\experiment_8\gurobi_logs\g05_ville_c50_s2_desequilibre_A1.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra X7 358H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 16 logical processors, using up to 2 threads
+
+Non-default parameters:
+TimeLimit  1200
+SoftMemLimit  3
+FeasibilityTol  1e-07
+IntFeasTol  1e-07
+MIPGap  0
+MIPGapAbs  0.99
+NodefileStart  0.5
+LogToConsole  0
+Seed  2
+Threads  2
+
+Academic license 2882466 - for non-commercial use only - registered to an___@polytechnique.edu
+Optimize a model with 1665 rows, 834 columns and 6026 nonzeros (Min)
+Model fingerprint: 0x4aee97f0
+Model has 278 linear objective coefficients
+Variable types: 556 continuous, 278 integer (278 binary)
+Coefficient statistics:
+  Matrix range     [8e-02, 2e+01]
+  Objective range  [8e+00, 7e+02]
+  Bounds range     [1e+00, 2e+01]
+  RHS range        [1e+00, 4e+01]
+
+Presolve removed 177 rows and 40 columns
+Presolve time: 0.02s
+Presolved: 1488 rows, 794 columns, 4819 nonzeros
+Variable types: 529 continuous, 265 integer (264 binary)
+
+Root relaxation: objective 7.897343e+03, 1018 iterations, 0.01 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 7897.34282    0   62          - 7897.34282      -     -    0s
+     0     0 7932.40172    0   69          - 7932.40172      -     -    0s
+     0     0 7997.55124    0   73          - 7997.55124      -     -    0s
+     0     0 8005.98318    0   74          - 8005.98318      -     -    0s
+     0     0 8005.98318    0   75          - 8005.98318      -     -    0s
+     0     0 8012.36546    0   83          - 8012.36546      -     -    0s
+     0     0 8014.84511    0   68          - 8014.84511      -     -    0s
+     0     0 8014.99581    0   69          - 8014.99581      -     -    0s
+     0     0 8037.63000    0   61          - 8037.63000      -     -    0s
+     0     0 8038.77793    0   63          - 8038.77793      -     -    0s
+     0     0 8039.97917    0   65          - 8039.97917      -     -    0s
+     0     0 8042.28248    0   65          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   65          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   69          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   81          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   69          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   79          - 8042.28248      -     -    0s
+     0     0 8042.28248    0   79          - 8042.28248      -     -    0s
+     0     0 8044.02656    0   82          - 8044.02656      -     -    0s
+     0     0 8044.19203    0   84          - 8044.19203      -     -    0s
+     0     0 8044.67387    0   86          - 8044.67387      -     -    0s
+     0     0 8046.39980    0   86          - 8046.39980      -     -    0s
+     0     0 8046.42814    0   89          - 8046.42814      -     -    0s
+     0     0 8047.58403    0   86          - 8047.58403      -     -    0s
+     0     0 8047.67583    0   67          - 8047.67583      -     -    0s
+     0     0 8048.21422    0   82          - 8048.21422      -     -    0s
+     0     0 8048.30410    0   89          - 8048.30410      -     -    0s
+     0     0 8048.30410    0   89          - 8048.30410      -     -    0s
+     0     0 8048.50278    0   96          - 8048.50278      -     -    0s
+     0     0 8048.54683    0   94          - 8048.54683      -     -    0s
+     0     0 8048.54683    0   94          - 8048.54683      -     -    0s
+     0     0 8048.74225    0   91          - 8048.74225      -     -    0s
+     0     0 8051.84637    0   87          - 8051.84637      -     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 1
+  Implied bound: 2
+  MIR: 39
+  Flow cover: 19
+  RLT: 2
+  Relax-and-lift: 2
+
+Explored 1 nodes (1961 simplex iterations) in 0.44 seconds (0.27 work units)
+Thread count was 2 (of 16 available processors)
+
+Solution count 0
+
+Solve interrupted
+Best objective -, best bound 8.052000000000e+03, gap -
+
+User-callback calls 908, time in user-callback 0.00 sec

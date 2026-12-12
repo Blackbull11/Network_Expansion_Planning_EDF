@@ -1,0 +1,166 @@
+{
+ "instance": "g05_ville_c50_s2_desequilibre",
+ "block": "generated",
+ "n_nodes": 82,
+ "n_edges": 160,
+ "n_sources": 2,
+ "n_loads": 50,
+ "status": "INFEASIBLE",
+ "proof_rule": "infeasible",
+ "J": null,
+ "LB": 81.07000000000001,
+ "gap": null,
+ "feasible": null,
+ "best_arm": null,
+ "time_prep": 0.0069571999774780124,
+ "time_starts": 28.57623920001788,
+ "time_root": 0.21670910000102594,
+ "time_regional": 1.8064014999836218,
+ "time_restricted": 2.200016751885414e-06,
+ "time_race": 2.267899513244629,
+ "time_total": 34.92931246757507,
+ "lp_first": 78.5017745663595,
+ "lp_root": 78.9734282180806,
+ "z_dual": 78.97342821808,
+ "lb_regional": 80.04315674418068,
+ "lb_decomposition": null,
+ "lb_ext": 80.04315674418068,
+ "n_directed": 27,
+ "n_feeder_cuts": 11,
+ "arcs_full": 320,
+ "arcs_after_reach": 278,
+ "arcs_eliminated": null,
+ "granularity": 0.01,
+ "parts": 1,
+ "decomposition": null,
+ "error": null,
+ "time_limit": 1200.0,
+ "pendant_parts": 1,
+ "pendant_nodes": 1,
+ "pendant_loads": 0,
+ "reduced_nodes": 75,
+ "reduced_edges": 150,
+ "heuristic_source": "portfolio",
+ "root_rounds": 2,
+ "regional": {
+  "per_q": {
+   "10": 79.57974542653609,
+   "25": 79.6939589096825,
+   "40": 80.04315674418068
+  },
+  "stats": {
+   "10": {
+    "regions": 5,
+    "optimal": 5,
+    "global_rows": 205
+   },
+   "25": {
+    "regions": 2,
+    "optimal": 2,
+    "global_rows": 145
+   },
+   "40": {
+    "regions": 2,
+    "optimal": 2,
+    "global_rows": 81
+   }
+  }
+ },
+ "starts": {
+  "A1": {
+   "valid": false,
+   "J": 81.22,
+   "time": 6.2848052000044845,
+   "mapped": false
+  },
+  "A2": {
+   "valid": false,
+   "J": 81.22,
+   "time": 5.244265399989672,
+   "mapped": false
+  },
+  "A3": {
+   "valid": false,
+   "J": 69.29,
+   "time": 5.400982599996496,
+   "mapped": false
+  },
+  "A4": {
+   "valid": false,
+   "J": 69.29,
+   "time": 36.8876666999131,
+   "mapped": false
+  },
+  "A5": {
+   "valid": false,
+   "J": null,
+   "time": 0.0,
+   "mapped": false
+  }
+ },
+ "ub_start": null,
+ "time_proof": 1.762829065322876,
+ "arms": {
+  "A0": {
+   "status": "STOPPED",
+   "ub": null,
+   "lb": 81.07000000000001,
+   "nodes": 1.0,
+   "work": 0.35310837455399946,
+   "time": 0.5951259136199951,
+   "time_gap": {},
+   "trace": []
+  },
+  "A1": {
+   "status": "STOPPED",
+   "ub": null,
+   "lb": 80.52,
+   "nodes": 1.0,
+   "work": 0.2708050252793548,
+   "time": 0.5649709701538086,
+   "time_gap": {},
+   "trace": []
+  },
+  "A2": {
+   "status": "INFEASIBLE",
+   "ub": null,
+   "lb": null,
+   "nodes": 15.0,
+   "work": 0.3570475297932639,
+   "time": 0.5846114158630371,
+   "time_gap": {},
+   "trace": []
+  },
+  "A3": {
+   "status": "STOPPED",
+   "ub": null,
+   "lb": 80.73,
+   "nodes": 1.0,
+   "work": 0.30728320163642947,
+   "time": 0.5215892791748047,
+   "time_gap": {},
+   "trace": []
+  },
+  "A4": {
+   "status": "STOPPED",
+   "ub": null,
+   "lb": 80.39,
+   "nodes": 1.0,
+   "work": 0.29882207548594253,
+   "time": 0.5345215797424316,
+   "time_gap": {},
+   "trace": []
+  },
+  "A5": {
+   "status": "STOPPED",
+   "ub": null,
+   "lb": 80.74,
+   "nodes": 1.0,
+   "work": 0.2774018282605549,
+   "time": 0.49401164054870605,
+   "time_gap": {},
+   "trace": []
+  }
+ },
+ "infeasibility_check": "confirmed"
+}

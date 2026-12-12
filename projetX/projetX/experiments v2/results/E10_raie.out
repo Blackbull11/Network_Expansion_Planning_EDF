@@ -1,0 +1,25 @@
+=== E10 [raie] : 11 instances non résolues
+workers = 4 (raie, x86_64, Python 3.14.3)
+[10:58:36] start attack TrèsGrand_N2000_S18_0.15_Ete
+[10:58:36] start attack TrèsGrand_N3000_S18_0.15_Ete
+[10:58:36] start attack TrèsGrand_N2000_S18_0.25_Hiver
+[10:58:36] start attack TrèsGrand_N4000_S18_0.15_Ete
+[11:28:39] done  attack TrèsGrand_N2000_S18_0.15_Ete: PARTIAL J=None LB=1694.779 t=1801.1s failures=1
+[11:28:39] start attack TrèsGrand_N4000_S18_0.20_Ete
+[11:28:49] done  attack TrèsGrand_N2000_S18_0.25_Hiver: FEASIBLE J=2608.843 LB=2395.529 t=1811.8s failures=2
+[11:28:50] start attack TrèsGrand_N2000_S15_0.25_Ete
+[11:29:18] done  attack TrèsGrand_N3000_S18_0.15_Ete: PARTIAL J=None LB=2033.024 t=1840.2s failures=3
+[11:29:18] start attack TrèsGrand_N4000_S15_0.20_Ete
+[11:35:09] done  attack TrèsGrand_N4000_S18_0.15_Ete: FEASIBLE J=2723.45 LB=2247.046 t=2191.2s failures=4
+[11:35:10] start attack TrèsGrand_N2000_S12_0.15_Hiver
+[11:58:51] done  attack TrèsGrand_N2000_S15_0.25_Ete: PARTIAL J=None LB=2078.752 t=1800.4s failures=5
+[11:58:52] start attack TrèsGrand_N3000_S12_0.15_Ete
+[11:58:53] done  attack TrèsGrand_N4000_S18_0.20_Ete: ERROR J=None LB=None t=0.0s failures=6
+[11:58:54] start attack TrèsGrand_N3000_S12_0.20_Ete
+[11:58:55] done  attack TrèsGrand_N3000_S12_0.15_Ete: ERROR J=None LB=None t=0.0s failures=7
+[11:58:55] start attack TrèsGrand_N4000_S12_0.20_Ete
+[11:58:56] done  attack TrèsGrand_N3000_S12_0.20_Ete: ERROR J=None LB=None t=0.0s failures=8
+[11:58:57] done  attack TrèsGrand_N4000_S12_0.20_Ete: ERROR J=None LB=None t=0.0s failures=9
+[11:59:08] done  attack TrèsGrand_N4000_S15_0.20_Ete: ERROR J=None LB=None t=0.0s failures=10
+[12:05:36] done  attack TrèsGrand_N2000_S12_0.15_Hiver: FEASIBLE J=1625.856 LB=1522.412 t=1825.3s failures=11
+=== fin

@@ -2,6 +2,13 @@
 
 > Running summary of the results that matter for the final report, kept very short. Details are in [experiments/](experiments/).
 
+## Study v2 (December 2026)
+
+A fresh study in French is in [experiments v2/RAPPORT.md](experiments%20v2/RAPPORT.md), with a local dashboard (`experiments v2/dashboard/lancer_dashboard.bat`). Main new results:
+
+- **34 of 216 instances are infeasible, 8 more than known.** A source of degree d has at most min(8, d) feeders; this aggregated test needs no computation.
+- **Back directed cuts lift the compact root to ~96% of J* in Moyen** (~88% with front cuts only). With them and 30 min per instance, 10 more Moyen and the first Grand are proven optimal (Experiment 10, still running).
+
 ## Instance set
 
 **26 of the 216 verified instances are provably infeasible** and are now in `data/verified_instances/unfeasible/`. The 190 remaining instances pass the two checks below, which does not prove they are solvable.
@@ -26,15 +33,18 @@ Full list: [Experiment 3](experiments/experiment_3_unfeasible_instances.md).
 
 ## How far exact methods go
 
-**Optimality is proven up to about 20 loads, and rarely beyond.** Gurobi stops as soon as it reaches the DP bound, which is valid proof of optimality. Limit: 20 minutes per run.
+**A compact MILP proves optimality up to about 50 loads.** The model has no feeder index and tracks only the length and power beyond each arc. Limit: 20 minutes per instance, 12 threads. Every network passes `verify.py`.
 
 | Instances | Loads | Runs | Proven optimal |
 |---|---|---|---|
-| Petit_N60 | 8-16 | 18 | 18 |
-| Petit_N75 and N90 (random) | 14-22 | 10 | 8 |
-| Moyen_N150 | 22-30 | 8 | 1 |
+| Petit | 8-22 | 54 | 54 (median 1.5 s) |
+| Moyen_N150 | 22-38 | 17 | 17 |
+| Moyen_N200 | 30-50 | 15 | 15 |
+| Moyen_N250 | 38-62 | 16 | 11 |
 
-The other Moyen runs end with a gap of 1.9 to 24%, or no network at all (1 run). The DP costs about 3^(loads), so it stops at 20 loads (584 s at 19 loads). [Experiment 6](experiments/experiment_6_gurobi_campaign_petit_moyen.md).
+The campaign stopped at its 5th time limit, so 2 Moyen, all Grand and all TrèsGrand instances were not run. The 5 unproven networks have gaps of 1.1 to 3.9%. All starts end at the same length there, so **the bound is now the bottleneck** and the choice of start hardly matters. [Experiment 8](experiments/experiment_8_compact_milp_decomposition.md).
+
+The earlier model with feeder indices proved 1 of 8 Moyen_N150 instances, with gaps of 1.9 to 24% on the others. [Experiment 6](experiments/experiment_6_gurobi_campaign_petit_moyen.md).
 
 ## TDA techniques
 

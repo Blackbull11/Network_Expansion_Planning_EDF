@@ -1,0 +1,442 @@
+=== feasibility_b: 216 instances, cfg={'time_limit': 900, 'threads': 3}, workers=3, stop_after=None
+[17:11:16] start feasibility_b Petit_N60_S1_0.15_Ete
+[17:11:16] start feasibility_b Petit_N60_S2_0.15_Ete
+[17:11:16] start feasibility_b Petit_N60_S3_0.15_Ete
+[17:11:17] done  feasibility_b Petit_N60_S1_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:17] done  feasibility_b Petit_N60_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:17] done  feasibility_b Petit_N60_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:17] start feasibility_b Petit_N60_S1_0.15_Hiver
+[17:11:17] start feasibility_b Petit_N60_S2_0.15_Hiver
+[17:11:17] start feasibility_b Petit_N60_S3_0.15_Hiver
+[17:11:19] done  feasibility_b Petit_N60_S1_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:19] done  feasibility_b Petit_N60_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:19] done  feasibility_b Petit_N60_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:19] start feasibility_b Petit_N75_S1_0.15_Hiver
+[17:11:19] start feasibility_b Petit_N75_S2_0.15_Hiver
+[17:11:19] start feasibility_b Petit_N75_S3_0.15_Hiver
+[17:11:20] done  feasibility_b Petit_N75_S1_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:20] done  feasibility_b Petit_N75_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:20] done  feasibility_b Petit_N75_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:20] start feasibility_b Petit_N60_S1_0.20_Ete
+[17:11:20] start feasibility_b Petit_N60_S1_0.20_Hiver
+[17:11:20] start feasibility_b Petit_N60_S2_0.20_Ete
+[17:11:22] done  feasibility_b Petit_N60_S1_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:22] done  feasibility_b Petit_N60_S1_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:22] done  feasibility_b Petit_N60_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:22] start feasibility_b Petit_N60_S2_0.20_Hiver
+[17:11:22] start feasibility_b Petit_N60_S3_0.20_Ete
+[17:11:22] start feasibility_b Petit_N60_S3_0.20_Hiver
+[17:11:23] done  feasibility_b Petit_N60_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:23] done  feasibility_b Petit_N60_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:23] done  feasibility_b Petit_N60_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:23] start feasibility_b Petit_N75_S1_0.15_Ete
+[17:11:23] start feasibility_b Petit_N75_S2_0.15_Ete
+[17:11:23] start feasibility_b Petit_N75_S3_0.15_Ete
+[17:11:25] done  feasibility_b Petit_N75_S1_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:25] done  feasibility_b Petit_N75_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:25] done  feasibility_b Petit_N75_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:25] start feasibility_b Petit_N90_S1_0.15_Ete
+[17:11:25] start feasibility_b Petit_N90_S1_0.15_Hiver
+[17:11:25] start feasibility_b Petit_N90_S2_0.15_Ete
+[17:11:27] done  feasibility_b Petit_N90_S1_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:27] done  feasibility_b Petit_N90_S1_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:27] done  feasibility_b Petit_N90_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:27] start feasibility_b Petit_N90_S2_0.15_Hiver
+[17:11:27] start feasibility_b Petit_N90_S3_0.15_Ete
+[17:11:27] start feasibility_b Petit_N90_S3_0.15_Hiver
+[17:11:28] done  feasibility_b Petit_N90_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:28] done  feasibility_b Petit_N90_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:28] done  feasibility_b Petit_N90_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:28] start feasibility_b Petit_N60_S1_0.25_Hiver
+[17:11:28] start feasibility_b Petit_N60_S2_0.25_Hiver
+[17:11:28] start feasibility_b Petit_N60_S3_0.25_Hiver
+[17:11:30] done  feasibility_b Petit_N60_S1_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:30] done  feasibility_b Petit_N60_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:30] done  feasibility_b Petit_N60_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:30] start feasibility_b Petit_N75_S1_0.20_Hiver
+[17:11:30] start feasibility_b Petit_N75_S2_0.20_Hiver
+[17:11:30] start feasibility_b Petit_N75_S3_0.20_Hiver
+[17:11:31] done  feasibility_b Petit_N75_S1_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:31] done  feasibility_b Petit_N75_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:31] done  feasibility_b Petit_N75_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:31] start feasibility_b Petit_N60_S1_0.25_Ete
+[17:11:31] start feasibility_b Petit_N60_S2_0.25_Ete
+[17:11:31] start feasibility_b Petit_N60_S3_0.25_Ete
+[17:11:33] done  feasibility_b Petit_N60_S1_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:33] done  feasibility_b Petit_N60_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:33] done  feasibility_b Petit_N60_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:33] start feasibility_b Petit_N75_S1_0.20_Ete
+[17:11:33] start feasibility_b Petit_N75_S2_0.20_Ete
+[17:11:33] start feasibility_b Petit_N75_S3_0.20_Ete
+[17:11:36] done  feasibility_b Petit_N75_S1_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:36] done  feasibility_b Petit_N75_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:36] done  feasibility_b Petit_N75_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:36] start feasibility_b Petit_N75_S1_0.25_Ete
+[17:11:36] start feasibility_b Petit_N75_S2_0.25_Ete
+[17:11:36] start feasibility_b Petit_N75_S3_0.25_Ete
+[17:11:38] done  feasibility_b Petit_N75_S1_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:38] done  feasibility_b Petit_N75_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:38] done  feasibility_b Petit_N75_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:38] start feasibility_b Petit_N90_S1_0.20_Ete
+[17:11:38] start feasibility_b Petit_N90_S1_0.20_Hiver
+[17:11:38] start feasibility_b Petit_N90_S2_0.20_Ete
+[17:11:40] done  feasibility_b Petit_N90_S1_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:40] done  feasibility_b Petit_N90_S1_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:40] done  feasibility_b Petit_N90_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:40] start feasibility_b Petit_N90_S2_0.20_Hiver
+[17:11:40] start feasibility_b Petit_N90_S3_0.20_Ete
+[17:11:40] start feasibility_b Petit_N90_S3_0.20_Hiver
+[17:11:54] done  feasibility_b Petit_N90_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:11:54] start feasibility_b Petit_N75_S1_0.25_Hiver
+[17:11:54] done  feasibility_b Petit_N90_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:11:54] start feasibility_b Petit_N75_S2_0.25_Hiver
+[17:11:56] done  feasibility_b Petit_N90_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:11:56] done  feasibility_b Petit_N75_S1_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:56] done  feasibility_b Petit_N75_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:11:56] start feasibility_b Petit_N75_S3_0.25_Hiver
+[17:11:56] start feasibility_b Petit_N90_S1_0.25_Ete
+[17:11:56] start feasibility_b Petit_N90_S1_0.25_Hiver
+[17:12:06] done  feasibility_b Petit_N75_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:06] done  feasibility_b Petit_N90_S1_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:06] start feasibility_b Petit_N90_S2_0.25_Ete
+[17:12:06] start feasibility_b Petit_N90_S2_0.25_Hiver
+[17:12:08] done  feasibility_b Petit_N90_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:08] start feasibility_b Petit_N90_S3_0.25_Ete
+[17:12:08] done  feasibility_b Petit_N90_S1_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:08] done  feasibility_b Petit_N90_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:08] start feasibility_b Petit_N90_S3_0.25_Hiver
+[17:12:08] start feasibility_b Moyen_N150_S2_0.15_Ete
+[17:12:09] done  feasibility_b Petit_N90_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:09] start feasibility_b Moyen_N150_S2_0.15_Hiver
+[17:12:09] done  feasibility_b Moyen_N150_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:09] start feasibility_b Moyen_N150_S4_0.15_Ete
+[17:12:10] done  feasibility_b Petit_N90_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:10] start feasibility_b Moyen_N150_S4_0.15_Hiver
+[17:12:10] done  feasibility_b Moyen_N150_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:10] start feasibility_b Moyen_N150_S6_0.15_Ete
+[17:12:11] done  feasibility_b Moyen_N150_S4_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:11] start feasibility_b Moyen_N150_S6_0.15_Hiver
+[17:12:11] done  feasibility_b Moyen_N150_S4_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:11] start feasibility_b Moyen_N150_S2_0.20_Ete
+[17:12:12] done  feasibility_b Moyen_N150_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:12] start feasibility_b Moyen_N150_S2_0.20_Hiver
+[17:12:12] done  feasibility_b Moyen_N150_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:13] start feasibility_b Moyen_N150_S4_0.20_Ete
+[17:12:13] done  feasibility_b Moyen_N150_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:13] start feasibility_b Moyen_N150_S4_0.20_Hiver
+[17:12:14] done  feasibility_b Moyen_N150_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:14] start feasibility_b Moyen_N150_S6_0.20_Ete
+[17:12:14] done  feasibility_b Moyen_N150_S4_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:14] start feasibility_b Moyen_N150_S6_0.20_Hiver
+[17:12:15] done  feasibility_b Moyen_N150_S4_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:15] start feasibility_b Moyen_N200_S2_0.15_Ete
+[17:12:15] done  feasibility_b Moyen_N150_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:15] start feasibility_b Moyen_N200_S2_0.15_Hiver
+[17:12:16] done  feasibility_b Moyen_N150_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:16] start feasibility_b Moyen_N200_S4_0.15_Ete
+[17:12:16] done  feasibility_b Moyen_N200_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:16] start feasibility_b Moyen_N200_S4_0.15_Hiver
+[17:12:17] done  feasibility_b Moyen_N200_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:17] start feasibility_b Moyen_N200_S6_0.15_Ete
+[17:12:17] done  feasibility_b Moyen_N200_S4_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:17] start feasibility_b Moyen_N200_S6_0.15_Hiver
+[17:12:18] done  feasibility_b Moyen_N200_S4_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:18] start feasibility_b Moyen_N150_S2_0.25_Ete
+[17:12:18] done  feasibility_b Moyen_N200_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:18] start feasibility_b Moyen_N150_S2_0.25_Hiver
+[17:12:19] done  feasibility_b Moyen_N200_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:19] start feasibility_b Moyen_N150_S4_0.25_Ete
+[17:12:20] done  feasibility_b Moyen_N150_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:20] start feasibility_b Moyen_N150_S4_0.25_Hiver
+[17:12:20] done  feasibility_b Moyen_N150_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:20] start feasibility_b Moyen_N150_S6_0.25_Ete
+[17:12:21] done  feasibility_b Moyen_N150_S4_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:21] start feasibility_b Moyen_N150_S6_0.25_Hiver
+[17:12:21] done  feasibility_b Moyen_N150_S4_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:21] start feasibility_b Moyen_N250_S2_0.15_Ete
+[17:12:22] done  feasibility_b Moyen_N150_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:22] start feasibility_b Moyen_N250_S2_0.15_Hiver
+[17:12:22] done  feasibility_b Moyen_N150_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:22] start feasibility_b Moyen_N250_S4_0.15_Ete
+[17:12:23] done  feasibility_b Moyen_N250_S2_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:23] start feasibility_b Moyen_N250_S4_0.15_Hiver
+[17:12:23] done  feasibility_b Moyen_N250_S2_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:23] start feasibility_b Moyen_N250_S6_0.15_Ete
+[17:12:24] done  feasibility_b Moyen_N250_S4_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:24] start feasibility_b Moyen_N250_S6_0.15_Hiver
+[17:12:24] done  feasibility_b Moyen_N250_S4_0.15_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:24] start feasibility_b Moyen_N200_S2_0.20_Ete
+[17:12:25] done  feasibility_b Moyen_N250_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:25] start feasibility_b Moyen_N200_S2_0.20_Hiver
+[17:12:25] done  feasibility_b Moyen_N250_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:25] start feasibility_b Moyen_N200_S4_0.20_Ete
+[17:12:26] done  feasibility_b Moyen_N200_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:26] start feasibility_b Moyen_N200_S4_0.20_Hiver
+[17:12:26] done  feasibility_b Moyen_N200_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:26] start feasibility_b Moyen_N200_S6_0.20_Ete
+[17:12:27] done  feasibility_b Moyen_N200_S4_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:27] start feasibility_b Moyen_N200_S6_0.20_Hiver
+[17:12:27] done  feasibility_b Moyen_N200_S4_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:27] start feasibility_b Moyen_N200_S2_0.25_Ete
+[17:12:28] done  feasibility_b Moyen_N200_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:28] start feasibility_b Moyen_N200_S2_0.25_Hiver
+[17:12:29] done  feasibility_b Moyen_N200_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:29] start feasibility_b Moyen_N200_S4_0.25_Ete
+[17:12:29] done  feasibility_b Moyen_N200_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:29] start feasibility_b Moyen_N200_S4_0.25_Hiver
+[17:12:30] done  feasibility_b Moyen_N200_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:30] start feasibility_b Moyen_N200_S6_0.25_Ete
+[17:12:30] done  feasibility_b Moyen_N200_S4_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:30] start feasibility_b Moyen_N200_S6_0.25_Hiver
+[17:12:31] done  feasibility_b Moyen_N200_S4_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:31] start feasibility_b Moyen_N250_S2_0.20_Ete
+[17:12:31] done  feasibility_b Moyen_N200_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:31] start feasibility_b Moyen_N250_S2_0.20_Hiver
+[17:12:32] done  feasibility_b Moyen_N200_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:32] start feasibility_b Moyen_N250_S4_0.20_Ete
+[17:12:32] done  feasibility_b Moyen_N250_S2_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:32] start feasibility_b Moyen_N250_S4_0.20_Hiver
+[17:12:33] done  feasibility_b Moyen_N250_S2_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:33] start feasibility_b Moyen_N250_S6_0.20_Ete
+[17:12:33] done  feasibility_b Moyen_N250_S4_0.20_Ete: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:33] start feasibility_b Moyen_N250_S6_0.20_Hiver
+[17:12:34] done  feasibility_b Moyen_N250_S4_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:34] start feasibility_b Moyen_N250_S2_0.25_Ete
+[17:12:34] done  feasibility_b Moyen_N250_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:34] start feasibility_b Moyen_N250_S2_0.25_Hiver
+[17:12:35] done  feasibility_b Moyen_N250_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:35] start feasibility_b Moyen_N250_S4_0.25_Ete
+[17:12:35] done  feasibility_b Moyen_N250_S2_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:35] start feasibility_b Moyen_N250_S4_0.25_Hiver
+[17:12:36] done  feasibility_b Moyen_N250_S2_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:36] start feasibility_b Moyen_N250_S6_0.25_Ete
+[17:12:36] done  feasibility_b Moyen_N250_S4_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:36] start feasibility_b Moyen_N250_S6_0.25_Hiver
+[17:12:37] done  feasibility_b Moyen_N250_S4_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:37] start feasibility_b Grand_N500_S3_0.15_Hiver
+[17:12:37] done  feasibility_b Moyen_N250_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:37] start feasibility_b Grand_N500_S6_0.15_Hiver
+[17:12:38] done  feasibility_b Moyen_N250_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:38] start feasibility_b Grand_N500_S9_0.15_Hiver
+[17:12:38] done  feasibility_b Grand_N500_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:38] start feasibility_b Grand_N500_S3_0.15_Ete
+[17:12:39] done  feasibility_b Grand_N500_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:39] start feasibility_b Grand_N500_S6_0.15_Ete
+[17:12:39] done  feasibility_b Grand_N500_S9_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[17:12:39] start feasibility_b Grand_N500_S9_0.15_Ete
+[17:12:40] done  feasibility_b Grand_N500_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:40] start feasibility_b Grand_N600_S3_0.15_Ete
+[17:12:40] done  feasibility_b Grand_N500_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:40] start feasibility_b Grand_N600_S3_0.15_Hiver
+[17:12:42] done  feasibility_b Grand_N500_S9_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:42] start feasibility_b Grand_N600_S6_0.15_Ete
+[17:12:43] done  feasibility_b Grand_N600_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[17:12:43] start feasibility_b Grand_N600_S6_0.15_Hiver
+[22:50:46] done  feasibility_b Grand_N600_S3_0.15_Hiver: KILLED J=None LB=None t=20285.6s failures=1
+[22:50:46] done  feasibility_b Grand_N600_S6_0.15_Ete: KILLED J=None LB=None t=20284.1s failures=2
+[22:50:46] done  feasibility_b Grand_N600_S6_0.15_Hiver: KILLED J=None LB=None t=20283.1s failures=3
+[22:50:46] start feasibility_b Grand_N600_S9_0.15_Ete
+[22:50:46] start feasibility_b Grand_N600_S9_0.15_Hiver
+[22:50:46] start feasibility_b Grand_N500_S3_0.20_Ete
+[22:50:48] done  feasibility_b Grand_N600_S9_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:48] done  feasibility_b Grand_N500_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:48] start feasibility_b Grand_N500_S3_0.20_Hiver
+[22:50:48] start feasibility_b Grand_N500_S6_0.20_Ete
+[22:50:49] done  feasibility_b Grand_N600_S9_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:49] start feasibility_b Grand_N500_S6_0.20_Hiver
+[22:50:50] done  feasibility_b Grand_N500_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:50] done  feasibility_b Grand_N500_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:50] start feasibility_b Grand_N500_S9_0.20_Ete
+[22:50:50] start feasibility_b Grand_N500_S9_0.20_Hiver
+[22:50:50] done  feasibility_b Grand_N500_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:50] start feasibility_b Grand_N700_S3_0.15_Ete
+[22:50:51] done  feasibility_b Grand_N500_S9_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:51] start feasibility_b Grand_N700_S6_0.15_Ete
+[22:50:51] done  feasibility_b Grand_N500_S9_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:51] start feasibility_b Grand_N700_S9_0.15_Ete
+[22:50:52] done  feasibility_b Grand_N700_S3_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:52] done  feasibility_b Grand_N700_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:52] start feasibility_b Grand_N700_S3_0.15_Hiver
+[22:50:52] start feasibility_b Grand_N700_S6_0.15_Hiver
+[22:50:52] done  feasibility_b Grand_N700_S9_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:52] start feasibility_b Grand_N700_S9_0.15_Hiver
+[22:50:53] done  feasibility_b Grand_N700_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:53] done  feasibility_b Grand_N700_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:53] start feasibility_b Grand_N600_S3_0.20_Ete
+[22:50:53] start feasibility_b Grand_N600_S3_0.20_Hiver
+[22:50:54] done  feasibility_b Grand_N700_S9_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:54] start feasibility_b Grand_N600_S6_0.20_Ete
+[22:50:55] done  feasibility_b Grand_N600_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:55] done  feasibility_b Grand_N600_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:55] done  feasibility_b Grand_N600_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:55] start feasibility_b Grand_N600_S6_0.20_Hiver
+[22:50:55] start feasibility_b Grand_N600_S9_0.20_Ete
+[22:50:55] start feasibility_b Grand_N600_S9_0.20_Hiver
+[22:50:56] done  feasibility_b Grand_N600_S9_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:56] start feasibility_b Grand_N500_S3_0.25_Ete
+[22:50:56] done  feasibility_b Grand_N600_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:56] done  feasibility_b Grand_N600_S9_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:56] start feasibility_b Grand_N500_S6_0.25_Ete
+[22:50:56] start feasibility_b Grand_N500_S9_0.25_Ete
+[22:50:57] done  feasibility_b Grand_N500_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:57] start feasibility_b Grand_N500_S3_0.25_Hiver
+[22:50:57] done  feasibility_b Grand_N500_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:57] done  feasibility_b Grand_N500_S9_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:57] start feasibility_b Grand_N500_S6_0.25_Hiver
+[22:50:57] start feasibility_b Grand_N500_S9_0.25_Hiver
+[22:50:58] done  feasibility_b Grand_N500_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:58] start feasibility_b Grand_N700_S3_0.20_Ete
+[22:50:59] done  feasibility_b Grand_N500_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:59] done  feasibility_b Grand_N500_S9_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:50:59] start feasibility_b Grand_N700_S3_0.20_Hiver
+[22:50:59] start feasibility_b Grand_N700_S6_0.20_Ete
+[22:50:59] done  feasibility_b Grand_N700_S3_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:50:59] start feasibility_b Grand_N700_S6_0.20_Hiver
+[22:51:00] done  feasibility_b Grand_N700_S3_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:00] done  feasibility_b Grand_N700_S6_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:00] start feasibility_b Grand_N700_S9_0.20_Ete
+[22:51:00] start feasibility_b Grand_N700_S9_0.20_Hiver
+[22:51:00] done  feasibility_b Grand_N700_S6_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:00] start feasibility_b Grand_N600_S3_0.25_Ete
+[22:51:01] done  feasibility_b Grand_N700_S9_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:01] done  feasibility_b Grand_N700_S9_0.20_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:01] start feasibility_b Grand_N600_S3_0.25_Hiver
+[22:51:01] start feasibility_b Grand_N600_S6_0.25_Ete
+[22:51:01] done  feasibility_b Grand_N600_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:01] start feasibility_b Grand_N600_S6_0.25_Hiver
+[22:51:02] done  feasibility_b Grand_N600_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:02] done  feasibility_b Grand_N600_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:02] start feasibility_b Grand_N600_S9_0.25_Ete
+[22:51:02] start feasibility_b Grand_N600_S9_0.25_Hiver
+[22:51:02] done  feasibility_b Grand_N600_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:02] start feasibility_b Grand_N700_S3_0.25_Hiver
+[22:51:03] done  feasibility_b Grand_N600_S9_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:03] done  feasibility_b Grand_N600_S9_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:03] start feasibility_b Grand_N700_S6_0.25_Hiver
+[22:51:03] start feasibility_b Grand_N700_S9_0.25_Hiver
+[22:51:03] done  feasibility_b Grand_N700_S3_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:03] start feasibility_b Grand_N700_S3_0.25_Ete
+[22:51:04] done  feasibility_b Grand_N700_S6_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:04] done  feasibility_b Grand_N700_S9_0.25_Hiver: HEURISTIC J=None LB=None t=0.1s failures=3
+[22:51:04] start feasibility_b Grand_N700_S6_0.25_Ete
+[22:51:04] start feasibility_b Grand_N700_S9_0.25_Ete
+[22:51:05] done  feasibility_b Grand_N700_S3_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:05] start feasibility_b TrèsGrand_N2000_S12_0.15_Ete
+[22:51:05] done  feasibility_b Grand_N700_S6_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:05] done  feasibility_b Grand_N700_S9_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:05] start feasibility_b TrèsGrand_N2000_S12_0.15_Hiver
+[22:51:05] start feasibility_b TrèsGrand_N2000_S15_0.15_Ete
+[22:51:06] done  feasibility_b TrèsGrand_N2000_S12_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:06] start feasibility_b TrèsGrand_N2000_S15_0.15_Hiver
+[22:51:06] done  feasibility_b TrèsGrand_N2000_S15_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:06] start feasibility_b TrèsGrand_N2000_S18_0.15_Ete
+[22:51:07] done  feasibility_b TrèsGrand_N2000_S12_0.15_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:07] start feasibility_b TrèsGrand_N2000_S18_0.15_Hiver
+[22:51:08] done  feasibility_b TrèsGrand_N2000_S15_0.15_Hiver: HEURISTIC J=None LB=None t=0.7s failures=3
+[22:51:08] start feasibility_b TrèsGrand_N2000_S12_0.20_Ete
+[22:51:08] done  feasibility_b TrèsGrand_N2000_S18_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:08] start feasibility_b TrèsGrand_N2000_S12_0.20_Hiver
+[22:51:09] done  feasibility_b TrèsGrand_N2000_S18_0.15_Hiver: HEURISTIC J=None LB=None t=0.6s failures=3
+[22:51:09] start feasibility_b TrèsGrand_N2000_S15_0.20_Ete
+[22:51:10] done  feasibility_b TrèsGrand_N2000_S12_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:10] start feasibility_b TrèsGrand_N2000_S15_0.20_Hiver
+[22:51:11] done  feasibility_b TrèsGrand_N2000_S12_0.20_Hiver: HEURISTIC J=None LB=None t=0.6s failures=3
+[22:51:11] start feasibility_b TrèsGrand_N2000_S18_0.20_Ete
+[22:51:11] done  feasibility_b TrèsGrand_N2000_S15_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:11] start feasibility_b TrèsGrand_N2000_S18_0.20_Hiver
+[22:51:12] done  feasibility_b TrèsGrand_N2000_S15_0.20_Hiver: HEURISTIC J=None LB=None t=0.6s failures=3
+[22:51:12] done  feasibility_b TrèsGrand_N2000_S18_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:12] start feasibility_b TrèsGrand_N3000_S12_0.15_Ete
+[22:51:12] start feasibility_b TrèsGrand_N3000_S12_0.15_Hiver
+[22:51:13] done  feasibility_b TrèsGrand_N2000_S18_0.20_Hiver: HEURISTIC J=None LB=None t=0.6s failures=3
+[22:51:13] start feasibility_b TrèsGrand_N3000_S15_0.15_Ete
+[22:51:14] done  feasibility_b TrèsGrand_N3000_S12_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:14] start feasibility_b TrèsGrand_N3000_S15_0.15_Hiver
+[22:51:15] done  feasibility_b TrèsGrand_N3000_S12_0.15_Hiver: HEURISTIC J=None LB=None t=0.8s failures=3
+[22:51:15] done  feasibility_b TrèsGrand_N3000_S15_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:15] start feasibility_b TrèsGrand_N3000_S18_0.15_Ete
+[22:51:15] start feasibility_b TrèsGrand_N3000_S18_0.15_Hiver
+[22:51:16] done  feasibility_b TrèsGrand_N3000_S15_0.15_Hiver: HEURISTIC J=None LB=None t=0.9s failures=3
+[22:51:16] start feasibility_b TrèsGrand_N2000_S12_0.25_Ete
+[22:51:16] done  feasibility_b TrèsGrand_N3000_S18_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:16] start feasibility_b TrèsGrand_N2000_S12_0.25_Hiver
+[22:51:17] done  feasibility_b TrèsGrand_N3000_S18_0.15_Hiver: HEURISTIC J=None LB=None t=0.8s failures=3
+[22:51:17] start feasibility_b TrèsGrand_N2000_S15_0.25_Ete
+[22:51:17] done  feasibility_b TrèsGrand_N2000_S12_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:17] start feasibility_b TrèsGrand_N2000_S15_0.25_Hiver
+[22:51:18] done  feasibility_b TrèsGrand_N2000_S12_0.25_Hiver: HEURISTIC J=None LB=None t=0.3s failures=3
+[22:51:18] done  feasibility_b TrèsGrand_N2000_S15_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:18] start feasibility_b TrèsGrand_N2000_S18_0.25_Ete
+[22:51:18] start feasibility_b TrèsGrand_N2000_S18_0.25_Hiver
+[22:51:19] done  feasibility_b TrèsGrand_N2000_S15_0.25_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:19] done  feasibility_b TrèsGrand_N2000_S18_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:19] start feasibility_b TrèsGrand_N3000_S12_0.20_Ete
+[22:51:19] start feasibility_b TrèsGrand_N3000_S12_0.20_Hiver
+[22:51:20] done  feasibility_b TrèsGrand_N2000_S18_0.25_Hiver: HEURISTIC J=None LB=None t=0.3s failures=3
+[22:51:20] start feasibility_b TrèsGrand_N3000_S15_0.20_Ete
+[22:51:20] done  feasibility_b TrèsGrand_N3000_S12_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:20] start feasibility_b TrèsGrand_N3000_S15_0.20_Hiver
+[22:51:21] done  feasibility_b TrèsGrand_N3000_S12_0.20_Hiver: HEURISTIC J=None LB=None t=0.3s failures=3
+[22:51:21] done  feasibility_b TrèsGrand_N3000_S15_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:21] start feasibility_b TrèsGrand_N3000_S18_0.20_Ete
+[22:51:21] start feasibility_b TrèsGrand_N3000_S18_0.20_Hiver
+[22:51:22] done  feasibility_b TrèsGrand_N3000_S15_0.20_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:22] done  feasibility_b TrèsGrand_N3000_S18_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:22] start feasibility_b TrèsGrand_N4000_S12_0.15_Ete
+[22:51:22] start feasibility_b TrèsGrand_N4000_S12_0.15_Hiver
+[22:51:22] done  feasibility_b TrèsGrand_N3000_S18_0.20_Hiver: HEURISTIC J=None LB=None t=0.6s failures=3
+[22:51:22] start feasibility_b TrèsGrand_N4000_S15_0.15_Ete
+[22:51:23] done  feasibility_b TrèsGrand_N4000_S12_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:23] start feasibility_b TrèsGrand_N4000_S15_0.15_Hiver
+[22:51:23] done  feasibility_b TrèsGrand_N4000_S12_0.15_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:23] done  feasibility_b TrèsGrand_N4000_S15_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:23] start feasibility_b TrèsGrand_N4000_S18_0.15_Ete
+[22:51:23] start feasibility_b TrèsGrand_N4000_S18_0.15_Hiver
+[22:51:24] done  feasibility_b TrèsGrand_N4000_S18_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:24] start feasibility_b TrèsGrand_N3000_S12_0.25_Ete
+[22:51:25] done  feasibility_b TrèsGrand_N4000_S15_0.15_Hiver: HEURISTIC J=None LB=None t=0.8s failures=3
+[22:51:25] start feasibility_b TrèsGrand_N3000_S12_0.25_Hiver
+[22:51:25] done  feasibility_b TrèsGrand_N4000_S18_0.15_Hiver: HEURISTIC J=None LB=None t=0.7s failures=3
+[22:51:25] done  feasibility_b TrèsGrand_N3000_S12_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:25] start feasibility_b TrèsGrand_N3000_S15_0.25_Ete
+[22:51:25] start feasibility_b TrèsGrand_N3000_S15_0.25_Hiver
+[22:51:26] done  feasibility_b TrèsGrand_N3000_S12_0.25_Hiver: HEURISTIC J=None LB=None t=0.3s failures=3
+[22:51:26] done  feasibility_b TrèsGrand_N3000_S15_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:26] start feasibility_b TrèsGrand_N3000_S18_0.25_Ete
+[22:51:26] start feasibility_b TrèsGrand_N3000_S18_0.25_Hiver
+[22:51:27] done  feasibility_b TrèsGrand_N3000_S15_0.25_Hiver: HEURISTIC J=None LB=None t=0.3s failures=3
+[22:51:27] start feasibility_b TrèsGrand_N4000_S12_0.20_Ete
+[22:51:27] done  feasibility_b TrèsGrand_N3000_S18_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:27] start feasibility_b TrèsGrand_N4000_S12_0.20_Hiver
+[22:51:28] done  feasibility_b TrèsGrand_N4000_S12_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:28] start feasibility_b TrèsGrand_N4000_S15_0.20_Ete
+[22:51:28] done  feasibility_b TrèsGrand_N3000_S18_0.25_Hiver: HEURISTIC J=None LB=None t=0.8s failures=3
+[22:51:28] start feasibility_b TrèsGrand_N4000_S15_0.20_Hiver
+[22:51:29] done  feasibility_b TrèsGrand_N4000_S12_0.20_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:29] start feasibility_b TrèsGrand_N4000_S18_0.20_Ete
+[22:51:29] done  feasibility_b TrèsGrand_N4000_S15_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:29] start feasibility_b TrèsGrand_N4000_S18_0.20_Hiver
+[22:51:30] done  feasibility_b TrèsGrand_N4000_S15_0.20_Hiver: HEURISTIC J=None LB=None t=0.5s failures=3
+[22:51:30] done  feasibility_b TrèsGrand_N4000_S18_0.20_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:30] start feasibility_b TrèsGrand_N4000_S12_0.25_Ete
+[22:51:30] start feasibility_b TrèsGrand_N4000_S12_0.25_Hiver
+[22:51:31] done  feasibility_b TrèsGrand_N4000_S18_0.20_Hiver: HEURISTIC J=None LB=None t=0.7s failures=3
+[22:51:31] done  feasibility_b TrèsGrand_N4000_S12_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:32] done  feasibility_b TrèsGrand_N4000_S12_0.25_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:32] start feasibility_b TrèsGrand_N4000_S15_0.25_Ete
+[22:51:32] start feasibility_b TrèsGrand_N4000_S15_0.25_Hiver
+[22:51:32] start feasibility_b TrèsGrand_N4000_S18_0.25_Ete
+[22:51:33] done  feasibility_b TrèsGrand_N4000_S15_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:33] done  feasibility_b TrèsGrand_N4000_S18_0.25_Ete: HEURISTIC J=None LB=None t=0.0s failures=3
+[22:51:33] start feasibility_b TrèsGrand_N4000_S18_0.25_Hiver
+[22:51:33] done  feasibility_b TrèsGrand_N4000_S15_0.25_Hiver: HEURISTIC J=None LB=None t=0.4s failures=3
+[22:51:34] done  feasibility_b TrèsGrand_N4000_S18_0.25_Hiver: HEURISTIC J=None LB=None t=0.5s failures=3
+=== fin
+=== feasibility_b: 216 instances, cfg={'time_limit': 3000.0, 'threads': 3}, workers=3, stop_after=None
+[22:53:45] start feasibility_b Grand_N600_S3_0.15_Hiver
+[22:53:45] start feasibility_b Grand_N600_S6_0.15_Ete
+[22:53:45] start feasibility_b Grand_N600_S6_0.15_Hiver
+[22:53:47] done  feasibility_b Grand_N600_S6_0.15_Ete: HEURISTIC J=None LB=None t=0.0s failures=0
+[22:53:47] done  feasibility_b Grand_N600_S3_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+[22:53:47] done  feasibility_b Grand_N600_S6_0.15_Hiver: HEURISTIC J=None LB=None t=0.1s failures=0
+=== fin
