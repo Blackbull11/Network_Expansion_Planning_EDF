@@ -1,0 +1,12 @@
+Petit_N60_S1_0.15_Ete
+Petit_N60_S1_0.25_Hiver
+Petit_N60_S2_0.15_Ete
+Petit_N60_S2_0.20_Hiver
+Petit_N60_S2_0.25_Ete
+Petit_N60_S3_0.15_Ete
+Petit_N60_S3_0.20_Hiver
+Petit_N60_S3_0.25_Ete
+Petit_N75_S1_0.15_Hiver
+Petit_N75_S2_0.20_Ete
+Petit_N75_S3_0.25_Hiver
+Petit_N90_S2_0.15_Ete

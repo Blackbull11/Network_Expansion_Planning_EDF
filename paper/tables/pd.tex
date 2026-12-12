@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{A posteriori check of the power--distance budget $PD$ on the best networks: networks (feeders) exceeding it.}
+\label{tab:pd}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Class & Netw. & Feeders & $\sum D\delta$ & $\sum |f|L$ & Med. $\sum |f|L$ & Max \\
+\midrule
+Small & 54 & 224 & 0 (0) & 4 (6) & 59 & 245 \\
+Medium & 50 & 450 & 8 (10) & 21 (27) & 77 & 281 \\
+Large & 42 & 795 & 13 (25) & 36 (98) & 107 & 391 \\
+Very large & 7 & 444 & 5 (16) & 7 (60) & 116 & 367 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize $PD = 200$\,MW$\cdot$km. $\sum D\delta$: surrogate of the reference model (shortest-path distance $\delta$); $\sum|f|L$: power flow times length along the feeder tree.}
+\end{table}

@@ -1,0 +1,30 @@
+=== naive_sym_head: 12 instances, cfg={'time_limit': 300.0, 'threads': 3, 'symmetry': 'head'}, workers=1, stop_after=None
+[21:49:00] start naive Petit_N60_S1_0.15_Ete
+[21:52:40] done  naive Petit_N60_S1_0.15_Ete: OPTIMAL J=76.307 LB=76.307 t=219.3s failures=0
+[21:52:41] start naive Petit_N60_S1_0.25_Hiver
+[21:57:44] done  naive Petit_N60_S1_0.25_Hiver: FEASIBLE J=85.224 LB=79.355 t=301.3s failures=1
+[22:07:22] start naive Petit_N60_S2_0.15_Ete
+[22:36:21] VEILLE détectée (1673 s) : relance de ['Petit_N60_S2_0.15_Ete']
+[22:36:22] start naive Petit_N60_S2_0.15_Ete
+[23:20:25] VEILLE détectée (2510 s) : relance de ['Petit_N60_S2_0.15_Ete']
+[23:20:26] start naive Petit_N60_S2_0.15_Ete
+[23:24:45] done  naive Petit_N60_S2_0.15_Ete: OPTIMAL J=91.19 LB=91.19 t=256.4s failures=1
+[23:24:46] start naive Petit_N60_S2_0.20_Hiver
+[23:27:19] done  naive Petit_N60_S2_0.20_Hiver: OPTIMAL J=101.419 LB=101.419 t=151.8s failures=1
+[23:27:19] start naive Petit_N60_S2_0.25_Ete
+[23:28:34] done  naive Petit_N60_S2_0.25_Ete: OPTIMAL J=108.649 LB=108.649 t=73.8s failures=1
+[23:28:35] start naive Petit_N60_S3_0.15_Ete
+[23:29:04] done  naive Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=28.4s failures=1
+[23:29:05] start naive Petit_N60_S3_0.20_Hiver
+[23:34:08] done  naive Petit_N60_S3_0.20_Hiver: FEASIBLE J=128.268 LB=123.724 t=301.1s failures=2
+[23:34:08] start naive Petit_N60_S3_0.25_Ete
+[23:35:49] done  naive Petit_N60_S3_0.25_Ete: OPTIMAL J=136.876 LB=136.876 t=99.3s failures=2
+[23:35:49] start naive Petit_N75_S1_0.15_Hiver
+[23:40:52] done  naive Petit_N75_S1_0.15_Hiver: FEASIBLE J=72.722 LB=60.003 t=301.3s failures=3
+[23:40:52] start naive Petit_N75_S2_0.20_Ete
+[23:42:00] done  naive Petit_N75_S2_0.20_Ete: OPTIMAL J=106.216 LB=106.216 t=66.3s failures=3
+[23:42:01] start naive Petit_N75_S3_0.25_Hiver
+[23:47:03] done  naive Petit_N75_S3_0.25_Hiver: FEASIBLE J=186.226 LB=156.161 t=301.2s failures=4
+[23:47:03] start naive Petit_N90_S2_0.15_Ete
+[23:52:06] done  naive Petit_N90_S2_0.15_Ete: FEASIBLE J=132.945 LB=113.639 t=301.2s failures=5
+=== fin

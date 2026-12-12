@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Benchmark: 216 instances, 190 in the main set (the other 26 were known to be infeasible before this study). New inf.: main-set instances proved infeasible here (Section~\ref{sec:screen}).}
+\label{tab:instances}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrlrrrr}
+\toprule
+Class & All & Main & $|V|$ & $|V^s|$ & $|V^c|$ & $|V^c|/|V^s|$ & New inf. \\
+\midrule
+Small & 54 & 54 & 60, 75, 90 & 1, 2, 3 & 8--22 & 7.5 & 0 \\
+Medium & 54 & 50 & 150, 200, 250 & 2, 4, 6 & 22--62 & 10.2 & 0 \\
+Large & 54 & 49 & 500, 600, 700 & 3, 6, 9 & 75--176 & 20.7 & 3 \\
+Very large & 54 & 37 & 2000, 3000, 4000 & 12, 15, 18 & 300--1000 & 37.5 & 5 \\
+\bottomrule
+\end{tabular}}
+\end{table}

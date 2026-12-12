@@ -1,0 +1,221 @@
+=== naive: 190 instances, cfg={'time_limit': 900.0, 'threads': 3}, workers=1, stop_after=5
+[16:33:19] start naive Petit_N60_S1_0.15_Ete
+[16:37:12] done  naive Petit_N60_S1_0.15_Ete: OPTIMAL J=76.307 LB=76.307 t=232.8s failures=0
+[16:37:12] start naive Petit_N60_S2_0.15_Ete
+[16:38:18] done  naive Petit_N60_S2_0.15_Ete: OPTIMAL J=91.19 LB=91.19 t=64.4s failures=0
+[16:38:18] start naive Petit_N60_S3_0.15_Ete
+[16:39:01] done  naive Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=41.1s failures=0
+[16:39:01] start naive Petit_N60_S1_0.15_Hiver
+[16:42:50] done  naive Petit_N60_S1_0.15_Hiver: OPTIMAL J=69.597 LB=69.597 t=227.6s failures=0
+[16:42:50] start naive Petit_N60_S2_0.15_Hiver
+[16:48:21] done  naive Petit_N60_S2_0.15_Hiver: OPTIMAL J=95.792 LB=95.792 t=330.5s failures=0
+[16:48:21] start naive Petit_N60_S3_0.15_Hiver
+[16:57:24] done  naive Petit_N60_S3_0.15_Hiver: OPTIMAL J=100.294 LB=100.294 t=541.5s failures=0
+[16:57:24] start naive Petit_N75_S1_0.15_Hiver
+[17:12:27] done  naive Petit_N75_S1_0.15_Hiver: FEASIBLE J=72.52 LB=67.936 t=900.8s failures=1
+[17:12:27] start naive Petit_N75_S2_0.15_Hiver
+[22:50:46] done  naive Petit_N75_S2_0.15_Hiver: KILLED J=None LB=None t=20298.7s failures=2
+[22:50:46] start naive Petit_N75_S3_0.15_Hiver
+[22:50:48] done  naive Petit_N75_S3_0.15_Hiver: ERROR J=None LB=None t=0.0s failures=3
+[22:50:48] start naive Petit_N60_S1_0.20_Ete
+[22:50:50] done  naive Petit_N60_S1_0.20_Ete: ERROR J=None LB=None t=0.0s failures=4
+[22:50:50] start naive Petit_N60_S1_0.20_Hiver
+[22:50:51] done  naive Petit_N60_S1_0.20_Hiver: ERROR J=None LB=None t=0.0s failures=5
+[22:50:51] STOP: 5 échecs, 179 instances non lancées
+=== fin
+=== naive: 190 instances, cfg={'time_limit': 900.0, 'threads': 3}, workers=1, stop_after=5
+[22:53:08] start naive Petit_N75_S2_0.15_Hiver
+[23:11:09] VEILLE détectée (805 s) : relance de ['Petit_N75_S2_0.15_Hiver']
+[23:11:10] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[23:11:40] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[23:12:10] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[23:12:41] start naive Petit_N75_S2_0.15_Hiver
+=== naive: 190 instances, cfg={'time_limit': 900.0, 'threads': 3}, workers=1, stop_after=5
+[23:19:49] start naive Petit_N75_S2_0.15_Hiver
+[23:34:52] done  naive Petit_N75_S2_0.15_Hiver: FEASIBLE J=97.007 LB=86.907 t=901.2s failures=2
+[23:34:52] start naive Petit_N75_S3_0.15_Hiver
+[23:43:45] done  naive Petit_N75_S3_0.15_Hiver: OPTIMAL J=102.673 LB=102.673 t=531.5s failures=2
+[23:43:45] start naive Petit_N60_S1_0.20_Ete
+[23:44:18] done  naive Petit_N60_S1_0.20_Ete: OPTIMAL J=68.721 LB=68.721 t=31.3s failures=2
+[23:44:18] start naive Petit_N60_S1_0.20_Hiver
+[23:48:43] done  naive Petit_N60_S1_0.20_Hiver: OPTIMAL J=73.62 LB=73.62 t=263.1s failures=2
+[23:48:43] start naive Petit_N60_S2_0.20_Ete
+[23:50:21] done  naive Petit_N60_S2_0.20_Ete: OPTIMAL J=88.126 LB=88.126 t=96.3s failures=2
+[23:50:22] start naive Petit_N60_S2_0.20_Hiver
+[23:53:40] done  naive Petit_N60_S2_0.20_Hiver: OPTIMAL J=101.419 LB=101.419 t=196.2s failures=2
+[23:53:40] start naive Petit_N60_S3_0.20_Ete
+[23:57:31] done  naive Petit_N60_S3_0.20_Ete: OPTIMAL J=138.836 LB=138.836 t=229.7s failures=2
+[23:57:32] start naive Petit_N60_S3_0.20_Hiver
+[00:01:37] done  naive Petit_N60_S3_0.20_Hiver: OPTIMAL J=128.268 LB=128.268 t=244.2s failures=2
+[00:01:38] start naive Petit_N75_S1_0.15_Ete
+[01:12:10] VEILLE détectée (3503 s) : relance de ['Petit_N75_S1_0.15_Ete']
+[01:12:11] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:12:41] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:13:11] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:13:41] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:14:11] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:14:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:15:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:15:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:16:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:16:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:17:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:17:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:18:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:18:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:19:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:19:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:20:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:20:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:21:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:21:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:22:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:22:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:23:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:23:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:24:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:24:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:25:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:25:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:26:13] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:26:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:27:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:27:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:28:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:28:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:29:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:29:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:30:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:30:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:31:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:31:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:32:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:32:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:33:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:33:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:34:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:34:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:35:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:35:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:36:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:36:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:37:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:37:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:38:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:38:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:39:15] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:39:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:40:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:40:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:41:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:41:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:42:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:42:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:43:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:43:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:44:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:44:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:45:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:45:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:46:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:46:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:47:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:47:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:48:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:48:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:49:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:49:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:50:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:50:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:51:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:51:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:52:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:52:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:53:18] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:53:48] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:54:18] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:54:48] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:55:18] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:55:48] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:56:18] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:56:48] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:57:18] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:57:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:58:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:58:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:59:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[01:59:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:00:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:00:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:01:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:01:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:02:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:02:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:03:19] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:03:49] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:04:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:04:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:05:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:05:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:06:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:06:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:07:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:07:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:08:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:08:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:09:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:09:50] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:10:20] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:10:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:11:21] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:11:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:12:21] start naive Petit_N75_S1_0.15_Ete
+[02:12:23] erreur de licence sur Petit_N75_S1_0.15_Ete : attente puis relance
+[02:12:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:12:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:13:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:13:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:14:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:14:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:15:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:15:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:16:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:16:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:17:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[02:39:38] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[03:00:07] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:18:43] VEILLE détectée (36380 s) : relance de []
+[12:18:43] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:23:31] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:24:01] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:24:31] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:25:01] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:25:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:26:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:26:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:27:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:27:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:28:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:28:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:29:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:29:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:30:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:30:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:31:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:31:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:32:03] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:32:33] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:33:03] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:33:33] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:34:03] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:34:33] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:35:03] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:35:33] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:36:04] start naive Petit_N75_S1_0.15_Ete
+[12:51:06] done  naive Petit_N75_S1_0.15_Ete: FEASIBLE J=73.618 LB=69.956 t=901.3s failures=3
+[12:51:07] start naive Petit_N75_S2_0.15_Ete
+[13:06:09] done  naive Petit_N75_S2_0.15_Ete: FEASIBLE J=123.326 LB=115.302 t=900.7s failures=4
+[13:06:09] start naive Petit_N75_S3_0.15_Ete
+[13:21:11] done  naive Petit_N75_S3_0.15_Ete: FEASIBLE J=120.479 LB=111.706 t=900.7s failures=5
+[13:21:11] STOP: 5 échecs, 172 instances non lancées
+=== fin

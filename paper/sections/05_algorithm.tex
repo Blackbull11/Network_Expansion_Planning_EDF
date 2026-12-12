@@ -1,0 +1,55 @@
+\section{Solution method}\label{sec:algorithm}
+
+\Cref{alg:main} combines the screening, constructive heuristics, large neighbourhood search (LNS) and a
+branch-and-cut on \PC. Its output is always certified: an infeasibility proof, or a network accepted by an
+independent checker of conditions (i)--(iv), together with the best lower bound $\underline z$ proved by any
+component, hence a certified gap $(J-\underline z)/J$.
+
+\begin{algorithm}[t]
+\caption{Certified solver for the Steiner forest with feeder budgets.}\label{alg:main}
+\begin{algo}
+\kw{Input:} instance $(G,\Vs,\Vc,\Vt,D,\Pmax,\Lmax,n,K)$, time budget $\tau$\\
+1\>\kw{if} reach test or \eqref{eq:n1b} fails \kw{then return} \textsc{infeasible}\\
+2\>reduce $G$; build \PC with tightened big-M values\\
+3\>$\mathcal H\gets$ \{sweep, savings, repaired Voronoi, merge tree, ToMATo\}\\
+4\>$\hat F\gets$ best of $\mathcal H$ (coverage first, then length)\\
+5\>\kw{while} $\hat F$ leaves prosumers unserved \kw{and} time $<\tau/4$ \kw{do}\\
+\>\>$\hat F\gets$ \textsc{lns}$(\hat F$, seed = an unserved prosumer$)$\\
+6\>root: solve LP of \PC, add violated front and back directed cuts,\\
+\>\>residual-length and capacity cuts; repeat until no cut\\
+7\>run branch-and-cut on \PC from $\hat F$ \kw{in parallel with}\\
+\>\>\kw{loop} \textsc{lns} thread:\\
+\>\>\>read each new incumbent (callback \texttt{MIPSOL});\\
+\>\>\>$F'\gets$ \textsc{lns}(incumbent, random seed);\\
+\>\>\>\kw{if} $J(F')<J$(incumbent) \kw{then} inject $F'$ (\texttt{cbSetSolution})\\
+8\>\kw{return} best network, best bound $\underline z$ over all components\\[3pt]
+\textsc{lns}$(F,\text{seed})$: free every feeder of the sources that reach the\\
+\>seed, rebuild them by a small \PC with all other arcs fixed,\\
+\>keep the result if it is better.\\[3pt]
+\kw{Extension} (unsolved instances, 30\,min): restart from the best network\\
+\>and bound of all runs; multi-scale \textsc{lns} on 25, 50 or 90 prosumers;\\
+\>root with front and back cuts, reduced-cost fixing; global\\
+\>branch-and-cut on the reduced model (\texttt{MIPFocus}=2 if gap $<3\%$).
+\end{algo}
+\end{algorithm}
+
+\subsection{Constructive heuristics}
+All heuristics share one constructor: a prosumer joins a feeder through a shortest path of free nodes only if
+every budget remains satisfied. They never violate a constraint, but may leave prosumers unserved. They differ by
+how prosumers are grouped before routing (\emph{cluster first, route second}): by angle around their source
+(sweep), by decreasing savings $d(s,i)+d(s,j)-d(i,j)$ (savings), by graph Voronoi cells grown feeder by feeder
+and stopped before any violation, then repaired by cheapest insertion (repaired Voronoi), by the merge tree of
+the prosumers (single-linkage clusters cut when they become infeasible), or by the modes of a power density
+(ToMATo). No heuristic dominates (\cref{tab:heur}), hence the portfolio.
+
+\subsection{Service areas and border effects}\label{sec:areas}
+The reference approach decomposes the network into service areas: each source receives the cell of a weighted
+graph Voronoi diagram~\cite{Erwig2000}, with distance $L(v,s)/K_s$ to favour large substations, and each cell is
+planned separately. Two observations follow from our experiments. First, all sources of the benchmark have the
+same capacity ($K_s=70$\,MW, $n_s=8$), so any weighting by $K_s$ or $\sqrt{K_s}$ yields the unweighted diagram:
+the cells are geometric and ignore the budgets, and a feeder grown inside its cell must stop when the next
+prosumer would break a budget (\cref{tab:voronoi}). Second, a decomposition is a \emph{restriction}: when the
+cells and the source budgets are split so that the union of the sub-solutions is feasible, it can only give
+upper bounds, and prosumers near the borders stay unserved or are served at a high cost (\cref{tab:decomp}).
+\Cref{alg:main} keeps the decomposition idea where it is cheap, in the LNS neighbourhoods, which free all the
+sources that can reach a prosumer and hence straddle the borders of their service areas, and lets the global branch-and-cut arbitrate the borders.

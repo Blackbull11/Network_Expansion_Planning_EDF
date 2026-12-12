@@ -1,0 +1,26 @@
+=== bnb: 12 instances, cfg={'time_limit': 300.0, 'threads': 1}, workers=2, stop_after=None
+[23:31:44] start bnb Petit_N60_S1_0.15_Ete
+[23:31:44] start bnb Petit_N60_S1_0.25_Hiver
+[23:36:45] done  bnb Petit_N60_S1_0.15_Ete: NO_SOLUTION J=None LB=31.53 t=300.0s failures=1
+[23:36:45] done  bnb Petit_N60_S1_0.25_Hiver: NO_SOLUTION J=None LB=38.736 t=300.0s failures=2
+[23:36:46] start bnb Petit_N60_S2_0.15_Ete
+[23:36:46] start bnb Petit_N60_S2_0.20_Hiver
+[23:41:47] done  bnb Petit_N60_S2_0.20_Hiver: FEASIBLE J=118.645 LB=71.417 t=300.0s failures=3
+[23:41:48] start bnb Petit_N60_S2_0.25_Ete
+[23:41:48] done  bnb Petit_N60_S2_0.15_Ete: FEASIBLE J=104.582 LB=75.413 t=300.0s failures=4
+[23:41:48] start bnb Petit_N60_S3_0.15_Ete
+[23:44:06] done  bnb Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=136.5s failures=4
+[23:44:07] start bnb Petit_N60_S3_0.20_Hiver
+[23:46:49] done  bnb Petit_N60_S2_0.25_Ete: FEASIBLE J=177.922 LB=89.302 t=300.0s failures=5
+[23:46:50] start bnb Petit_N60_S3_0.25_Ete
+[23:49:08] done  bnb Petit_N60_S3_0.20_Hiver: FEASIBLE J=167.162 LB=83.02 t=300.0s failures=6
+[23:49:09] start bnb Petit_N75_S1_0.15_Hiver
+[23:51:51] done  bnb Petit_N60_S3_0.25_Ete: FEASIBLE J=182.644 LB=96.956 t=300.0s failures=7
+[23:51:51] start bnb Petit_N75_S2_0.20_Ete
+[23:54:11] done  bnb Petit_N75_S1_0.15_Hiver: FEASIBLE J=112.825 LB=58.631 t=300.0s failures=8
+[23:54:11] start bnb Petit_N75_S3_0.25_Hiver
+[23:56:53] done  bnb Petit_N75_S2_0.20_Ete: NO_SOLUTION J=None LB=60.461 t=300.0s failures=9
+[23:56:54] start bnb Petit_N90_S2_0.15_Ete
+[23:59:13] done  bnb Petit_N75_S3_0.25_Hiver: FEASIBLE J=207.168 LB=147.155 t=300.0s failures=10
+[00:01:56] done  bnb Petit_N90_S2_0.15_Ete: NO_SOLUTION J=None LB=60.331 t=300.0s failures=11
+=== fin

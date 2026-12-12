@@ -1,0 +1,22 @@
+=== cp_cuts: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'cuts': True, 'backloop': False}, workers=1, stop_after=None
+[14:41:41] start compact_plus Moyen_N150_S2_0.15_Ete
+[14:46:13] done  compact_plus Moyen_N150_S2_0.15_Ete: OPTIMAL J=164.307 LB=164.307 t=270.8s failures=0
+[14:46:13] start compact_plus Moyen_N150_S2_0.20_Ete
+[14:49:29] done  compact_plus Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=194.0s failures=0
+[14:49:29] start compact_plus Moyen_N150_S2_0.25_Ete
+[15:07:31] VEILLE détectée (844 s) : relance de ['Moyen_N150_S2_0.25_Ete']
+[15:07:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:33] start compact_plus Moyen_N150_S2_0.25_Ete
+[15:13:35] done  compact_plus Moyen_N150_S2_0.25_Ete: FEASIBLE J=191.144 LB=187.733 t=301.2s failures=1
+[15:13:36] start compact_plus Moyen_N200_S2_0.25_Hiver
+[15:18:38] done  compact_plus Moyen_N200_S2_0.25_Hiver: FEASIBLE J=239.027 LB=230.67 t=301.1s failures=2
+[15:18:39] start compact_plus Moyen_N250_S6_0.25_Hiver
+[15:23:42] done  compact_plus Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.853 LB=443.348 t=301.5s failures=3
+[15:23:42] start compact_plus Grand_N500_S3_0.15_Hiver
+[15:28:45] done  compact_plus Grand_N500_S3_0.15_Hiver: FEASIBLE J=420.704 LB=381.542 t=302.1s failures=4
+[15:28:46] start compact_plus Grand_N600_S6_0.20_Ete
+[15:33:49] done  compact_plus Grand_N600_S6_0.20_Ete: FEASIBLE J=629.681 LB=538.66 t=301.6s failures=5
+[15:33:50] start compact_plus TrèsGrand_N2000_S12_0.15_Ete
+[15:38:51] done  compact_plus TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1183.993 t=300.6s failures=6
+=== fin

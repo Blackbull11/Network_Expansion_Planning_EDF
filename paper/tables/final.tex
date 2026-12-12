@@ -1,0 +1,27 @@
+\begin{table*}[!t]
+\centering
+\footnotesize
+\caption{Final status of the 190 instances: pipeline alone (900\,s Small/Medium, 300\,s Large/Very large) and after the 30-min targeted extension.}
+\label{tab:final}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Class & Run & Inst. & Opt. & Inf. & $\le$1\% & $>$1\% & Part. & Gap med. & Gap max \\
+\midrule
+Small & pipeline & 54 & 54 & 0 & 0 & 0 & 0 & 0.0 & 0.0 \\
+ & + extension & 54 & 54 & 0 & 0 & 0 & 0 & 0.0 & 0.0 \\
+\midrule
+Medium & pipeline & 50 & 33 & 0 & 13 & 4 & 0 & 0.0 & 2.3 \\
+ & + extension & 50 & 43 & 0 & 3 & 4 & 0 & 0.0 & 2.3 \\
+\midrule
+Large & pipeline & 49 & 0 & 3 & 3 & 36 & 7 & 4.5 & 20.4 \\
+ & + extension & 49 & 1 & 3 & 3 & 38 & 4 & 4.0 & 11.8 \\
+\midrule
+Very large & pipeline & 37 & 0 & 5 & 0 & 2 & 30 & 24.0 & 25.2 \\
+ & + extension & 37 & 0 & 5 & 0 & 7 & 23 & 11.1 & 17.5 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Opt./Inf.: optimality/infeasibility proved. $\le$1\%, $>$1\%: complete feasible network with certified gap $(J-\underline{z})/J$ below or above 1\%, $\underline{z}$ being the best bound proved by any method. Part.: partial network without any violation (some prosumers left unconnected). Gaps in \%, over complete networks.}
+\end{table*}

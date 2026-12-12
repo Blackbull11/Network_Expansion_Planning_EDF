@@ -1,0 +1,24 @@
+\section{Conclusion}\label{sec:conclusion}
+
+We formulated the simplified distribution network expansion planning problem as a Steiner forest with feeder
+budgets, showed that its feasibility is strongly NP-complete, and replaced the feeder-indexed reference model
+by a compact model that tracks the downstream length and power of each arc. The decisive ingredient for proofs
+is the bound, not the networks: directed cuts with back cuts bring the root within a few percent of the
+optimum, after which a standard branch-and-cut proves all small and \OptM of the \CandM medium instances. With
+a cheap infeasibility screen, a heuristic portfolio and LNS exchanging networks with the solver, every
+instance of the benchmark, up to \MaxNodes nodes, receives an infeasibility proof, a network with a certified
+gap or, on \TotPART instances, a partial network without any violation.
+
+Three directions follow. A branch-cut-and-price whose pricing uses directed cuts would bring the stronger
+feeder-based bound to the instances where the compact bound stalls. Regional Lagrangian bounds would give
+meaningful certificates on very large instances, where the global root does not finish. Finally, the
+power--distance budget can be embedded in \PC as a third downstream flow, which would make the networks
+directly compliant with the full reference model.
+
+\ifdefined\usingieee
+\section*{Acknowledgment}
+\else
+\section*{Acknowledgment}
+\fi
+This work was carried out as a 10-week research project of the course APM\_51111\_EP at \'Ecole Polytechnique,
+on a problem proposed by EDF R\&D.

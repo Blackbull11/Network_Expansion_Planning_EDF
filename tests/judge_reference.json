@@ -1,0 +1,11678 @@
+{
+"attack/Grand_N500_S3_0.15_Ete": [
+true,
+395.0437,
+0,
+0
+],
+"attack/Grand_N500_S3_0.15_Hiver": [
+true,
+418.9157,
+0,
+0
+],
+"attack/Grand_N500_S3_0.20_Ete": [
+true,
+483.0,
+0,
+0
+],
+"attack/Grand_N500_S3_0.20_Hiver": [
+false,
+550.2237,
+0,
+3
+],
+"attack/Grand_N500_S3_0.25_Ete": [
+true,
+481.8306,
+0,
+0
+],
+"attack/Grand_N500_S3_0.25_Hiver": [
+false,
+575.5823,
+0,
+9
+],
+"attack/Grand_N500_S6_0.15_Ete": [
+true,
+451.8675,
+0,
+0
+],
+"attack/Grand_N500_S6_0.15_Hiver": [
+true,
+492.0068,
+0,
+0
+],
+"attack/Grand_N500_S6_0.20_Ete": [
+true,
+545.9081,
+0,
+0
+],
+"attack/Grand_N500_S6_0.20_Hiver": [
+true,
+567.7953,
+0,
+0
+],
+"attack/Grand_N500_S6_0.25_Ete": [
+true,
+624.2995,
+0,
+0
+],
+"attack/Grand_N500_S6_0.25_Hiver": [
+true,
+709.1415,
+0,
+0
+],
+"attack/Grand_N500_S9_0.15_Hiver": [
+true,
+589.6771,
+0,
+0
+],
+"attack/Grand_N500_S9_0.20_Hiver": [
+true,
+726.1958,
+0,
+0
+],
+"attack/Grand_N600_S3_0.15_Ete": [
+true,
+404.5526,
+0,
+0
+],
+"attack/Grand_N600_S3_0.15_Hiver": [
+true,
+415.5842,
+0,
+0
+],
+"attack/Grand_N600_S3_0.20_Ete": [
+true,
+461.6676,
+0,
+0
+],
+"attack/Grand_N600_S3_0.20_Hiver": [
+false,
+615.3989,
+0,
+5
+],
+"attack/Grand_N600_S3_0.25_Ete": [
+true,
+484.1278,
+0,
+0
+],
+"attack/Grand_N600_S6_0.15_Ete": [
+true,
+526.9351,
+0,
+0
+],
+"attack/Grand_N600_S6_0.15_Hiver": [
+true,
+574.2267,
+0,
+0
+],
+"attack/Grand_N600_S6_0.20_Ete": [
+true,
+614.6718,
+0,
+0
+],
+"attack/Grand_N600_S6_0.20_Hiver": [
+true,
+692.9253,
+0,
+0
+],
+"attack/Grand_N600_S6_0.25_Ete": [
+true,
+693.7322,
+0,
+0
+],
+"attack/Grand_N600_S6_0.25_Hiver": [
+true,
+785.0744,
+0,
+0
+],
+"attack/Grand_N600_S9_0.15_Ete": [
+true,
+617.7965,
+0,
+0
+],
+"attack/Grand_N600_S9_0.15_Hiver": [
+true,
+657.1377,
+0,
+0
+],
+"attack/Grand_N600_S9_0.20_Ete": [
+true,
+733.61,
+0,
+0
+],
+"attack/Grand_N600_S9_0.20_Hiver": [
+true,
+750.3343,
+0,
+0
+],
+"attack/Grand_N600_S9_0.25_Ete": [
+true,
+807.9003,
+0,
+0
+],
+"attack/Grand_N600_S9_0.25_Hiver": [
+true,
+901.813,
+0,
+0
+],
+"attack/Grand_N700_S3_0.15_Ete": [
+true,
+406.1981,
+0,
+0
+],
+"attack/Grand_N700_S3_0.20_Ete": [
+true,
+500.7246,
+0,
+0
+],
+"attack/Grand_N700_S3_0.25_Ete": [
+true,
+574.8933,
+0,
+0
+],
+"attack/Grand_N700_S6_0.15_Ete": [
+true,
+574.1119,
+0,
+0
+],
+"attack/Grand_N700_S6_0.15_Hiver": [
+true,
+634.7161,
+0,
+0
+],
+"attack/Grand_N700_S6_0.20_Ete": [
+true,
+716.6268,
+0,
+0
+],
+"attack/Grand_N700_S6_0.20_Hiver": [
+true,
+722.503,
+0,
+0
+],
+"attack/Grand_N700_S6_0.25_Ete": [
+false,
+808.2082,
+0,
+1
+],
+"attack/Grand_N700_S6_0.25_Hiver": [
+true,
+875.9893,
+0,
+0
+],
+"attack/Grand_N700_S9_0.15_Ete": [
+true,
+723.4853,
+0,
+0
+],
+"attack/Grand_N700_S9_0.15_Hiver": [
+true,
+736.1118,
+0,
+0
+],
+"attack/Grand_N700_S9_0.20_Ete": [
+true,
+800.2456,
+0,
+0
+],
+"attack/Grand_N700_S9_0.20_Hiver": [
+true,
+889.7171,
+0,
+0
+],
+"attack/Grand_N700_S9_0.25_Ete": [
+true,
+952.9401,
+0,
+0
+],
+"attack/Grand_N700_S9_0.25_Hiver": [
+true,
+1045.1284,
+0,
+0
+],
+"attack/Moyen_N200_S2_0.15_Ete": [
+true,
+193.0616,
+0,
+0
+],
+"attack/Moyen_N200_S2_0.20_Ete": [
+true,
+204.8763,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.15_Ete": [
+true,
+196.4096,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.15_Hiver": [
+true,
+234.5365,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.20_Ete": [
+true,
+220.7676,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.20_Hiver": [
+true,
+243.2524,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.25_Ete": [
+true,
+249.8026,
+0,
+0
+],
+"attack/Moyen_N250_S2_0.25_Hiver": [
+true,
+298.543,
+0,
+0
+],
+"attack/Moyen_N250_S4_0.15_Hiver": [
+true,
+283.1951,
+0,
+0
+],
+"attack/Moyen_N250_S4_0.20_Ete": [
+true,
+315.9196,
+0,
+0
+],
+"attack/Moyen_N250_S4_0.20_Hiver": [
+true,
+336.9216,
+0,
+0
+],
+"attack/Moyen_N250_S4_0.25_Ete": [
+true,
+363.2387,
+0,
+0
+],
+"attack/Moyen_N250_S4_0.25_Hiver": [
+true,
+376.4068,
+0,
+0
+],
+"attack/Moyen_N250_S6_0.15_Ete": [
+true,
+365.6851,
+0,
+0
+],
+"attack/Moyen_N250_S6_0.25_Ete": [
+true,
+485.5131,
+0,
+0
+],
+"attack/Moyen_N250_S6_0.25_Hiver": [
+true,
+461.669,
+0,
+0
+],
+"attack/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1589.5074,
+0,
+2
+],
+"attack/TrèsGrand_N2000_S12_0.15_Hiver": [
+true,
+1625.8565,
+0,
+0
+],
+"attack/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1837.3301,
+0,
+3
+],
+"attack/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+2082.6361,
+0,
+13
+],
+"attack/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2159.0973,
+0,
+9
+],
+"attack/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2091.345,
+0,
+1
+],
+"attack/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2418.3669,
+0,
+6
+],
+"attack/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2142.7452,
+0,
+1
+],
+"attack/TrèsGrand_N2000_S18_0.15_Hiver": [
+true,
+1890.5165,
+0,
+0
+],
+"attack/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2616.2317,
+0,
+3
+],
+"attack/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+3063.6951,
+0,
+1
+],
+"attack/TrèsGrand_N2000_S18_0.25_Hiver": [
+true,
+2608.8433,
+0,
+0
+],
+"attack/TrèsGrand_N3000_S12_0.15_Ete": [
+true,
+1830.9032,
+0,
+0
+],
+"attack/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2162.4769,
+0,
+4
+],
+"attack/TrèsGrand_N3000_S12_0.20_Ete": [
+true,
+2069.4563,
+0,
+0
+],
+"attack/TrèsGrand_N3000_S12_0.25_Ete": [
+true,
+2531.7861,
+0,
+0
+],
+"attack/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2594.3125,
+0,
+2
+],
+"attack/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2844.4451,
+0,
+11
+],
+"attack/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+3159.9778,
+0,
+6
+],
+"attack/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+3149.1843,
+0,
+18
+],
+"attack/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3330.308,
+0,
+22
+],
+"attack/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2320.7362,
+0,
+3
+],
+"attack/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2570.5758,
+0,
+41
+],
+"attack/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+3017.0546,
+0,
+36
+],
+"attack/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2729.403,
+0,
+3
+],
+"attack/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+3039.8863,
+0,
+15
+],
+"attack/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3446.2971,
+0,
+17
+],
+"attack/TrèsGrand_N4000_S18_0.15_Ete": [
+true,
+2723.4503,
+0,
+0
+],
+"attack/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3507.0953,
+0,
+8
+],
+"attack/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3712.3587,
+0,
+27
+],
+"bnb/Petit_N60_S2_0.15_Ete": [
+true,
+104.582,
+0,
+0
+],
+"bnb/Petit_N60_S2_0.20_Hiver": [
+true,
+118.6453,
+0,
+0
+],
+"bnb/Petit_N60_S2_0.25_Ete": [
+true,
+177.9218,
+0,
+0
+],
+"bnb/Petit_N60_S3_0.15_Ete": [
+true,
+70.5051,
+0,
+0
+],
+"bnb/Petit_N60_S3_0.20_Hiver": [
+true,
+167.1616,
+0,
+0
+],
+"bnb/Petit_N60_S3_0.25_Ete": [
+true,
+182.6439,
+0,
+0
+],
+"bnb/Petit_N75_S1_0.15_Hiver": [
+true,
+112.8251,
+0,
+0
+],
+"bnb/Petit_N75_S3_0.25_Hiver": [
+true,
+207.1677,
+0,
+0
+],
+"bp/Grand_N600_S6_0.20_Ete": [
+true,
+739.6949,
+0,
+0
+],
+"bp/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"bp/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"bp/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"bp/Moyen_N200_S2_0.25_Hiver": [
+true,
+251.467,
+0,
+0
+],
+"bp/Moyen_N250_S6_0.25_Hiver": [
+true,
+467.2657,
+0,
+0
+],
+"bp/Petit_N60_S1_0.15_Ete": [
+true,
+76.3072,
+0,
+0
+],
+"bp/Petit_N60_S1_0.25_Hiver": [
+true,
+85.2237,
+0,
+0
+],
+"bp/Petit_N60_S2_0.15_Ete": [
+true,
+91.1904,
+0,
+0
+],
+"bp/Petit_N60_S2_0.20_Hiver": [
+true,
+101.4188,
+0,
+0
+],
+"bp/Petit_N60_S2_0.25_Ete": [
+true,
+108.6486,
+0,
+0
+],
+"bp/Petit_N60_S3_0.15_Ete": [
+true,
+70.5051,
+0,
+0
+],
+"bp/Petit_N60_S3_0.20_Hiver": [
+true,
+128.2682,
+0,
+0
+],
+"bp/Petit_N60_S3_0.25_Ete": [
+true,
+136.8759,
+0,
+0
+],
+"bp/Petit_N75_S1_0.15_Hiver": [
+true,
+72.5201,
+0,
+0
+],
+"bp/Petit_N75_S2_0.20_Ete": [
+true,
+106.2161,
+0,
+0
+],
+"bp/Petit_N75_S3_0.25_Hiver": [
+true,
+186.226,
+0,
+0
+],
+"bp/Petit_N90_S2_0.15_Ete": [
+true,
+132.9448,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.15_Hiver": [
+true,
+161.9089,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.20_Hiver": [
+true,
+185.0271,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"compact/Moyen_N150_S2_0.25_Hiver": [
+true,
+213.3508,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.15_Ete": [
+true,
+198.9627,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.15_Hiver": [
+true,
+186.5242,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.20_Ete": [
+true,
+209.6766,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.20_Hiver": [
+true,
+247.614,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.25_Ete": [
+true,
+273.613,
+0,
+0
+],
+"compact/Moyen_N150_S4_0.25_Hiver": [
+true,
+272.4882,
+0,
+0
+],
+"compact/Moyen_N150_S6_0.15_Ete": [
+true,
+173.101,
+0,
+0
+],
+"compact/Moyen_N150_S6_0.15_Hiver": [
+true,
+225.043,
+0,
+0
+],
+"compact/Moyen_N150_S6_0.20_Ete": [
+true,
+293.4745,
+0,
+0
+],
+"compact/Moyen_N150_S6_0.20_Hiver": [
+true,
+260.4705,
+0,
+0
+],
+"compact/Moyen_N150_S6_0.25_Ete": [
+true,
+338.4263,
+0,
+0
+],
+"compact/Moyen_N200_S2_0.15_Ete": [
+true,
+193.0616,
+0,
+0
+],
+"compact/Moyen_N200_S2_0.15_Hiver": [
+true,
+171.0662,
+0,
+0
+],
+"compact/Moyen_N200_S6_0.15_Ete": [
+true,
+249.4884,
+0,
+0
+],
+"compact/Moyen_N200_S6_0.15_Hiver": [
+true,
+263.1329,
+0,
+0
+],
+"compact/Moyen_N250_S2_0.15_Ete": [
+true,
+196.4096,
+0,
+0
+],
+"compact/Moyen_N250_S2_0.15_Hiver": [
+true,
+234.5365,
+0,
+0
+],
+"compact/Moyen_N250_S4_0.15_Ete": [
+true,
+283.3667,
+0,
+0
+],
+"compact/Moyen_N250_S4_0.15_Hiver": [
+true,
+283.1951,
+0,
+0
+],
+"compact/Petit_N60_S1_0.15_Ete": [
+true,
+76.3072,
+0,
+0
+],
+"compact/Petit_N60_S1_0.15_Hiver": [
+true,
+69.5966,
+0,
+0
+],
+"compact/Petit_N60_S1_0.20_Ete": [
+true,
+68.7214,
+0,
+0
+],
+"compact/Petit_N60_S1_0.20_Hiver": [
+true,
+73.6196,
+0,
+0
+],
+"compact/Petit_N60_S1_0.25_Ete": [
+true,
+91.9443,
+0,
+0
+],
+"compact/Petit_N60_S1_0.25_Hiver": [
+true,
+85.2237,
+0,
+0
+],
+"compact/Petit_N60_S2_0.15_Ete": [
+true,
+91.1904,
+0,
+0
+],
+"compact/Petit_N60_S2_0.15_Hiver": [
+true,
+95.7917,
+0,
+0
+],
+"compact/Petit_N60_S2_0.20_Ete": [
+true,
+88.1263,
+0,
+0
+],
+"compact/Petit_N60_S2_0.20_Hiver": [
+true,
+101.4188,
+0,
+0
+],
+"compact/Petit_N60_S2_0.25_Ete": [
+true,
+108.6486,
+0,
+0
+],
+"compact/Petit_N60_S2_0.25_Hiver": [
+true,
+136.6732,
+0,
+0
+],
+"compact/Petit_N60_S3_0.15_Ete": [
+true,
+70.5051,
+0,
+0
+],
+"compact/Petit_N60_S3_0.15_Hiver": [
+true,
+100.2944,
+0,
+0
+],
+"compact/Petit_N60_S3_0.20_Ete": [
+true,
+138.8364,
+0,
+0
+],
+"compact/Petit_N60_S3_0.20_Hiver": [
+true,
+128.2682,
+0,
+0
+],
+"compact/Petit_N60_S3_0.25_Ete": [
+true,
+136.8759,
+0,
+0
+],
+"compact/Petit_N60_S3_0.25_Hiver": [
+true,
+152.1394,
+0,
+0
+],
+"compact/Petit_N75_S1_0.15_Ete": [
+true,
+73.6185,
+0,
+0
+],
+"compact/Petit_N75_S1_0.15_Hiver": [
+true,
+72.5201,
+0,
+0
+],
+"compact/Petit_N75_S1_0.20_Ete": [
+true,
+80.0682,
+0,
+0
+],
+"compact/Petit_N75_S1_0.20_Hiver": [
+true,
+89.1146,
+0,
+0
+],
+"compact/Petit_N75_S1_0.25_Ete": [
+true,
+106.312,
+0,
+0
+],
+"compact/Petit_N75_S1_0.25_Hiver": [
+true,
+94.2184,
+0,
+0
+],
+"compact/Petit_N75_S2_0.15_Ete": [
+true,
+123.3255,
+0,
+0
+],
+"compact/Petit_N75_S2_0.15_Hiver": [
+true,
+97.0068,
+0,
+0
+],
+"compact/Petit_N75_S2_0.20_Ete": [
+true,
+106.2161,
+0,
+0
+],
+"compact/Petit_N75_S2_0.20_Hiver": [
+true,
+127.5269,
+0,
+0
+],
+"compact/Petit_N75_S2_0.25_Ete": [
+true,
+114.7021,
+0,
+0
+],
+"compact/Petit_N75_S2_0.25_Hiver": [
+true,
+126.4145,
+0,
+0
+],
+"compact/Petit_N75_S3_0.15_Ete": [
+true,
+120.4786,
+0,
+0
+],
+"compact/Petit_N75_S3_0.15_Hiver": [
+true,
+102.6727,
+0,
+0
+],
+"compact/Petit_N75_S3_0.20_Ete": [
+true,
+190.2345,
+0,
+0
+],
+"compact/Petit_N75_S3_0.20_Hiver": [
+true,
+149.1192,
+0,
+0
+],
+"compact/Petit_N75_S3_0.25_Ete": [
+true,
+133.1358,
+0,
+0
+],
+"compact/Petit_N75_S3_0.25_Hiver": [
+true,
+186.226,
+0,
+0
+],
+"compact/Petit_N90_S1_0.15_Ete": [
+true,
+78.0675,
+0,
+0
+],
+"compact/Petit_N90_S1_0.15_Hiver": [
+true,
+73.1798,
+0,
+0
+],
+"compact/Petit_N90_S1_0.20_Ete": [
+true,
+79.174,
+0,
+0
+],
+"compact/Petit_N90_S1_0.20_Hiver": [
+true,
+90.7056,
+0,
+0
+],
+"compact/Petit_N90_S1_0.25_Ete": [
+true,
+111.2164,
+0,
+0
+],
+"compact/Petit_N90_S1_0.25_Hiver": [
+true,
+101.4962,
+0,
+0
+],
+"compact/Petit_N90_S2_0.15_Ete": [
+true,
+132.9448,
+0,
+0
+],
+"compact/Petit_N90_S2_0.15_Hiver": [
+true,
+97.2049,
+0,
+0
+],
+"compact/Petit_N90_S2_0.20_Ete": [
+true,
+96.8175,
+0,
+0
+],
+"compact/Petit_N90_S2_0.20_Hiver": [
+true,
+136.6677,
+0,
+0
+],
+"compact/Petit_N90_S2_0.25_Ete": [
+true,
+144.7177,
+0,
+0
+],
+"compact/Petit_N90_S2_0.25_Hiver": [
+true,
+148.6342,
+0,
+0
+],
+"compact/Petit_N90_S3_0.15_Ete": [
+true,
+125.0133,
+0,
+0
+],
+"compact/Petit_N90_S3_0.15_Hiver": [
+true,
+122.2054,
+0,
+0
+],
+"compact/Petit_N90_S3_0.20_Ete": [
+true,
+167.9593,
+0,
+0
+],
+"compact/Petit_N90_S3_0.20_Hiver": [
+true,
+158.3993,
+0,
+0
+],
+"compact/Petit_N90_S3_0.25_Ete": [
+true,
+156.7438,
+0,
+0
+],
+"compact/Petit_N90_S3_0.25_Hiver": [
+true,
+180.0914,
+0,
+0
+],
+"compact_init/Grand_N500_S3_0.15_Hiver": [
+true,
+456.1103,
+0,
+0
+],
+"compact_init/Grand_N600_S6_0.20_Ete": [
+true,
+621.8515,
+0,
+0
+],
+"compact_init/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"compact_init/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"compact_init/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"compact_init/Moyen_N200_S2_0.25_Hiver": [
+true,
+237.3882,
+0,
+0
+],
+"compact_init/Moyen_N250_S6_0.25_Hiver": [
+true,
+461.669,
+0,
+0
+],
+"compact_plus/Grand_N500_S3_0.15_Hiver": [
+true,
+426.0007,
+0,
+0
+],
+"compact_plus/Grand_N600_S6_0.20_Ete": [
+true,
+614.6718,
+0,
+0
+],
+"compact_plus/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"compact_plus/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"compact_plus/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"compact_plus/Moyen_N200_S2_0.25_Hiver": [
+true,
+236.6461,
+0,
+0
+],
+"compact_plus/Moyen_N250_S6_0.25_Hiver": [
+true,
+461.669,
+0,
+0
+],
+"compact_plus/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1659.4466,
+0,
+2
+],
+"decomp/Grand_N500_S3_0.15_Hiver": [
+false,
+351.9164,
+0,
+16
+],
+"decomp/Grand_N600_S6_0.20_Ete": [
+true,
+622.2062,
+0,
+0
+],
+"decomp/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"decomp/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"decomp/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"decomp/Moyen_N200_S2_0.25_Hiver": [
+true,
+236.6461,
+0,
+0
+],
+"decomp/Moyen_N250_S6_0.25_Hiver": [
+true,
+461.669,
+0,
+0
+],
+"decomp/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1445.841,
+0,
+34
+],
+"final/Grand_N500_S3_0.15_Ete": [
+true,
+400.9743,
+0,
+0
+],
+"final/Grand_N500_S3_0.15_Hiver": [
+true,
+422.4767,
+0,
+0
+],
+"final/Grand_N500_S3_0.20_Ete": [
+false,
+518.1161,
+0,
+1
+],
+"final/Grand_N500_S3_0.20_Hiver": [
+false,
+516.4061,
+0,
+6
+],
+"final/Grand_N500_S3_0.25_Ete": [
+true,
+567.1724,
+0,
+0
+],
+"final/Grand_N500_S3_0.25_Hiver": [
+false,
+570.8365,
+0,
+10
+],
+"final/Grand_N500_S6_0.15_Ete": [
+true,
+451.8675,
+0,
+0
+],
+"final/Grand_N500_S6_0.15_Hiver": [
+true,
+492.0068,
+0,
+0
+],
+"final/Grand_N500_S6_0.20_Ete": [
+true,
+545.9081,
+0,
+0
+],
+"final/Grand_N500_S6_0.20_Hiver": [
+true,
+571.3927,
+0,
+0
+],
+"final/Grand_N500_S6_0.25_Ete": [
+true,
+628.2948,
+0,
+0
+],
+"final/Grand_N500_S6_0.25_Hiver": [
+true,
+714.2905,
+0,
+0
+],
+"final/Grand_N500_S9_0.15_Hiver": [
+true,
+591.698,
+0,
+0
+],
+"final/Grand_N500_S9_0.20_Hiver": [
+true,
+726.1958,
+0,
+0
+],
+"final/Grand_N600_S3_0.15_Ete": [
+true,
+413.6518,
+0,
+0
+],
+"final/Grand_N600_S3_0.15_Hiver": [
+true,
+415.5842,
+0,
+0
+],
+"final/Grand_N600_S3_0.20_Ete": [
+true,
+465.0531,
+0,
+0
+],
+"final/Grand_N600_S3_0.20_Hiver": [
+false,
+542.1382,
+0,
+17
+],
+"final/Grand_N600_S3_0.25_Ete": [
+true,
+490.6501,
+0,
+0
+],
+"final/Grand_N600_S6_0.15_Ete": [
+true,
+529.8663,
+0,
+0
+],
+"final/Grand_N600_S6_0.15_Hiver": [
+true,
+575.0165,
+0,
+0
+],
+"final/Grand_N600_S6_0.20_Ete": [
+true,
+624.3787,
+0,
+0
+],
+"final/Grand_N600_S6_0.20_Hiver": [
+true,
+703.6707,
+0,
+0
+],
+"final/Grand_N600_S6_0.25_Ete": [
+true,
+697.3157,
+0,
+0
+],
+"final/Grand_N600_S6_0.25_Hiver": [
+true,
+787.6726,
+0,
+0
+],
+"final/Grand_N600_S9_0.15_Ete": [
+true,
+617.7965,
+0,
+0
+],
+"final/Grand_N600_S9_0.15_Hiver": [
+true,
+657.1377,
+0,
+0
+],
+"final/Grand_N600_S9_0.20_Ete": [
+true,
+740.4317,
+0,
+0
+],
+"final/Grand_N600_S9_0.20_Hiver": [
+true,
+752.9237,
+0,
+0
+],
+"final/Grand_N600_S9_0.25_Ete": [
+true,
+808.8607,
+0,
+0
+],
+"final/Grand_N600_S9_0.25_Hiver": [
+true,
+903.1156,
+0,
+0
+],
+"final/Grand_N700_S3_0.15_Ete": [
+true,
+413.3338,
+0,
+0
+],
+"final/Grand_N700_S3_0.20_Ete": [
+false,
+563.3875,
+0,
+1
+],
+"final/Grand_N700_S3_0.25_Ete": [
+false,
+677.0896,
+0,
+2
+],
+"final/Grand_N700_S6_0.15_Ete": [
+true,
+577.077,
+0,
+0
+],
+"final/Grand_N700_S6_0.15_Hiver": [
+true,
+649.1521,
+0,
+0
+],
+"final/Grand_N700_S6_0.20_Ete": [
+true,
+739.6486,
+0,
+0
+],
+"final/Grand_N700_S6_0.20_Hiver": [
+true,
+731.8277,
+0,
+0
+],
+"final/Grand_N700_S6_0.25_Ete": [
+false,
+895.5945,
+0,
+1
+],
+"final/Grand_N700_S6_0.25_Hiver": [
+true,
+876.794,
+0,
+0
+],
+"final/Grand_N700_S9_0.15_Ete": [
+true,
+730.0127,
+0,
+0
+],
+"final/Grand_N700_S9_0.15_Hiver": [
+true,
+741.1889,
+0,
+0
+],
+"final/Grand_N700_S9_0.20_Ete": [
+true,
+803.2565,
+0,
+0
+],
+"final/Grand_N700_S9_0.20_Hiver": [
+true,
+898.7227,
+0,
+0
+],
+"final/Grand_N700_S9_0.25_Ete": [
+true,
+962.1618,
+0,
+0
+],
+"final/Grand_N700_S9_0.25_Hiver": [
+true,
+1056.3831,
+0,
+0
+],
+"final/Moyen_N150_S2_0.15_Ete": [
+true,
+164.307,
+0,
+0
+],
+"final/Moyen_N150_S2_0.15_Hiver": [
+true,
+161.9089,
+0,
+0
+],
+"final/Moyen_N150_S2_0.20_Ete": [
+true,
+193.8184,
+0,
+0
+],
+"final/Moyen_N150_S2_0.20_Hiver": [
+true,
+185.0271,
+0,
+0
+],
+"final/Moyen_N150_S2_0.25_Ete": [
+true,
+191.1439,
+0,
+0
+],
+"final/Moyen_N150_S2_0.25_Hiver": [
+true,
+213.3508,
+0,
+0
+],
+"final/Moyen_N150_S4_0.15_Ete": [
+true,
+198.9627,
+0,
+0
+],
+"final/Moyen_N150_S4_0.15_Hiver": [
+true,
+186.5242,
+0,
+0
+],
+"final/Moyen_N150_S4_0.20_Ete": [
+true,
+209.6766,
+0,
+0
+],
+"final/Moyen_N150_S4_0.20_Hiver": [
+true,
+247.614,
+0,
+0
+],
+"final/Moyen_N150_S4_0.25_Ete": [
+true,
+273.613,
+0,
+0
+],
+"final/Moyen_N150_S4_0.25_Hiver": [
+true,
+272.4882,
+0,
+0
+],
+"final/Moyen_N150_S6_0.15_Ete": [
+true,
+173.101,
+0,
+0
+],
+"final/Moyen_N150_S6_0.15_Hiver": [
+true,
+225.043,
+0,
+0
+],
+"final/Moyen_N150_S6_0.20_Ete": [
+true,
+293.4745,
+0,
+0
+],
+"final/Moyen_N150_S6_0.20_Hiver": [
+true,
+260.4705,
+0,
+0
+],
+"final/Moyen_N150_S6_0.25_Ete": [
+true,
+338.4263,
+0,
+0
+],
+"final/Moyen_N200_S2_0.15_Ete": [
+true,
+193.0616,
+0,
+0
+],
+"final/Moyen_N200_S2_0.15_Hiver": [
+true,
+171.0662,
+0,
+0
+],
+"final/Moyen_N200_S2_0.20_Ete": [
+true,
+204.8763,
+0,
+0
+],
+"final/Moyen_N200_S2_0.20_Hiver": [
+true,
+217.6603,
+0,
+0
+],
+"final/Moyen_N200_S2_0.25_Ete": [
+true,
+217.8433,
+0,
+0
+],
+"final/Moyen_N200_S2_0.25_Hiver": [
+true,
+236.6461,
+0,
+0
+],
+"final/Moyen_N200_S4_0.20_Ete": [
+true,
+301.6791,
+0,
+0
+],
+"final/Moyen_N200_S4_0.20_Hiver": [
+true,
+334.0046,
+0,
+0
+],
+"final/Moyen_N200_S4_0.25_Ete": [
+true,
+407.2314,
+0,
+0
+],
+"final/Moyen_N200_S6_0.15_Ete": [
+true,
+249.4884,
+0,
+0
+],
+"final/Moyen_N200_S6_0.15_Hiver": [
+true,
+263.1329,
+0,
+0
+],
+"final/Moyen_N200_S6_0.20_Ete": [
+true,
+316.0156,
+0,
+0
+],
+"final/Moyen_N200_S6_0.20_Hiver": [
+true,
+321.4271,
+0,
+0
+],
+"final/Moyen_N200_S6_0.25_Ete": [
+true,
+382.9249,
+0,
+0
+],
+"final/Moyen_N200_S6_0.25_Hiver": [
+true,
+367.8919,
+0,
+0
+],
+"final/Moyen_N250_S2_0.15_Ete": [
+true,
+196.4096,
+0,
+0
+],
+"final/Moyen_N250_S2_0.15_Hiver": [
+true,
+234.6283,
+0,
+0
+],
+"final/Moyen_N250_S2_0.20_Ete": [
+true,
+220.7676,
+0,
+0
+],
+"final/Moyen_N250_S2_0.20_Hiver": [
+true,
+243.2524,
+0,
+0
+],
+"final/Moyen_N250_S2_0.25_Ete": [
+true,
+249.8026,
+0,
+0
+],
+"final/Moyen_N250_S2_0.25_Hiver": [
+true,
+298.543,
+0,
+0
+],
+"final/Moyen_N250_S4_0.15_Ete": [
+true,
+283.3667,
+0,
+0
+],
+"final/Moyen_N250_S4_0.15_Hiver": [
+true,
+283.1951,
+0,
+0
+],
+"final/Moyen_N250_S4_0.20_Ete": [
+true,
+315.9196,
+0,
+0
+],
+"final/Moyen_N250_S4_0.20_Hiver": [
+true,
+336.9216,
+0,
+0
+],
+"final/Moyen_N250_S4_0.25_Ete": [
+true,
+363.2387,
+0,
+0
+],
+"final/Moyen_N250_S4_0.25_Hiver": [
+true,
+376.4068,
+0,
+0
+],
+"final/Moyen_N250_S6_0.15_Ete": [
+true,
+365.6851,
+0,
+0
+],
+"final/Moyen_N250_S6_0.15_Hiver": [
+true,
+287.9565,
+0,
+0
+],
+"final/Moyen_N250_S6_0.20_Ete": [
+true,
+387.3711,
+0,
+0
+],
+"final/Moyen_N250_S6_0.20_Hiver": [
+true,
+364.8658,
+0,
+0
+],
+"final/Moyen_N250_S6_0.25_Ete": [
+true,
+485.5131,
+0,
+0
+],
+"final/Moyen_N250_S6_0.25_Hiver": [
+true,
+461.669,
+0,
+0
+],
+"final/Petit_N60_S1_0.15_Ete": [
+true,
+76.3072,
+0,
+0
+],
+"final/Petit_N60_S1_0.15_Hiver": [
+true,
+69.5966,
+0,
+0
+],
+"final/Petit_N60_S1_0.20_Ete": [
+true,
+68.7214,
+0,
+0
+],
+"final/Petit_N60_S1_0.20_Hiver": [
+true,
+73.6196,
+0,
+0
+],
+"final/Petit_N60_S1_0.25_Ete": [
+true,
+91.9443,
+0,
+0
+],
+"final/Petit_N60_S1_0.25_Hiver": [
+true,
+85.2237,
+0,
+0
+],
+"final/Petit_N60_S2_0.15_Ete": [
+true,
+91.1904,
+0,
+0
+],
+"final/Petit_N60_S2_0.15_Hiver": [
+true,
+95.7917,
+0,
+0
+],
+"final/Petit_N60_S2_0.20_Ete": [
+true,
+88.1263,
+0,
+0
+],
+"final/Petit_N60_S2_0.20_Hiver": [
+true,
+101.4188,
+0,
+0
+],
+"final/Petit_N60_S2_0.25_Ete": [
+true,
+108.6486,
+0,
+0
+],
+"final/Petit_N60_S2_0.25_Hiver": [
+true,
+136.6732,
+0,
+0
+],
+"final/Petit_N60_S3_0.15_Ete": [
+true,
+70.5051,
+0,
+0
+],
+"final/Petit_N60_S3_0.15_Hiver": [
+true,
+100.2944,
+0,
+0
+],
+"final/Petit_N60_S3_0.20_Ete": [
+true,
+138.8364,
+0,
+0
+],
+"final/Petit_N60_S3_0.20_Hiver": [
+true,
+128.2682,
+0,
+0
+],
+"final/Petit_N60_S3_0.25_Ete": [
+true,
+136.8759,
+0,
+0
+],
+"final/Petit_N60_S3_0.25_Hiver": [
+true,
+152.1394,
+0,
+0
+],
+"final/Petit_N75_S1_0.15_Ete": [
+true,
+73.6185,
+0,
+0
+],
+"final/Petit_N75_S1_0.15_Hiver": [
+true,
+72.5201,
+0,
+0
+],
+"final/Petit_N75_S1_0.20_Ete": [
+true,
+80.0682,
+0,
+0
+],
+"final/Petit_N75_S1_0.20_Hiver": [
+true,
+89.1146,
+0,
+0
+],
+"final/Petit_N75_S1_0.25_Ete": [
+true,
+106.312,
+0,
+0
+],
+"final/Petit_N75_S1_0.25_Hiver": [
+true,
+94.2184,
+0,
+0
+],
+"final/Petit_N75_S2_0.15_Ete": [
+true,
+123.3255,
+0,
+0
+],
+"final/Petit_N75_S2_0.15_Hiver": [
+true,
+97.0068,
+0,
+0
+],
+"final/Petit_N75_S2_0.20_Ete": [
+true,
+106.2161,
+0,
+0
+],
+"final/Petit_N75_S2_0.20_Hiver": [
+true,
+127.5269,
+0,
+0
+],
+"final/Petit_N75_S2_0.25_Ete": [
+true,
+114.7021,
+0,
+0
+],
+"final/Petit_N75_S2_0.25_Hiver": [
+true,
+126.4145,
+0,
+0
+],
+"final/Petit_N75_S3_0.15_Ete": [
+true,
+120.4786,
+0,
+0
+],
+"final/Petit_N75_S3_0.15_Hiver": [
+true,
+102.6727,
+0,
+0
+],
+"final/Petit_N75_S3_0.20_Ete": [
+true,
+190.2345,
+0,
+0
+],
+"final/Petit_N75_S3_0.20_Hiver": [
+true,
+149.1192,
+0,
+0
+],
+"final/Petit_N75_S3_0.25_Ete": [
+true,
+133.1358,
+0,
+0
+],
+"final/Petit_N75_S3_0.25_Hiver": [
+true,
+186.226,
+0,
+0
+],
+"final/Petit_N90_S1_0.15_Ete": [
+true,
+78.0675,
+0,
+0
+],
+"final/Petit_N90_S1_0.15_Hiver": [
+true,
+73.1798,
+0,
+0
+],
+"final/Petit_N90_S1_0.20_Ete": [
+true,
+79.174,
+0,
+0
+],
+"final/Petit_N90_S1_0.20_Hiver": [
+true,
+90.7056,
+0,
+0
+],
+"final/Petit_N90_S1_0.25_Ete": [
+true,
+111.2164,
+0,
+0
+],
+"final/Petit_N90_S1_0.25_Hiver": [
+true,
+101.4962,
+0,
+0
+],
+"final/Petit_N90_S2_0.15_Ete": [
+true,
+132.9448,
+0,
+0
+],
+"final/Petit_N90_S2_0.15_Hiver": [
+true,
+97.2049,
+0,
+0
+],
+"final/Petit_N90_S2_0.20_Ete": [
+true,
+96.8175,
+0,
+0
+],
+"final/Petit_N90_S2_0.20_Hiver": [
+true,
+136.6677,
+0,
+0
+],
+"final/Petit_N90_S2_0.25_Ete": [
+true,
+144.7177,
+0,
+0
+],
+"final/Petit_N90_S2_0.25_Hiver": [
+true,
+148.6342,
+0,
+0
+],
+"final/Petit_N90_S3_0.15_Ete": [
+true,
+125.0133,
+0,
+0
+],
+"final/Petit_N90_S3_0.15_Hiver": [
+true,
+122.2054,
+0,
+0
+],
+"final/Petit_N90_S3_0.20_Ete": [
+true,
+167.9593,
+0,
+0
+],
+"final/Petit_N90_S3_0.20_Hiver": [
+true,
+158.3993,
+0,
+0
+],
+"final/Petit_N90_S3_0.25_Ete": [
+true,
+156.7438,
+0,
+0
+],
+"final/Petit_N90_S3_0.25_Hiver": [
+true,
+180.0914,
+0,
+0
+],
+"final/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1690.6672,
+0,
+2
+],
+"final/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1812.8256,
+0,
+6
+],
+"final/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1885.5735,
+0,
+16
+],
+"final/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+2091.791,
+0,
+20
+],
+"final/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2275.0659,
+0,
+22
+],
+"final/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2144.9483,
+0,
+2
+],
+"final/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2439.4539,
+0,
+15
+],
+"final/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2183.7584,
+0,
+1
+],
+"final/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2186.7776,
+0,
+2
+],
+"final/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2690.4276,
+0,
+5
+],
+"final/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+3081.4739,
+0,
+1
+],
+"final/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2928.2442,
+0,
+3
+],
+"final/TrèsGrand_N3000_S12_0.15_Ete": [
+true,
+2114.2008,
+0,
+0
+],
+"final/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2246.8073,
+0,
+17
+],
+"final/TrèsGrand_N3000_S12_0.20_Ete": [
+true,
+2385.0843,
+0,
+0
+],
+"final/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2641.3812,
+0,
+35
+],
+"final/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2702.0584,
+0,
+4
+],
+"final/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2725.2307,
+0,
+25
+],
+"final/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+3193.3709,
+0,
+17
+],
+"final/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+3101.5181,
+0,
+39
+],
+"final/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3311.0402,
+0,
+40
+],
+"final/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2414.8128,
+0,
+23
+],
+"final/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2553.4588,
+0,
+80
+],
+"final/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+3038.8685,
+0,
+84
+],
+"final/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2796.9568,
+0,
+11
+],
+"final/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2935.3259,
+0,
+52
+],
+"final/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2993.417,
+0,
+56
+],
+"final/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3540.8563,
+0,
+37
+],
+"final/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+3192.7326,
+0,
+3
+],
+"final/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3195.2427,
+0,
+56
+],
+"final/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3549.4983,
+0,
+33
+],
+"final/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3627.1411,
+0,
+81
+],
+"init_mergetree/Grand_N500_S3_0.15_Ete": [
+false,
+341.9866,
+0,
+19
+],
+"init_mergetree/Grand_N500_S3_0.15_Hiver": [
+false,
+421.991,
+0,
+11
+],
+"init_mergetree/Grand_N500_S3_0.20_Ete": [
+false,
+437.9544,
+0,
+20
+],
+"init_mergetree/Grand_N500_S3_0.20_Hiver": [
+false,
+438.0331,
+0,
+29
+],
+"init_mergetree/Grand_N500_S3_0.25_Ete": [
+false,
+396.0858,
+0,
+30
+],
+"init_mergetree/Grand_N500_S3_0.25_Hiver": [
+false,
+440.865,
+0,
+45
+],
+"init_mergetree/Grand_N500_S6_0.15_Ete": [
+false,
+552.4166,
+0,
+7
+],
+"init_mergetree/Grand_N500_S6_0.15_Hiver": [
+true,
+543.9596,
+0,
+0
+],
+"init_mergetree/Grand_N500_S6_0.20_Ete": [
+false,
+665.4602,
+0,
+8
+],
+"init_mergetree/Grand_N500_S6_0.20_Hiver": [
+false,
+625.7871,
+0,
+4
+],
+"init_mergetree/Grand_N500_S6_0.25_Ete": [
+true,
+768.6637,
+0,
+0
+],
+"init_mergetree/Grand_N500_S6_0.25_Hiver": [
+false,
+700.433,
+0,
+15
+],
+"init_mergetree/Grand_N500_S9_0.15_Hiver": [
+false,
+822.5803,
+0,
+3
+],
+"init_mergetree/Grand_N500_S9_0.20_Hiver": [
+false,
+771.1627,
+0,
+9
+],
+"init_mergetree/Grand_N600_S3_0.15_Ete": [
+false,
+422.4931,
+0,
+23
+],
+"init_mergetree/Grand_N600_S3_0.15_Hiver": [
+false,
+377.898,
+0,
+19
+],
+"init_mergetree/Grand_N600_S3_0.20_Ete": [
+false,
+424.546,
+0,
+28
+],
+"init_mergetree/Grand_N600_S3_0.20_Hiver": [
+false,
+493.4984,
+0,
+35
+],
+"init_mergetree/Grand_N600_S3_0.25_Ete": [
+false,
+578.465,
+0,
+6
+],
+"init_mergetree/Grand_N600_S3_0.25_Hiver": [
+false,
+477.9832,
+0,
+50
+],
+"init_mergetree/Grand_N600_S6_0.15_Ete": [
+false,
+717.515,
+0,
+1
+],
+"init_mergetree/Grand_N600_S6_0.15_Hiver": [
+false,
+676.03,
+0,
+2
+],
+"init_mergetree/Grand_N600_S6_0.20_Ete": [
+false,
+721.1971,
+0,
+5
+],
+"init_mergetree/Grand_N600_S6_0.20_Hiver": [
+false,
+780.6741,
+0,
+13
+],
+"init_mergetree/Grand_N600_S6_0.25_Ete": [
+false,
+909.8992,
+0,
+3
+],
+"init_mergetree/Grand_N600_S6_0.25_Hiver": [
+false,
+942.4397,
+0,
+7
+],
+"init_mergetree/Grand_N600_S9_0.15_Ete": [
+false,
+777.4242,
+0,
+1
+],
+"init_mergetree/Grand_N600_S9_0.15_Hiver": [
+false,
+751.835,
+0,
+6
+],
+"init_mergetree/Grand_N600_S9_0.20_Ete": [
+true,
+880.9987,
+0,
+0
+],
+"init_mergetree/Grand_N600_S9_0.20_Hiver": [
+false,
+899.8425,
+0,
+4
+],
+"init_mergetree/Grand_N600_S9_0.25_Ete": [
+false,
+1011.1606,
+0,
+2
+],
+"init_mergetree/Grand_N600_S9_0.25_Hiver": [
+false,
+1032.9963,
+0,
+3
+],
+"init_mergetree/Grand_N700_S3_0.15_Ete": [
+false,
+496.2383,
+0,
+3
+],
+"init_mergetree/Grand_N700_S3_0.15_Hiver": [
+false,
+386.121,
+0,
+41
+],
+"init_mergetree/Grand_N700_S3_0.20_Ete": [
+false,
+548.7303,
+0,
+10
+],
+"init_mergetree/Grand_N700_S3_0.20_Hiver": [
+false,
+471.3982,
+0,
+55
+],
+"init_mergetree/Grand_N700_S3_0.25_Ete": [
+false,
+477.3263,
+0,
+70
+],
+"init_mergetree/Grand_N700_S6_0.15_Ete": [
+false,
+603.763,
+0,
+12
+],
+"init_mergetree/Grand_N700_S6_0.15_Hiver": [
+false,
+596.543,
+0,
+15
+],
+"init_mergetree/Grand_N700_S6_0.20_Ete": [
+false,
+764.6792,
+0,
+18
+],
+"init_mergetree/Grand_N700_S6_0.20_Hiver": [
+false,
+839.2919,
+0,
+7
+],
+"init_mergetree/Grand_N700_S6_0.25_Ete": [
+false,
+920.612,
+0,
+9
+],
+"init_mergetree/Grand_N700_S6_0.25_Hiver": [
+false,
+905.8567,
+0,
+21
+],
+"init_mergetree/Grand_N700_S9_0.15_Ete": [
+true,
+900.4708,
+0,
+0
+],
+"init_mergetree/Grand_N700_S9_0.15_Hiver": [
+true,
+875.2083,
+0,
+0
+],
+"init_mergetree/Grand_N700_S9_0.20_Ete": [
+false,
+853.2775,
+0,
+13
+],
+"init_mergetree/Grand_N700_S9_0.20_Hiver": [
+false,
+994.0553,
+0,
+16
+],
+"init_mergetree/Grand_N700_S9_0.25_Ete": [
+false,
+1147.8096,
+0,
+15
+],
+"init_mergetree/Grand_N700_S9_0.25_Hiver": [
+false,
+1076.4107,
+0,
+31
+],
+"init_mergetree/Moyen_N150_S2_0.15_Ete": [
+false,
+218.4773,
+0,
+2
+],
+"init_mergetree/Moyen_N150_S2_0.15_Hiver": [
+false,
+170.3506,
+0,
+1
+],
+"init_mergetree/Moyen_N150_S2_0.20_Ete": [
+false,
+196.2131,
+0,
+3
+],
+"init_mergetree/Moyen_N150_S2_0.20_Hiver": [
+false,
+166.2413,
+0,
+2
+],
+"init_mergetree/Moyen_N150_S2_0.25_Ete": [
+false,
+163.1556,
+0,
+9
+],
+"init_mergetree/Moyen_N150_S2_0.25_Hiver": [
+false,
+189.3919,
+0,
+5
+],
+"init_mergetree/Moyen_N150_S4_0.15_Ete": [
+true,
+236.9923,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S4_0.15_Hiver": [
+false,
+197.0951,
+0,
+1
+],
+"init_mergetree/Moyen_N150_S4_0.20_Ete": [
+true,
+249.7852,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S4_0.20_Hiver": [
+false,
+275.0339,
+0,
+1
+],
+"init_mergetree/Moyen_N150_S4_0.25_Ete": [
+true,
+340.0893,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S4_0.25_Hiver": [
+true,
+331.5256,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S6_0.15_Ete": [
+true,
+223.761,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S6_0.15_Hiver": [
+true,
+273.6575,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S6_0.20_Ete": [
+false,
+316.9344,
+0,
+1
+],
+"init_mergetree/Moyen_N150_S6_0.20_Hiver": [
+true,
+311.9885,
+0,
+0
+],
+"init_mergetree/Moyen_N150_S6_0.25_Ete": [
+false,
+313.3336,
+0,
+3
+],
+"init_mergetree/Moyen_N200_S2_0.15_Ete": [
+true,
+222.3699,
+0,
+0
+],
+"init_mergetree/Moyen_N200_S2_0.15_Hiver": [
+false,
+212.6313,
+0,
+2
+],
+"init_mergetree/Moyen_N200_S2_0.20_Ete": [
+false,
+160.8864,
+0,
+10
+],
+"init_mergetree/Moyen_N200_S2_0.20_Hiver": [
+true,
+244.1054,
+0,
+0
+],
+"init_mergetree/Moyen_N200_S2_0.25_Ete": [
+false,
+233.9933,
+0,
+3
+],
+"init_mergetree/Moyen_N200_S2_0.25_Hiver": [
+false,
+282.9183,
+0,
+2
+],
+"init_mergetree/Moyen_N200_S4_0.20_Ete": [
+false,
+370.4874,
+0,
+1
+],
+"init_mergetree/Moyen_N200_S4_0.20_Hiver": [
+false,
+375.7068,
+0,
+4
+],
+"init_mergetree/Moyen_N200_S4_0.25_Ete": [
+false,
+394.9232,
+0,
+6
+],
+"init_mergetree/Moyen_N200_S6_0.15_Ete": [
+true,
+309.7232,
+0,
+0
+],
+"init_mergetree/Moyen_N200_S6_0.15_Hiver": [
+true,
+289.61,
+0,
+0
+],
+"init_mergetree/Moyen_N200_S6_0.20_Ete": [
+false,
+350.5165,
+0,
+2
+],
+"init_mergetree/Moyen_N200_S6_0.20_Hiver": [
+true,
+375.7484,
+0,
+0
+],
+"init_mergetree/Moyen_N200_S6_0.25_Ete": [
+false,
+456.9575,
+0,
+1
+],
+"init_mergetree/Moyen_N200_S6_0.25_Hiver": [
+false,
+393.1057,
+0,
+1
+],
+"init_mergetree/Moyen_N250_S2_0.15_Ete": [
+false,
+132.534,
+0,
+13
+],
+"init_mergetree/Moyen_N250_S2_0.15_Hiver": [
+false,
+226.3128,
+0,
+6
+],
+"init_mergetree/Moyen_N250_S2_0.20_Ete": [
+false,
+206.9768,
+0,
+6
+],
+"init_mergetree/Moyen_N250_S2_0.20_Hiver": [
+false,
+241.6283,
+0,
+3
+],
+"init_mergetree/Moyen_N250_S2_0.25_Ete": [
+false,
+232.1865,
+0,
+11
+],
+"init_mergetree/Moyen_N250_S2_0.25_Hiver": [
+false,
+268.5701,
+0,
+8
+],
+"init_mergetree/Moyen_N250_S4_0.15_Ete": [
+false,
+306.8974,
+0,
+1
+],
+"init_mergetree/Moyen_N250_S4_0.15_Hiver": [
+true,
+351.0146,
+0,
+0
+],
+"init_mergetree/Moyen_N250_S4_0.20_Ete": [
+true,
+325.989,
+0,
+0
+],
+"init_mergetree/Moyen_N250_S4_0.20_Hiver": [
+false,
+358.4687,
+0,
+1
+],
+"init_mergetree/Moyen_N250_S4_0.25_Ete": [
+false,
+468.972,
+0,
+2
+],
+"init_mergetree/Moyen_N250_S4_0.25_Hiver": [
+false,
+432.5733,
+0,
+5
+],
+"init_mergetree/Moyen_N250_S6_0.15_Ete": [
+true,
+405.9698,
+0,
+0
+],
+"init_mergetree/Moyen_N250_S6_0.15_Hiver": [
+true,
+352.7215,
+0,
+0
+],
+"init_mergetree/Moyen_N250_S6_0.20_Ete": [
+false,
+430.3173,
+0,
+1
+],
+"init_mergetree/Moyen_N250_S6_0.20_Hiver": [
+false,
+442.1231,
+0,
+1
+],
+"init_mergetree/Moyen_N250_S6_0.25_Ete": [
+false,
+554.7027,
+0,
+3
+],
+"init_mergetree/Moyen_N250_S6_0.25_Hiver": [
+false,
+517.6938,
+0,
+1
+],
+"init_mergetree/Petit_N60_S1_0.15_Ete": [
+true,
+79.6607,
+0,
+0
+],
+"init_mergetree/Petit_N60_S1_0.15_Hiver": [
+true,
+121.067,
+0,
+0
+],
+"init_mergetree/Petit_N60_S1_0.20_Ete": [
+false,
+81.2972,
+0,
+1
+],
+"init_mergetree/Petit_N60_S1_0.20_Hiver": [
+false,
+71.5766,
+0,
+2
+],
+"init_mergetree/Petit_N60_S1_0.25_Ete": [
+true,
+96.1685,
+0,
+0
+],
+"init_mergetree/Petit_N60_S1_0.25_Hiver": [
+false,
+49.0934,
+0,
+6
+],
+"init_mergetree/Petit_N60_S2_0.15_Ete": [
+true,
+94.0593,
+0,
+0
+],
+"init_mergetree/Petit_N60_S2_0.15_Hiver": [
+true,
+124.5227,
+0,
+0
+],
+"init_mergetree/Petit_N60_S2_0.20_Ete": [
+true,
+108.9628,
+0,
+0
+],
+"init_mergetree/Petit_N60_S2_0.20_Hiver": [
+true,
+107.1086,
+0,
+0
+],
+"init_mergetree/Petit_N60_S2_0.25_Ete": [
+true,
+142.243,
+0,
+0
+],
+"init_mergetree/Petit_N60_S2_0.25_Hiver": [
+true,
+172.0766,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.15_Ete": [
+true,
+85.9202,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.15_Hiver": [
+true,
+140.6504,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.20_Ete": [
+true,
+158.3214,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.20_Hiver": [
+true,
+139.3049,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.25_Ete": [
+true,
+149.501,
+0,
+0
+],
+"init_mergetree/Petit_N60_S3_0.25_Hiver": [
+true,
+198.1191,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.15_Ete": [
+true,
+75.3902,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.15_Hiver": [
+true,
+76.9518,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.20_Ete": [
+true,
+88.2366,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.20_Hiver": [
+true,
+115.3664,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.25_Ete": [
+true,
+112.5603,
+0,
+0
+],
+"init_mergetree/Petit_N75_S1_0.25_Hiver": [
+true,
+104.8824,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.15_Ete": [
+true,
+165.7905,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.15_Hiver": [
+true,
+105.0316,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.20_Ete": [
+true,
+122.0117,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.20_Hiver": [
+true,
+150.9052,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.25_Ete": [
+true,
+117.2477,
+0,
+0
+],
+"init_mergetree/Petit_N75_S2_0.25_Hiver": [
+true,
+138.0228,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.15_Ete": [
+true,
+135.7717,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.15_Hiver": [
+true,
+140.2056,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.20_Ete": [
+true,
+212.2651,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.20_Hiver": [
+true,
+189.0436,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.25_Ete": [
+true,
+172.8176,
+0,
+0
+],
+"init_mergetree/Petit_N75_S3_0.25_Hiver": [
+true,
+210.5862,
+0,
+0
+],
+"init_mergetree/Petit_N90_S1_0.15_Ete": [
+true,
+91.6247,
+0,
+0
+],
+"init_mergetree/Petit_N90_S1_0.15_Hiver": [
+false,
+88.7126,
+0,
+4
+],
+"init_mergetree/Petit_N90_S1_0.20_Ete": [
+true,
+84.9823,
+0,
+0
+],
+"init_mergetree/Petit_N90_S1_0.20_Hiver": [
+false,
+97.1501,
+0,
+1
+],
+"init_mergetree/Petit_N90_S1_0.25_Ete": [
+true,
+119.8,
+0,
+0
+],
+"init_mergetree/Petit_N90_S1_0.25_Hiver": [
+false,
+90.9431,
+0,
+5
+],
+"init_mergetree/Petit_N90_S2_0.15_Ete": [
+true,
+175.9013,
+0,
+0
+],
+"init_mergetree/Petit_N90_S2_0.15_Hiver": [
+true,
+122.7255,
+0,
+0
+],
+"init_mergetree/Petit_N90_S2_0.20_Ete": [
+false,
+90.8819,
+0,
+3
+],
+"init_mergetree/Petit_N90_S2_0.20_Hiver": [
+false,
+150.8365,
+0,
+1
+],
+"init_mergetree/Petit_N90_S2_0.25_Ete": [
+true,
+152.8411,
+0,
+0
+],
+"init_mergetree/Petit_N90_S2_0.25_Hiver": [
+false,
+188.0823,
+0,
+2
+],
+"init_mergetree/Petit_N90_S3_0.15_Ete": [
+true,
+169.1441,
+0,
+0
+],
+"init_mergetree/Petit_N90_S3_0.15_Hiver": [
+true,
+158.1696,
+0,
+0
+],
+"init_mergetree/Petit_N90_S3_0.20_Ete": [
+true,
+212.5128,
+0,
+0
+],
+"init_mergetree/Petit_N90_S3_0.20_Hiver": [
+true,
+169.2187,
+0,
+0
+],
+"init_mergetree/Petit_N90_S3_0.25_Ete": [
+false,
+160.1406,
+0,
+2
+],
+"init_mergetree/Petit_N90_S3_0.25_Hiver": [
+false,
+179.7701,
+0,
+2
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1685.0643,
+0,
+29
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1808.3418,
+0,
+34
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1773.1674,
+0,
+65
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1809.6191,
+0,
+88
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2034.9872,
+0,
+71
+],
+"init_mergetree/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+2074.8835,
+0,
+126
+],
+"init_mergetree/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2036.4133,
+0,
+31
+],
+"init_mergetree/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+1921.7546,
+0,
+138
+],
+"init_mergetree/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2125.8858,
+0,
+21
+],
+"init_mergetree/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2146.2914,
+0,
+14
+],
+"init_mergetree/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2353.7005,
+0,
+52
+],
+"init_mergetree/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+2616.5341,
+0,
+54
+],
+"init_mergetree/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2516.6433,
+0,
+90
+],
+"init_mergetree/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2099.8504,
+0,
+45
+],
+"init_mergetree/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2092.9411,
+0,
+66
+],
+"init_mergetree/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2181.1954,
+0,
+70
+],
+"init_mergetree/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+1918.2446,
+0,
+188
+],
+"init_mergetree/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+1913.9463,
+0,
+257
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2460.1096,
+0,
+48
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2485.4375,
+0,
+59
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+2916.0248,
+0,
+61
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2694.8225,
+0,
+134
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+2724.9968,
+0,
+161
+],
+"init_mergetree/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+2779.9063,
+0,
+217
+],
+"init_mergetree/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2436.796,
+0,
+68
+],
+"init_mergetree/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2158.0762,
+0,
+167
+],
+"init_mergetree/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2305.0183,
+0,
+197
+],
+"init_mergetree/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2057.1058,
+0,
+363
+],
+"init_mergetree/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2452.9602,
+0,
+93
+],
+"init_mergetree/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2574.9975,
+0,
+137
+],
+"init_mergetree/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2545.4349,
+0,
+190
+],
+"init_mergetree/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3082.8264,
+0,
+194
+],
+"init_mergetree/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+2966.7783,
+0,
+81
+],
+"init_mergetree/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3010.4583,
+0,
+111
+],
+"init_mergetree/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3144.4492,
+0,
+149
+],
+"init_mergetree/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+3138.0309,
+0,
+220
+],
+"init_mergetree/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+2717.5546,
+0,
+333
+],
+"init_random/Grand_N500_S3_0.15_Ete": [
+false,
+470.6477,
+0,
+23
+],
+"init_random/Grand_N500_S3_0.15_Hiver": [
+false,
+469.2449,
+0,
+20
+],
+"init_random/Grand_N500_S3_0.20_Ete": [
+false,
+540.3602,
+0,
+33
+],
+"init_random/Grand_N500_S3_0.20_Hiver": [
+false,
+618.9794,
+0,
+24
+],
+"init_random/Grand_N500_S3_0.25_Ete": [
+false,
+486.5392,
+0,
+47
+],
+"init_random/Grand_N500_S3_0.25_Hiver": [
+false,
+545.8058,
+0,
+44
+],
+"init_random/Grand_N500_S6_0.15_Ete": [
+false,
+769.7907,
+0,
+12
+],
+"init_random/Grand_N500_S6_0.15_Hiver": [
+false,
+929.7933,
+0,
+1
+],
+"init_random/Grand_N500_S6_0.20_Ete": [
+false,
+905.0772,
+0,
+12
+],
+"init_random/Grand_N500_S6_0.20_Hiver": [
+false,
+903.2927,
+0,
+15
+],
+"init_random/Grand_N500_S6_0.25_Ete": [
+false,
+990.4408,
+0,
+20
+],
+"init_random/Grand_N500_S6_0.25_Hiver": [
+false,
+1092.4317,
+0,
+16
+],
+"init_random/Grand_N500_S9_0.15_Hiver": [
+false,
+1022.0941,
+0,
+6
+],
+"init_random/Grand_N500_S9_0.20_Hiver": [
+false,
+1117.2101,
+0,
+10
+],
+"init_random/Grand_N600_S3_0.15_Ete": [
+false,
+455.0384,
+0,
+33
+],
+"init_random/Grand_N600_S3_0.15_Hiver": [
+false,
+485.2882,
+0,
+32
+],
+"init_random/Grand_N600_S3_0.20_Ete": [
+false,
+500.9676,
+0,
+41
+],
+"init_random/Grand_N600_S3_0.20_Hiver": [
+false,
+580.0021,
+0,
+42
+],
+"init_random/Grand_N600_S3_0.25_Ete": [
+false,
+582.0094,
+0,
+50
+],
+"init_random/Grand_N600_S3_0.25_Hiver": [
+false,
+597.4912,
+0,
+59
+],
+"init_random/Grand_N600_S6_0.15_Ete": [
+false,
+979.8732,
+0,
+3
+],
+"init_random/Grand_N600_S6_0.15_Hiver": [
+false,
+1011.4059,
+0,
+12
+],
+"init_random/Grand_N600_S6_0.20_Ete": [
+false,
+990.3627,
+0,
+26
+],
+"init_random/Grand_N600_S6_0.20_Hiver": [
+false,
+1094.0843,
+0,
+16
+],
+"init_random/Grand_N600_S6_0.25_Ete": [
+false,
+996.5062,
+0,
+27
+],
+"init_random/Grand_N600_S6_0.25_Hiver": [
+false,
+1024.1762,
+0,
+22
+],
+"init_random/Grand_N600_S9_0.15_Ete": [
+false,
+1070.7562,
+0,
+8
+],
+"init_random/Grand_N600_S9_0.15_Hiver": [
+false,
+1164.5013,
+0,
+2
+],
+"init_random/Grand_N600_S9_0.20_Ete": [
+false,
+1275.3801,
+0,
+19
+],
+"init_random/Grand_N600_S9_0.20_Hiver": [
+false,
+1217.8141,
+0,
+11
+],
+"init_random/Grand_N600_S9_0.25_Ete": [
+false,
+1261.5093,
+0,
+20
+],
+"init_random/Grand_N600_S9_0.25_Hiver": [
+false,
+1386.9241,
+0,
+16
+],
+"init_random/Grand_N700_S3_0.15_Ete": [
+false,
+472.3973,
+0,
+43
+],
+"init_random/Grand_N700_S3_0.15_Hiver": [
+false,
+357.5589,
+0,
+64
+],
+"init_random/Grand_N700_S3_0.20_Ete": [
+false,
+483.4844,
+0,
+57
+],
+"init_random/Grand_N700_S3_0.20_Hiver": [
+false,
+440.0689,
+0,
+77
+],
+"init_random/Grand_N700_S3_0.25_Ete": [
+false,
+666.9863,
+0,
+55
+],
+"init_random/Grand_N700_S6_0.15_Ete": [
+false,
+923.7192,
+0,
+20
+],
+"init_random/Grand_N700_S6_0.15_Hiver": [
+false,
+997.7325,
+0,
+23
+],
+"init_random/Grand_N700_S6_0.20_Ete": [
+false,
+970.2349,
+0,
+30
+],
+"init_random/Grand_N700_S6_0.20_Hiver": [
+false,
+1068.9584,
+0,
+19
+],
+"init_random/Grand_N700_S6_0.25_Ete": [
+false,
+1115.6194,
+0,
+30
+],
+"init_random/Grand_N700_S6_0.25_Hiver": [
+false,
+1024.3775,
+0,
+54
+],
+"init_random/Grand_N700_S9_0.15_Ete": [
+false,
+1264.9754,
+0,
+9
+],
+"init_random/Grand_N700_S9_0.15_Hiver": [
+false,
+1294.3426,
+0,
+7
+],
+"init_random/Grand_N700_S9_0.20_Ete": [
+false,
+1354.3259,
+0,
+23
+],
+"init_random/Grand_N700_S9_0.20_Hiver": [
+false,
+1263.8887,
+0,
+30
+],
+"init_random/Grand_N700_S9_0.25_Ete": [
+false,
+1400.3141,
+0,
+30
+],
+"init_random/Grand_N700_S9_0.25_Hiver": [
+false,
+1513.1179,
+0,
+28
+],
+"init_random/Moyen_N150_S2_0.15_Ete": [
+false,
+247.009,
+0,
+1
+],
+"init_random/Moyen_N150_S2_0.15_Hiver": [
+false,
+260.8488,
+0,
+1
+],
+"init_random/Moyen_N150_S2_0.20_Ete": [
+false,
+274.9,
+0,
+4
+],
+"init_random/Moyen_N150_S2_0.20_Hiver": [
+false,
+251.1647,
+0,
+5
+],
+"init_random/Moyen_N150_S2_0.25_Ete": [
+false,
+252.4821,
+0,
+7
+],
+"init_random/Moyen_N150_S2_0.25_Hiver": [
+false,
+200.232,
+0,
+13
+],
+"init_random/Moyen_N150_S4_0.15_Ete": [
+true,
+410.6932,
+0,
+0
+],
+"init_random/Moyen_N150_S4_0.15_Hiver": [
+true,
+356.0834,
+0,
+0
+],
+"init_random/Moyen_N150_S4_0.20_Ete": [
+false,
+352.3188,
+0,
+1
+],
+"init_random/Moyen_N150_S4_0.20_Hiver": [
+false,
+427.0422,
+0,
+2
+],
+"init_random/Moyen_N150_S4_0.25_Ete": [
+false,
+406.6345,
+0,
+4
+],
+"init_random/Moyen_N150_S4_0.25_Hiver": [
+false,
+494.6376,
+0,
+2
+],
+"init_random/Moyen_N150_S6_0.15_Ete": [
+true,
+348.1702,
+0,
+0
+],
+"init_random/Moyen_N150_S6_0.15_Hiver": [
+true,
+438.821,
+0,
+0
+],
+"init_random/Moyen_N150_S6_0.20_Ete": [
+true,
+489.7059,
+0,
+0
+],
+"init_random/Moyen_N150_S6_0.20_Hiver": [
+true,
+560.9367,
+0,
+0
+],
+"init_random/Moyen_N150_S6_0.25_Ete": [
+false,
+499.5696,
+0,
+7
+],
+"init_random/Moyen_N200_S2_0.15_Ete": [
+true,
+431.0217,
+0,
+0
+],
+"init_random/Moyen_N200_S2_0.15_Hiver": [
+false,
+191.2133,
+0,
+9
+],
+"init_random/Moyen_N200_S2_0.20_Ete": [
+false,
+224.7767,
+0,
+16
+],
+"init_random/Moyen_N200_S2_0.20_Hiver": [
+false,
+343.4696,
+0,
+6
+],
+"init_random/Moyen_N200_S2_0.25_Ete": [
+false,
+194.2773,
+0,
+24
+],
+"init_random/Moyen_N200_S2_0.25_Hiver": [
+false,
+290.3637,
+0,
+9
+],
+"init_random/Moyen_N200_S4_0.20_Ete": [
+false,
+452.8445,
+0,
+5
+],
+"init_random/Moyen_N200_S4_0.20_Hiver": [
+false,
+513.4048,
+0,
+3
+],
+"init_random/Moyen_N200_S4_0.25_Ete": [
+false,
+477.2599,
+0,
+14
+],
+"init_random/Moyen_N200_S6_0.15_Ete": [
+true,
+600.5847,
+0,
+0
+],
+"init_random/Moyen_N200_S6_0.15_Hiver": [
+false,
+509.2242,
+0,
+3
+],
+"init_random/Moyen_N200_S6_0.20_Ete": [
+false,
+502.7613,
+0,
+1
+],
+"init_random/Moyen_N200_S6_0.20_Hiver": [
+false,
+620.035,
+0,
+1
+],
+"init_random/Moyen_N200_S6_0.25_Ete": [
+false,
+576.6136,
+0,
+4
+],
+"init_random/Moyen_N200_S6_0.25_Hiver": [
+true,
+661.064,
+0,
+0
+],
+"init_random/Moyen_N250_S2_0.15_Ete": [
+false,
+292.2669,
+0,
+8
+],
+"init_random/Moyen_N250_S2_0.15_Hiver": [
+false,
+285.8514,
+0,
+10
+],
+"init_random/Moyen_N250_S2_0.20_Ete": [
+false,
+366.8237,
+0,
+5
+],
+"init_random/Moyen_N250_S2_0.20_Hiver": [
+false,
+288.2067,
+0,
+9
+],
+"init_random/Moyen_N250_S2_0.25_Ete": [
+false,
+374.6634,
+0,
+13
+],
+"init_random/Moyen_N250_S2_0.25_Hiver": [
+false,
+458.0959,
+0,
+4
+],
+"init_random/Moyen_N250_S4_0.15_Ete": [
+true,
+502.6557,
+0,
+0
+],
+"init_random/Moyen_N250_S4_0.15_Hiver": [
+true,
+554.3095,
+0,
+0
+],
+"init_random/Moyen_N250_S4_0.20_Ete": [
+false,
+547.3536,
+0,
+7
+],
+"init_random/Moyen_N250_S4_0.20_Hiver": [
+false,
+603.5298,
+0,
+4
+],
+"init_random/Moyen_N250_S4_0.25_Ete": [
+false,
+657.3403,
+0,
+4
+],
+"init_random/Moyen_N250_S4_0.25_Hiver": [
+false,
+643.4598,
+0,
+6
+],
+"init_random/Moyen_N250_S6_0.15_Ete": [
+false,
+698.7503,
+0,
+2
+],
+"init_random/Moyen_N250_S6_0.15_Hiver": [
+false,
+487.1097,
+0,
+6
+],
+"init_random/Moyen_N250_S6_0.20_Ete": [
+false,
+677.2246,
+0,
+3
+],
+"init_random/Moyen_N250_S6_0.20_Hiver": [
+false,
+655.525,
+0,
+3
+],
+"init_random/Moyen_N250_S6_0.25_Ete": [
+false,
+759.585,
+0,
+9
+],
+"init_random/Moyen_N250_S6_0.25_Hiver": [
+false,
+773.9957,
+0,
+2
+],
+"init_random/Petit_N60_S1_0.15_Ete": [
+true,
+113.5176,
+0,
+0
+],
+"init_random/Petit_N60_S1_0.15_Hiver": [
+false,
+124.2515,
+0,
+1
+],
+"init_random/Petit_N60_S1_0.20_Ete": [
+true,
+92.4561,
+0,
+0
+],
+"init_random/Petit_N60_S1_0.20_Hiver": [
+true,
+134.541,
+0,
+0
+],
+"init_random/Petit_N60_S1_0.25_Ete": [
+false,
+103.8202,
+0,
+3
+],
+"init_random/Petit_N60_S1_0.25_Hiver": [
+true,
+160.3717,
+0,
+0
+],
+"init_random/Petit_N60_S2_0.15_Ete": [
+true,
+127.158,
+0,
+0
+],
+"init_random/Petit_N60_S2_0.15_Hiver": [
+false,
+125.009,
+0,
+1
+],
+"init_random/Petit_N60_S2_0.20_Ete": [
+false,
+139.8837,
+0,
+1
+],
+"init_random/Petit_N60_S2_0.20_Hiver": [
+true,
+153.9889,
+0,
+0
+],
+"init_random/Petit_N60_S2_0.25_Ete": [
+true,
+206.2686,
+0,
+0
+],
+"init_random/Petit_N60_S2_0.25_Hiver": [
+false,
+182.8596,
+0,
+1
+],
+"init_random/Petit_N60_S3_0.15_Ete": [
+true,
+143.688,
+0,
+0
+],
+"init_random/Petit_N60_S3_0.15_Hiver": [
+true,
+183.3396,
+0,
+0
+],
+"init_random/Petit_N60_S3_0.20_Ete": [
+true,
+236.5759,
+0,
+0
+],
+"init_random/Petit_N60_S3_0.20_Hiver": [
+true,
+198.9849,
+0,
+0
+],
+"init_random/Petit_N60_S3_0.25_Ete": [
+true,
+203.4395,
+0,
+0
+],
+"init_random/Petit_N60_S3_0.25_Hiver": [
+false,
+253.8668,
+0,
+1
+],
+"init_random/Petit_N75_S1_0.15_Ete": [
+true,
+145.3423,
+0,
+0
+],
+"init_random/Petit_N75_S1_0.15_Hiver": [
+true,
+81.5003,
+0,
+0
+],
+"init_random/Petit_N75_S1_0.20_Ete": [
+true,
+150.8384,
+0,
+0
+],
+"init_random/Petit_N75_S1_0.20_Hiver": [
+true,
+127.7484,
+0,
+0
+],
+"init_random/Petit_N75_S1_0.25_Ete": [
+false,
+178.9569,
+0,
+1
+],
+"init_random/Petit_N75_S1_0.25_Hiver": [
+false,
+106.0061,
+0,
+5
+],
+"init_random/Petit_N75_S2_0.15_Ete": [
+false,
+194.1729,
+0,
+1
+],
+"init_random/Petit_N75_S2_0.15_Hiver": [
+true,
+137.9809,
+0,
+0
+],
+"init_random/Petit_N75_S2_0.20_Ete": [
+true,
+210.5005,
+0,
+0
+],
+"init_random/Petit_N75_S2_0.20_Hiver": [
+true,
+209.6672,
+0,
+0
+],
+"init_random/Petit_N75_S2_0.25_Ete": [
+true,
+166.4442,
+0,
+0
+],
+"init_random/Petit_N75_S2_0.25_Hiver": [
+true,
+275.8815,
+0,
+0
+],
+"init_random/Petit_N75_S3_0.15_Ete": [
+false,
+239.4986,
+0,
+1
+],
+"init_random/Petit_N75_S3_0.15_Hiver": [
+true,
+190.8188,
+0,
+0
+],
+"init_random/Petit_N75_S3_0.20_Ete": [
+true,
+304.4832,
+0,
+0
+],
+"init_random/Petit_N75_S3_0.20_Hiver": [
+false,
+237.321,
+0,
+1
+],
+"init_random/Petit_N75_S3_0.25_Ete": [
+true,
+245.3356,
+0,
+0
+],
+"init_random/Petit_N75_S3_0.25_Hiver": [
+false,
+334.5023,
+0,
+1
+],
+"init_random/Petit_N90_S1_0.15_Ete": [
+true,
+164.598,
+0,
+0
+],
+"init_random/Petit_N90_S1_0.15_Hiver": [
+true,
+115.3206,
+0,
+0
+],
+"init_random/Petit_N90_S1_0.20_Ete": [
+true,
+147.7416,
+0,
+0
+],
+"init_random/Petit_N90_S1_0.20_Hiver": [
+false,
+99.881,
+0,
+2
+],
+"init_random/Petit_N90_S1_0.25_Ete": [
+false,
+159.0489,
+0,
+2
+],
+"init_random/Petit_N90_S1_0.25_Hiver": [
+false,
+131.3498,
+0,
+7
+],
+"init_random/Petit_N90_S2_0.15_Ete": [
+true,
+217.7647,
+0,
+0
+],
+"init_random/Petit_N90_S2_0.15_Hiver": [
+false,
+159.0765,
+0,
+1
+],
+"init_random/Petit_N90_S2_0.20_Ete": [
+true,
+222.5047,
+0,
+0
+],
+"init_random/Petit_N90_S2_0.20_Hiver": [
+false,
+197.0219,
+0,
+2
+],
+"init_random/Petit_N90_S2_0.25_Ete": [
+true,
+212.9522,
+0,
+0
+],
+"init_random/Petit_N90_S2_0.25_Hiver": [
+false,
+254.3603,
+0,
+3
+],
+"init_random/Petit_N90_S3_0.15_Ete": [
+true,
+225.9736,
+0,
+0
+],
+"init_random/Petit_N90_S3_0.15_Hiver": [
+true,
+228.7044,
+0,
+0
+],
+"init_random/Petit_N90_S3_0.20_Ete": [
+true,
+285.0491,
+0,
+0
+],
+"init_random/Petit_N90_S3_0.20_Hiver": [
+true,
+236.9001,
+0,
+0
+],
+"init_random/Petit_N90_S3_0.25_Ete": [
+false,
+279.697,
+0,
+1
+],
+"init_random/Petit_N90_S3_0.25_Hiver": [
+true,
+305.1558,
+0,
+0
+],
+"init_random/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+2127.1548,
+0,
+79
+],
+"init_random/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+2039.5262,
+0,
+96
+],
+"init_random/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+2055.7102,
+0,
+108
+],
+"init_random/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+2320.3769,
+0,
+105
+],
+"init_random/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2159.8504,
+0,
+194
+],
+"init_random/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+2241.3987,
+0,
+174
+],
+"init_random/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2684.6088,
+0,
+28
+],
+"init_random/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2718.0521,
+0,
+140
+],
+"init_random/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2989.7963,
+0,
+52
+],
+"init_random/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+3048.3486,
+0,
+40
+],
+"init_random/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+3170.324,
+0,
+75
+],
+"init_random/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+3303.7731,
+0,
+121
+],
+"init_random/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+3368.3289,
+0,
+99
+],
+"init_random/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2455.4709,
+0,
+130
+],
+"init_random/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2253.1679,
+0,
+168
+],
+"init_random/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2366.525,
+0,
+233
+],
+"init_random/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+2323.436,
+0,
+275
+],
+"init_random/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2499.4796,
+0,
+301
+],
+"init_random/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+3110.7069,
+0,
+123
+],
+"init_random/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+3176.219,
+0,
+119
+],
+"init_random/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+3622.0066,
+0,
+149
+],
+"init_random/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2872.3619,
+0,
+253
+],
+"init_random/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3302.1335,
+0,
+266
+],
+"init_random/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+3373.0647,
+0,
+311
+],
+"init_random/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2189.3845,
+0,
+263
+],
+"init_random/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2293.3947,
+0,
+284
+],
+"init_random/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2371.8406,
+0,
+402
+],
+"init_random/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2488.8018,
+0,
+538
+],
+"init_random/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2706.1015,
+0,
+237
+],
+"init_random/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+3033.3617,
+0,
+225
+],
+"init_random/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2765.5664,
+0,
+391
+],
+"init_random/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3315.2066,
+0,
+393
+],
+"init_random/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+3497.1419,
+0,
+193
+],
+"init_random/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3282.3445,
+0,
+211
+],
+"init_random/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3843.6974,
+0,
+246
+],
+"init_random/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+3198.4936,
+0,
+374
+],
+"init_random/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3268.2868,
+0,
+435
+],
+"init_savings/Grand_N500_S3_0.15_Ete": [
+false,
+369.7789,
+0,
+9
+],
+"init_savings/Grand_N500_S3_0.15_Hiver": [
+false,
+440.9825,
+0,
+8
+],
+"init_savings/Grand_N500_S3_0.20_Ete": [
+false,
+418.7321,
+0,
+25
+],
+"init_savings/Grand_N500_S3_0.20_Hiver": [
+false,
+493.2857,
+0,
+19
+],
+"init_savings/Grand_N500_S3_0.25_Ete": [
+false,
+470.1067,
+0,
+20
+],
+"init_savings/Grand_N500_S3_0.25_Hiver": [
+false,
+595.3606,
+0,
+23
+],
+"init_savings/Grand_N500_S6_0.15_Ete": [
+true,
+536.739,
+0,
+0
+],
+"init_savings/Grand_N500_S6_0.15_Hiver": [
+true,
+589.0085,
+0,
+0
+],
+"init_savings/Grand_N500_S6_0.20_Ete": [
+true,
+654.7295,
+0,
+0
+],
+"init_savings/Grand_N500_S6_0.20_Hiver": [
+false,
+716.7123,
+0,
+4
+],
+"init_savings/Grand_N500_S6_0.25_Ete": [
+false,
+728.8411,
+0,
+2
+],
+"init_savings/Grand_N500_S6_0.25_Hiver": [
+false,
+827.1364,
+0,
+9
+],
+"init_savings/Grand_N500_S9_0.15_Hiver": [
+false,
+735.5492,
+0,
+1
+],
+"init_savings/Grand_N500_S9_0.20_Hiver": [
+false,
+809.2025,
+0,
+2
+],
+"init_savings/Grand_N600_S3_0.15_Ete": [
+false,
+450.983,
+0,
+3
+],
+"init_savings/Grand_N600_S3_0.15_Hiver": [
+false,
+491.53,
+0,
+11
+],
+"init_savings/Grand_N600_S3_0.20_Ete": [
+false,
+501.6037,
+0,
+18
+],
+"init_savings/Grand_N600_S3_0.20_Hiver": [
+false,
+471.4579,
+0,
+40
+],
+"init_savings/Grand_N600_S3_0.25_Ete": [
+false,
+567.4655,
+0,
+18
+],
+"init_savings/Grand_N600_S3_0.25_Hiver": [
+false,
+508.6272,
+0,
+49
+],
+"init_savings/Grand_N600_S6_0.15_Ete": [
+true,
+699.9618,
+0,
+0
+],
+"init_savings/Grand_N600_S6_0.15_Hiver": [
+false,
+701.6354,
+0,
+4
+],
+"init_savings/Grand_N600_S6_0.20_Ete": [
+false,
+735.175,
+0,
+1
+],
+"init_savings/Grand_N600_S6_0.20_Hiver": [
+false,
+787.7076,
+0,
+3
+],
+"init_savings/Grand_N600_S6_0.25_Ete": [
+false,
+916.7414,
+0,
+1
+],
+"init_savings/Grand_N600_S6_0.25_Hiver": [
+false,
+987.4856,
+0,
+9
+],
+"init_savings/Grand_N600_S9_0.15_Ete": [
+true,
+784.7828,
+0,
+0
+],
+"init_savings/Grand_N600_S9_0.15_Hiver": [
+false,
+762.941,
+0,
+2
+],
+"init_savings/Grand_N600_S9_0.20_Ete": [
+false,
+938.977,
+0,
+2
+],
+"init_savings/Grand_N600_S9_0.20_Hiver": [
+true,
+859.9725,
+0,
+0
+],
+"init_savings/Grand_N600_S9_0.25_Ete": [
+false,
+1015.9199,
+0,
+3
+],
+"init_savings/Grand_N600_S9_0.25_Hiver": [
+false,
+1000.8993,
+0,
+5
+],
+"init_savings/Grand_N700_S3_0.15_Ete": [
+false,
+493.4394,
+0,
+1
+],
+"init_savings/Grand_N700_S3_0.15_Hiver": [
+false,
+457.1953,
+0,
+29
+],
+"init_savings/Grand_N700_S3_0.20_Ete": [
+false,
+606.1865,
+0,
+6
+],
+"init_savings/Grand_N700_S3_0.20_Hiver": [
+false,
+411.6739,
+0,
+57
+],
+"init_savings/Grand_N700_S3_0.25_Ete": [
+false,
+588.5932,
+0,
+32
+],
+"init_savings/Grand_N700_S6_0.15_Ete": [
+false,
+656.7833,
+0,
+4
+],
+"init_savings/Grand_N700_S6_0.15_Hiver": [
+false,
+717.6053,
+0,
+5
+],
+"init_savings/Grand_N700_S6_0.20_Ete": [
+false,
+795.885,
+0,
+10
+],
+"init_savings/Grand_N700_S6_0.20_Hiver": [
+false,
+837.7705,
+0,
+7
+],
+"init_savings/Grand_N700_S6_0.25_Ete": [
+false,
+873.6766,
+0,
+10
+],
+"init_savings/Grand_N700_S6_0.25_Hiver": [
+false,
+928.1494,
+0,
+23
+],
+"init_savings/Grand_N700_S9_0.15_Ete": [
+true,
+891.7718,
+0,
+0
+],
+"init_savings/Grand_N700_S9_0.15_Hiver": [
+true,
+902.756,
+0,
+0
+],
+"init_savings/Grand_N700_S9_0.20_Ete": [
+false,
+1000.7064,
+0,
+2
+],
+"init_savings/Grand_N700_S9_0.20_Hiver": [
+false,
+1092.9197,
+0,
+2
+],
+"init_savings/Grand_N700_S9_0.25_Ete": [
+false,
+1031.1161,
+0,
+16
+],
+"init_savings/Grand_N700_S9_0.25_Hiver": [
+false,
+1134.3816,
+0,
+19
+],
+"init_savings/Moyen_N150_S2_0.15_Ete": [
+false,
+164.8358,
+0,
+2
+],
+"init_savings/Moyen_N150_S2_0.15_Hiver": [
+true,
+210.9578,
+0,
+0
+],
+"init_savings/Moyen_N150_S2_0.20_Ete": [
+false,
+208.4908,
+0,
+1
+],
+"init_savings/Moyen_N150_S2_0.20_Hiver": [
+false,
+221.0257,
+0,
+1
+],
+"init_savings/Moyen_N150_S2_0.25_Ete": [
+true,
+229.6121,
+0,
+0
+],
+"init_savings/Moyen_N150_S2_0.25_Hiver": [
+false,
+205.6581,
+0,
+2
+],
+"init_savings/Moyen_N150_S4_0.15_Ete": [
+true,
+228.6288,
+0,
+0
+],
+"init_savings/Moyen_N150_S4_0.15_Hiver": [
+true,
+200.7904,
+0,
+0
+],
+"init_savings/Moyen_N150_S4_0.20_Ete": [
+false,
+227.2531,
+0,
+1
+],
+"init_savings/Moyen_N150_S4_0.20_Hiver": [
+true,
+265.9095,
+0,
+0
+],
+"init_savings/Moyen_N150_S4_0.25_Ete": [
+true,
+347.3673,
+0,
+0
+],
+"init_savings/Moyen_N150_S4_0.25_Hiver": [
+true,
+302.5377,
+0,
+0
+],
+"init_savings/Moyen_N150_S6_0.15_Ete": [
+true,
+231.4213,
+0,
+0
+],
+"init_savings/Moyen_N150_S6_0.15_Hiver": [
+false,
+254.9846,
+0,
+1
+],
+"init_savings/Moyen_N150_S6_0.20_Ete": [
+false,
+298.2446,
+0,
+4
+],
+"init_savings/Moyen_N150_S6_0.20_Hiver": [
+true,
+367.5415,
+0,
+0
+],
+"init_savings/Moyen_N150_S6_0.25_Ete": [
+false,
+331.7028,
+0,
+1
+],
+"init_savings/Moyen_N200_S2_0.15_Ete": [
+false,
+209.0687,
+0,
+2
+],
+"init_savings/Moyen_N200_S2_0.15_Hiver": [
+false,
+214.7956,
+0,
+1
+],
+"init_savings/Moyen_N200_S2_0.20_Ete": [
+true,
+245.403,
+0,
+0
+],
+"init_savings/Moyen_N200_S2_0.20_Hiver": [
+false,
+242.6555,
+0,
+5
+],
+"init_savings/Moyen_N200_S2_0.25_Ete": [
+false,
+232.0121,
+0,
+8
+],
+"init_savings/Moyen_N200_S2_0.25_Hiver": [
+true,
+281.4522,
+0,
+0
+],
+"init_savings/Moyen_N200_S4_0.20_Ete": [
+true,
+374.6279,
+0,
+0
+],
+"init_savings/Moyen_N200_S4_0.20_Hiver": [
+false,
+334.475,
+0,
+6
+],
+"init_savings/Moyen_N200_S4_0.25_Ete": [
+false,
+407.5015,
+0,
+8
+],
+"init_savings/Moyen_N200_S6_0.15_Ete": [
+true,
+306.324,
+0,
+0
+],
+"init_savings/Moyen_N200_S6_0.15_Hiver": [
+true,
+289.3088,
+0,
+0
+],
+"init_savings/Moyen_N200_S6_0.20_Ete": [
+true,
+346.9178,
+0,
+0
+],
+"init_savings/Moyen_N200_S6_0.20_Hiver": [
+true,
+362.5278,
+0,
+0
+],
+"init_savings/Moyen_N200_S6_0.25_Ete": [
+false,
+434.7372,
+0,
+1
+],
+"init_savings/Moyen_N200_S6_0.25_Hiver": [
+true,
+409.7149,
+0,
+0
+],
+"init_savings/Moyen_N250_S2_0.15_Ete": [
+true,
+214.4983,
+0,
+0
+],
+"init_savings/Moyen_N250_S2_0.15_Hiver": [
+false,
+225.4385,
+0,
+5
+],
+"init_savings/Moyen_N250_S2_0.20_Ete": [
+true,
+260.9492,
+0,
+0
+],
+"init_savings/Moyen_N250_S2_0.20_Hiver": [
+false,
+287.8121,
+0,
+3
+],
+"init_savings/Moyen_N250_S2_0.25_Ete": [
+false,
+294.9978,
+0,
+1
+],
+"init_savings/Moyen_N250_S2_0.25_Hiver": [
+false,
+306.6621,
+0,
+6
+],
+"init_savings/Moyen_N250_S4_0.15_Ete": [
+true,
+327.2067,
+0,
+0
+],
+"init_savings/Moyen_N250_S4_0.15_Hiver": [
+true,
+318.1418,
+0,
+0
+],
+"init_savings/Moyen_N250_S4_0.20_Ete": [
+true,
+371.2622,
+0,
+0
+],
+"init_savings/Moyen_N250_S4_0.20_Hiver": [
+true,
+380.3327,
+0,
+0
+],
+"init_savings/Moyen_N250_S4_0.25_Ete": [
+false,
+393.7337,
+0,
+2
+],
+"init_savings/Moyen_N250_S4_0.25_Hiver": [
+false,
+521.6908,
+0,
+3
+],
+"init_savings/Moyen_N250_S6_0.15_Ete": [
+true,
+386.7966,
+0,
+0
+],
+"init_savings/Moyen_N250_S6_0.15_Hiver": [
+true,
+337.0298,
+0,
+0
+],
+"init_savings/Moyen_N250_S6_0.20_Ete": [
+true,
+438.7172,
+0,
+0
+],
+"init_savings/Moyen_N250_S6_0.20_Hiver": [
+false,
+447.5458,
+0,
+3
+],
+"init_savings/Moyen_N250_S6_0.25_Ete": [
+false,
+531.9627,
+0,
+1
+],
+"init_savings/Moyen_N250_S6_0.25_Hiver": [
+false,
+526.5826,
+0,
+1
+],
+"init_savings/Petit_N60_S1_0.15_Ete": [
+true,
+79.6607,
+0,
+0
+],
+"init_savings/Petit_N60_S1_0.15_Hiver": [
+true,
+108.8882,
+0,
+0
+],
+"init_savings/Petit_N60_S1_0.20_Ete": [
+true,
+71.391,
+0,
+0
+],
+"init_savings/Petit_N60_S1_0.20_Hiver": [
+true,
+97.2834,
+0,
+0
+],
+"init_savings/Petit_N60_S1_0.25_Ete": [
+false,
+43.8722,
+0,
+7
+],
+"init_savings/Petit_N60_S1_0.25_Hiver": [
+true,
+93.8073,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.15_Ete": [
+true,
+108.1093,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.15_Hiver": [
+true,
+113.7629,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.20_Ete": [
+true,
+105.0854,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.20_Hiver": [
+true,
+104.1156,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.25_Ete": [
+true,
+118.2524,
+0,
+0
+],
+"init_savings/Petit_N60_S2_0.25_Hiver": [
+true,
+151.3835,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.15_Ete": [
+true,
+85.9202,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.15_Hiver": [
+true,
+140.6504,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.20_Ete": [
+true,
+158.3214,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.20_Hiver": [
+true,
+139.3049,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.25_Ete": [
+true,
+149.9416,
+0,
+0
+],
+"init_savings/Petit_N60_S3_0.25_Hiver": [
+false,
+165.7218,
+0,
+1
+],
+"init_savings/Petit_N75_S1_0.15_Ete": [
+false,
+92.4586,
+0,
+3
+],
+"init_savings/Petit_N75_S1_0.15_Hiver": [
+true,
+76.9518,
+0,
+0
+],
+"init_savings/Petit_N75_S1_0.20_Ete": [
+false,
+96.5289,
+0,
+1
+],
+"init_savings/Petit_N75_S1_0.20_Hiver": [
+true,
+112.6353,
+0,
+0
+],
+"init_savings/Petit_N75_S1_0.25_Ete": [
+false,
+111.3407,
+0,
+1
+],
+"init_savings/Petit_N75_S1_0.25_Hiver": [
+false,
+80.5749,
+0,
+5
+],
+"init_savings/Petit_N75_S2_0.15_Ete": [
+true,
+160.9991,
+0,
+0
+],
+"init_savings/Petit_N75_S2_0.15_Hiver": [
+true,
+101.4688,
+0,
+0
+],
+"init_savings/Petit_N75_S2_0.20_Ete": [
+true,
+137.7516,
+0,
+0
+],
+"init_savings/Petit_N75_S2_0.20_Hiver": [
+true,
+142.7452,
+0,
+0
+],
+"init_savings/Petit_N75_S2_0.25_Ete": [
+true,
+119.5467,
+0,
+0
+],
+"init_savings/Petit_N75_S2_0.25_Hiver": [
+true,
+135.7013,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.15_Ete": [
+true,
+126.446,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.15_Hiver": [
+true,
+120.305,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.20_Ete": [
+true,
+212.2651,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.20_Hiver": [
+true,
+164.7996,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.25_Ete": [
+true,
+147.1693,
+0,
+0
+],
+"init_savings/Petit_N75_S3_0.25_Hiver": [
+true,
+192.164,
+0,
+0
+],
+"init_savings/Petit_N90_S1_0.15_Ete": [
+true,
+91.6247,
+0,
+0
+],
+"init_savings/Petit_N90_S1_0.15_Hiver": [
+false,
+74.0705,
+0,
+1
+],
+"init_savings/Petit_N90_S1_0.20_Ete": [
+true,
+84.3874,
+0,
+0
+],
+"init_savings/Petit_N90_S1_0.20_Hiver": [
+false,
+62.3772,
+0,
+5
+],
+"init_savings/Petit_N90_S1_0.25_Ete": [
+false,
+129.9853,
+0,
+1
+],
+"init_savings/Petit_N90_S1_0.25_Hiver": [
+false,
+83.869,
+0,
+4
+],
+"init_savings/Petit_N90_S2_0.15_Ete": [
+false,
+157.3119,
+0,
+1
+],
+"init_savings/Petit_N90_S2_0.15_Hiver": [
+true,
+107.3748,
+0,
+0
+],
+"init_savings/Petit_N90_S2_0.20_Ete": [
+true,
+99.9871,
+0,
+0
+],
+"init_savings/Petit_N90_S2_0.20_Hiver": [
+false,
+169.3692,
+0,
+4
+],
+"init_savings/Petit_N90_S2_0.25_Ete": [
+true,
+152.8411,
+0,
+0
+],
+"init_savings/Petit_N90_S2_0.25_Hiver": [
+true,
+174.2581,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.15_Ete": [
+true,
+181.4505,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.15_Hiver": [
+true,
+123.4328,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.20_Ete": [
+true,
+212.5128,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.20_Hiver": [
+true,
+179.7421,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.25_Ete": [
+true,
+209.1986,
+0,
+0
+],
+"init_savings/Petit_N90_S3_0.25_Hiver": [
+true,
+207.6686,
+0,
+0
+],
+"init_savings/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1630.2274,
+0,
+17
+],
+"init_savings/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+2033.7217,
+0,
+24
+],
+"init_savings/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1797.1236,
+0,
+35
+],
+"init_savings/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+2029.1896,
+0,
+80
+],
+"init_savings/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2243.2955,
+0,
+57
+],
+"init_savings/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+2155.8899,
+0,
+105
+],
+"init_savings/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+1967.3026,
+0,
+20
+],
+"init_savings/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2400.7368,
+0,
+46
+],
+"init_savings/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+1898.825,
+0,
+14
+],
+"init_savings/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2158.4533,
+0,
+12
+],
+"init_savings/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2545.7836,
+0,
+40
+],
+"init_savings/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+2546.3958,
+0,
+49
+],
+"init_savings/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2869.949,
+0,
+41
+],
+"init_savings/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2141.8203,
+0,
+36
+],
+"init_savings/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2286.2314,
+0,
+53
+],
+"init_savings/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2476.7485,
+0,
+40
+],
+"init_savings/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+2278.7073,
+0,
+162
+],
+"init_savings/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2434.4741,
+0,
+124
+],
+"init_savings/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2532.7796,
+0,
+54
+],
+"init_savings/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2460.9079,
+0,
+67
+],
+"init_savings/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+2998.3266,
+0,
+59
+],
+"init_savings/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+3098.0404,
+0,
+90
+],
+"init_savings/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3139.5625,
+0,
+115
+],
+"init_savings/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+3266.9673,
+0,
+158
+],
+"init_savings/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2330.54,
+0,
+82
+],
+"init_savings/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2516.1332,
+0,
+137
+],
+"init_savings/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2395.859,
+0,
+157
+],
+"init_savings/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2648.2145,
+0,
+245
+],
+"init_savings/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2600.7467,
+0,
+67
+],
+"init_savings/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2748.5288,
+0,
+119
+],
+"init_savings/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2764.4343,
+0,
+167
+],
+"init_savings/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3269.2763,
+0,
+180
+],
+"init_savings/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+3194.6085,
+0,
+41
+],
+"init_savings/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3093.035,
+0,
+113
+],
+"init_savings/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3386.6401,
+0,
+112
+],
+"init_savings/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+2975.9679,
+0,
+243
+],
+"init_savings/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3554.3815,
+0,
+157
+],
+"init_sweep/Grand_N500_S3_0.15_Ete": [
+false,
+464.6963,
+0,
+6
+],
+"init_sweep/Grand_N500_S3_0.15_Hiver": [
+false,
+509.7968,
+0,
+7
+],
+"init_sweep/Grand_N500_S3_0.20_Ete": [
+false,
+498.1028,
+0,
+9
+],
+"init_sweep/Grand_N500_S3_0.20_Hiver": [
+false,
+514.232,
+0,
+20
+],
+"init_sweep/Grand_N500_S3_0.25_Ete": [
+false,
+616.3406,
+0,
+4
+],
+"init_sweep/Grand_N500_S3_0.25_Hiver": [
+false,
+658.5,
+0,
+13
+],
+"init_sweep/Grand_N500_S6_0.15_Ete": [
+true,
+569.9385,
+0,
+0
+],
+"init_sweep/Grand_N500_S6_0.15_Hiver": [
+true,
+595.2362,
+0,
+0
+],
+"init_sweep/Grand_N500_S6_0.20_Ete": [
+true,
+665.6377,
+0,
+0
+],
+"init_sweep/Grand_N500_S6_0.20_Hiver": [
+true,
+640.4861,
+0,
+0
+],
+"init_sweep/Grand_N500_S6_0.25_Ete": [
+true,
+800.189,
+0,
+0
+],
+"init_sweep/Grand_N500_S6_0.25_Hiver": [
+false,
+761.6849,
+0,
+2
+],
+"init_sweep/Grand_N500_S9_0.15_Hiver": [
+false,
+725.471,
+0,
+1
+],
+"init_sweep/Grand_N500_S9_0.20_Hiver": [
+false,
+846.7804,
+0,
+2
+],
+"init_sweep/Grand_N600_S3_0.15_Ete": [
+true,
+481.8007,
+0,
+0
+],
+"init_sweep/Grand_N600_S3_0.15_Hiver": [
+false,
+506.2912,
+0,
+2
+],
+"init_sweep/Grand_N600_S3_0.20_Ete": [
+false,
+551.5539,
+0,
+15
+],
+"init_sweep/Grand_N600_S3_0.20_Hiver": [
+false,
+528.5065,
+0,
+35
+],
+"init_sweep/Grand_N600_S3_0.25_Ete": [
+false,
+618.8034,
+0,
+1
+],
+"init_sweep/Grand_N600_S3_0.25_Hiver": [
+false,
+538.8497,
+0,
+48
+],
+"init_sweep/Grand_N600_S6_0.15_Ete": [
+true,
+656.3968,
+0,
+0
+],
+"init_sweep/Grand_N600_S6_0.15_Hiver": [
+false,
+758.4017,
+0,
+1
+],
+"init_sweep/Grand_N600_S6_0.20_Ete": [
+false,
+772.3057,
+0,
+1
+],
+"init_sweep/Grand_N600_S6_0.20_Hiver": [
+false,
+833.6589,
+0,
+7
+],
+"init_sweep/Grand_N600_S6_0.25_Ete": [
+false,
+843.2415,
+0,
+7
+],
+"init_sweep/Grand_N600_S6_0.25_Hiver": [
+false,
+900.7256,
+0,
+7
+],
+"init_sweep/Grand_N600_S9_0.15_Ete": [
+true,
+782.764,
+0,
+0
+],
+"init_sweep/Grand_N600_S9_0.15_Hiver": [
+true,
+800.3787,
+0,
+0
+],
+"init_sweep/Grand_N600_S9_0.20_Ete": [
+true,
+891.262,
+0,
+0
+],
+"init_sweep/Grand_N600_S9_0.20_Hiver": [
+true,
+942.0297,
+0,
+0
+],
+"init_sweep/Grand_N600_S9_0.25_Ete": [
+false,
+962.0712,
+0,
+2
+],
+"init_sweep/Grand_N600_S9_0.25_Hiver": [
+false,
+1084.6304,
+0,
+2
+],
+"init_sweep/Grand_N700_S3_0.15_Ete": [
+false,
+496.8015,
+0,
+1
+],
+"init_sweep/Grand_N700_S3_0.15_Hiver": [
+false,
+398.7201,
+0,
+35
+],
+"init_sweep/Grand_N700_S3_0.20_Ete": [
+false,
+564.9477,
+0,
+18
+],
+"init_sweep/Grand_N700_S3_0.20_Hiver": [
+false,
+550.0958,
+0,
+41
+],
+"init_sweep/Grand_N700_S3_0.25_Ete": [
+false,
+705.9479,
+0,
+11
+],
+"init_sweep/Grand_N700_S6_0.15_Ete": [
+false,
+704.8414,
+0,
+5
+],
+"init_sweep/Grand_N700_S6_0.15_Hiver": [
+false,
+743.3526,
+0,
+1
+],
+"init_sweep/Grand_N700_S6_0.20_Ete": [
+false,
+837.6245,
+0,
+7
+],
+"init_sweep/Grand_N700_S6_0.20_Hiver": [
+false,
+872.9825,
+0,
+1
+],
+"init_sweep/Grand_N700_S6_0.25_Ete": [
+false,
+907.5523,
+0,
+6
+],
+"init_sweep/Grand_N700_S6_0.25_Hiver": [
+false,
+936.6169,
+0,
+14
+],
+"init_sweep/Grand_N700_S9_0.15_Ete": [
+false,
+885.5879,
+0,
+1
+],
+"init_sweep/Grand_N700_S9_0.15_Hiver": [
+false,
+920.3799,
+0,
+1
+],
+"init_sweep/Grand_N700_S9_0.20_Ete": [
+false,
+935.5663,
+0,
+7
+],
+"init_sweep/Grand_N700_S9_0.20_Hiver": [
+true,
+1073.9091,
+0,
+0
+],
+"init_sweep/Grand_N700_S9_0.25_Ete": [
+false,
+1088.5068,
+0,
+13
+],
+"init_sweep/Grand_N700_S9_0.25_Hiver": [
+false,
+1181.4794,
+0,
+8
+],
+"init_sweep/Moyen_N150_S2_0.15_Ete": [
+true,
+199.2379,
+0,
+0
+],
+"init_sweep/Moyen_N150_S2_0.15_Hiver": [
+true,
+179.506,
+0,
+0
+],
+"init_sweep/Moyen_N150_S2_0.20_Ete": [
+false,
+257.3623,
+0,
+1
+],
+"init_sweep/Moyen_N150_S2_0.20_Hiver": [
+true,
+228.4809,
+0,
+0
+],
+"init_sweep/Moyen_N150_S2_0.25_Ete": [
+true,
+228.6556,
+0,
+0
+],
+"init_sweep/Moyen_N150_S2_0.25_Hiver": [
+true,
+232.5849,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.15_Ete": [
+true,
+257.4143,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.15_Hiver": [
+true,
+211.1974,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.20_Ete": [
+true,
+248.3706,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.20_Hiver": [
+true,
+293.3573,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.25_Ete": [
+true,
+310.4825,
+0,
+0
+],
+"init_sweep/Moyen_N150_S4_0.25_Hiver": [
+true,
+333.3014,
+0,
+0
+],
+"init_sweep/Moyen_N150_S6_0.15_Ete": [
+true,
+215.1087,
+0,
+0
+],
+"init_sweep/Moyen_N150_S6_0.15_Hiver": [
+true,
+249.6003,
+0,
+0
+],
+"init_sweep/Moyen_N150_S6_0.20_Ete": [
+false,
+351.6255,
+0,
+1
+],
+"init_sweep/Moyen_N150_S6_0.20_Hiver": [
+true,
+339.9439,
+0,
+0
+],
+"init_sweep/Moyen_N150_S6_0.25_Ete": [
+true,
+431.6481,
+0,
+0
+],
+"init_sweep/Moyen_N200_S2_0.15_Ete": [
+true,
+218.6392,
+0,
+0
+],
+"init_sweep/Moyen_N200_S2_0.15_Hiver": [
+true,
+182.2821,
+0,
+0
+],
+"init_sweep/Moyen_N200_S2_0.20_Ete": [
+true,
+265.3903,
+0,
+0
+],
+"init_sweep/Moyen_N200_S2_0.20_Hiver": [
+false,
+237.1723,
+0,
+1
+],
+"init_sweep/Moyen_N200_S2_0.25_Ete": [
+true,
+245.5264,
+0,
+0
+],
+"init_sweep/Moyen_N200_S2_0.25_Hiver": [
+true,
+294.3306,
+0,
+0
+],
+"init_sweep/Moyen_N200_S4_0.20_Ete": [
+true,
+369.1426,
+0,
+0
+],
+"init_sweep/Moyen_N200_S4_0.20_Hiver": [
+false,
+368.1036,
+0,
+2
+],
+"init_sweep/Moyen_N200_S4_0.25_Ete": [
+false,
+438.412,
+0,
+2
+],
+"init_sweep/Moyen_N200_S6_0.15_Ete": [
+true,
+315.3047,
+0,
+0
+],
+"init_sweep/Moyen_N200_S6_0.15_Hiver": [
+true,
+284.2197,
+0,
+0
+],
+"init_sweep/Moyen_N200_S6_0.20_Ete": [
+true,
+372.4058,
+0,
+0
+],
+"init_sweep/Moyen_N200_S6_0.20_Hiver": [
+true,
+413.2474,
+0,
+0
+],
+"init_sweep/Moyen_N200_S6_0.25_Ete": [
+true,
+442.6439,
+0,
+0
+],
+"init_sweep/Moyen_N200_S6_0.25_Hiver": [
+true,
+447.1489,
+0,
+0
+],
+"init_sweep/Moyen_N250_S2_0.15_Ete": [
+true,
+242.1013,
+0,
+0
+],
+"init_sweep/Moyen_N250_S2_0.15_Hiver": [
+true,
+268.5926,
+0,
+0
+],
+"init_sweep/Moyen_N250_S2_0.20_Ete": [
+true,
+253.3711,
+0,
+0
+],
+"init_sweep/Moyen_N250_S2_0.20_Hiver": [
+false,
+276.4754,
+0,
+1
+],
+"init_sweep/Moyen_N250_S2_0.25_Ete": [
+false,
+276.3711,
+0,
+8
+],
+"init_sweep/Moyen_N250_S2_0.25_Hiver": [
+false,
+359.4568,
+0,
+4
+],
+"init_sweep/Moyen_N250_S4_0.15_Ete": [
+true,
+355.8712,
+0,
+0
+],
+"init_sweep/Moyen_N250_S4_0.15_Hiver": [
+true,
+318.1418,
+0,
+0
+],
+"init_sweep/Moyen_N250_S4_0.20_Ete": [
+true,
+327.8584,
+0,
+0
+],
+"init_sweep/Moyen_N250_S4_0.20_Hiver": [
+true,
+385.3773,
+0,
+0
+],
+"init_sweep/Moyen_N250_S4_0.25_Ete": [
+true,
+418.2955,
+0,
+0
+],
+"init_sweep/Moyen_N250_S4_0.25_Hiver": [
+false,
+428.8813,
+0,
+1
+],
+"init_sweep/Moyen_N250_S6_0.15_Ete": [
+true,
+405.4217,
+0,
+0
+],
+"init_sweep/Moyen_N250_S6_0.15_Hiver": [
+true,
+346.4042,
+0,
+0
+],
+"init_sweep/Moyen_N250_S6_0.20_Ete": [
+true,
+480.4921,
+0,
+0
+],
+"init_sweep/Moyen_N250_S6_0.20_Hiver": [
+true,
+439.0265,
+0,
+0
+],
+"init_sweep/Moyen_N250_S6_0.25_Ete": [
+false,
+560.4553,
+0,
+3
+],
+"init_sweep/Moyen_N250_S6_0.25_Hiver": [
+false,
+536.9581,
+0,
+2
+],
+"init_sweep/Petit_N60_S1_0.15_Ete": [
+true,
+78.5911,
+0,
+0
+],
+"init_sweep/Petit_N60_S1_0.15_Hiver": [
+true,
+108.8882,
+0,
+0
+],
+"init_sweep/Petit_N60_S1_0.20_Ete": [
+true,
+71.391,
+0,
+0
+],
+"init_sweep/Petit_N60_S1_0.20_Hiver": [
+true,
+79.8863,
+0,
+0
+],
+"init_sweep/Petit_N60_S1_0.25_Ete": [
+false,
+94.8696,
+0,
+1
+],
+"init_sweep/Petit_N60_S1_0.25_Hiver": [
+true,
+89.455,
+0,
+0
+],
+"init_sweep/Petit_N60_S2_0.15_Ete": [
+true,
+94.0593,
+0,
+0
+],
+"init_sweep/Petit_N60_S2_0.15_Hiver": [
+true,
+131.261,
+0,
+0
+],
+"init_sweep/Petit_N60_S2_0.20_Ete": [
+false,
+136.0924,
+0,
+1
+],
+"init_sweep/Petit_N60_S2_0.20_Hiver": [
+true,
+107.1086,
+0,
+0
+],
+"init_sweep/Petit_N60_S2_0.25_Ete": [
+true,
+114.0198,
+0,
+0
+],
+"init_sweep/Petit_N60_S2_0.25_Hiver": [
+true,
+151.3835,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.15_Ete": [
+true,
+85.9202,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.15_Hiver": [
+true,
+140.6504,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.20_Ete": [
+true,
+158.3214,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.20_Hiver": [
+true,
+139.3049,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.25_Ete": [
+true,
+153.0806,
+0,
+0
+],
+"init_sweep/Petit_N60_S3_0.25_Hiver": [
+false,
+178.4358,
+0,
+1
+],
+"init_sweep/Petit_N75_S1_0.15_Ete": [
+true,
+75.3902,
+0,
+0
+],
+"init_sweep/Petit_N75_S1_0.15_Hiver": [
+true,
+90.2339,
+0,
+0
+],
+"init_sweep/Petit_N75_S1_0.20_Ete": [
+true,
+89.5078,
+0,
+0
+],
+"init_sweep/Petit_N75_S1_0.20_Hiver": [
+false,
+92.7849,
+0,
+1
+],
+"init_sweep/Petit_N75_S1_0.25_Ete": [
+true,
+112.1514,
+0,
+0
+],
+"init_sweep/Petit_N75_S1_0.25_Hiver": [
+true,
+104.1305,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.15_Ete": [
+true,
+162.9959,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.15_Hiver": [
+true,
+105.0316,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.20_Ete": [
+true,
+122.0117,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.20_Hiver": [
+true,
+142.7452,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.25_Ete": [
+true,
+119.5467,
+0,
+0
+],
+"init_sweep/Petit_N75_S2_0.25_Hiver": [
+true,
+138.0228,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.15_Ete": [
+true,
+161.828,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.15_Hiver": [
+true,
+125.236,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.20_Ete": [
+true,
+230.1054,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.20_Hiver": [
+true,
+164.7996,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.25_Ete": [
+true,
+138.8998,
+0,
+0
+],
+"init_sweep/Petit_N75_S3_0.25_Hiver": [
+true,
+200.6006,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.15_Ete": [
+true,
+91.6247,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.15_Hiver": [
+true,
+85.5863,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.20_Ete": [
+true,
+85.4044,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.20_Hiver": [
+true,
+123.0366,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.25_Ete": [
+true,
+131.1559,
+0,
+0
+],
+"init_sweep/Petit_N90_S1_0.25_Hiver": [
+false,
+85.1731,
+0,
+5
+],
+"init_sweep/Petit_N90_S2_0.15_Ete": [
+true,
+158.5374,
+0,
+0
+],
+"init_sweep/Petit_N90_S2_0.15_Hiver": [
+true,
+122.7706,
+0,
+0
+],
+"init_sweep/Petit_N90_S2_0.20_Ete": [
+true,
+114.83,
+0,
+0
+],
+"init_sweep/Petit_N90_S2_0.20_Hiver": [
+true,
+175.1297,
+0,
+0
+],
+"init_sweep/Petit_N90_S2_0.25_Ete": [
+true,
+175.3108,
+0,
+0
+],
+"init_sweep/Petit_N90_S2_0.25_Hiver": [
+true,
+174.0962,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.15_Ete": [
+true,
+180.2873,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.15_Hiver": [
+true,
+125.9083,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.20_Ete": [
+true,
+171.9997,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.20_Hiver": [
+true,
+188.337,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.25_Ete": [
+true,
+209.1986,
+0,
+0
+],
+"init_sweep/Petit_N90_S3_0.25_Hiver": [
+true,
+217.5997,
+0,
+0
+],
+"init_sweep/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1635.1779,
+0,
+28
+],
+"init_sweep/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1799.0507,
+0,
+17
+],
+"init_sweep/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1905.3075,
+0,
+30
+],
+"init_sweep/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1921.1719,
+0,
+66
+],
+"init_sweep/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2068.9034,
+0,
+63
+],
+"init_sweep/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+2088.7302,
+0,
+92
+],
+"init_sweep/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2108.9994,
+0,
+13
+],
+"init_sweep/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2560.9004,
+0,
+44
+],
+"init_sweep/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2077.759,
+0,
+10
+],
+"init_sweep/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2191.9293,
+0,
+7
+],
+"init_sweep/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2619.4496,
+0,
+19
+],
+"init_sweep/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+2775.3036,
+0,
+25
+],
+"init_sweep/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2938.2804,
+0,
+23
+],
+"init_sweep/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2028.1893,
+0,
+33
+],
+"init_sweep/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2314.8327,
+0,
+25
+],
+"init_sweep/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2529.042,
+0,
+33
+],
+"init_sweep/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+2379.6755,
+0,
+125
+],
+"init_sweep/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2432.1262,
+0,
+137
+],
+"init_sweep/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2674.5645,
+0,
+19
+],
+"init_sweep/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2480.848,
+0,
+50
+],
+"init_sweep/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+3097.4705,
+0,
+46
+],
+"init_sweep/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2987.835,
+0,
+87
+],
+"init_sweep/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3107.7601,
+0,
+90
+],
+"init_sweep/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+3431.9089,
+0,
+113
+],
+"init_sweep/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2437.1327,
+0,
+59
+],
+"init_sweep/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2510.4353,
+0,
+129
+],
+"init_sweep/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2621.1571,
+0,
+133
+],
+"init_sweep/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2997.6077,
+0,
+133
+],
+"init_sweep/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2840.81,
+0,
+46
+],
+"init_sweep/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+3017.4644,
+0,
+80
+],
+"init_sweep/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2912.7591,
+0,
+123
+],
+"init_sweep/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3461.3026,
+0,
+102
+],
+"init_sweep/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+3240.3488,
+0,
+31
+],
+"init_sweep/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3072.7978,
+0,
+86
+],
+"init_sweep/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3570.3837,
+0,
+78
+],
+"init_sweep/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+3203.7402,
+0,
+171
+],
+"init_sweep/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3757.626,
+0,
+140
+],
+"init_tomato/Grand_N500_S3_0.15_Ete": [
+false,
+332.8542,
+0,
+25
+],
+"init_tomato/Grand_N500_S3_0.15_Hiver": [
+false,
+440.7296,
+0,
+17
+],
+"init_tomato/Grand_N500_S3_0.20_Ete": [
+false,
+489.1031,
+0,
+32
+],
+"init_tomato/Grand_N500_S3_0.20_Hiver": [
+false,
+256.9583,
+0,
+54
+],
+"init_tomato/Grand_N500_S3_0.25_Ete": [
+false,
+337.8183,
+0,
+57
+],
+"init_tomato/Grand_N500_S3_0.25_Hiver": [
+false,
+360.5507,
+0,
+61
+],
+"init_tomato/Grand_N500_S6_0.15_Ete": [
+false,
+640.6858,
+0,
+13
+],
+"init_tomato/Grand_N500_S6_0.15_Hiver": [
+false,
+645.5812,
+0,
+10
+],
+"init_tomato/Grand_N500_S6_0.20_Ete": [
+false,
+746.5497,
+0,
+20
+],
+"init_tomato/Grand_N500_S6_0.20_Hiver": [
+false,
+695.9966,
+0,
+19
+],
+"init_tomato/Grand_N500_S6_0.25_Ete": [
+false,
+692.9069,
+0,
+28
+],
+"init_tomato/Grand_N500_S6_0.25_Hiver": [
+false,
+774.8883,
+0,
+25
+],
+"init_tomato/Grand_N500_S9_0.15_Hiver": [
+false,
+794.7049,
+0,
+7
+],
+"init_tomato/Grand_N500_S9_0.20_Hiver": [
+false,
+861.7179,
+0,
+16
+],
+"init_tomato/Grand_N600_S3_0.15_Ete": [
+false,
+323.0805,
+0,
+39
+],
+"init_tomato/Grand_N600_S3_0.15_Hiver": [
+false,
+423.5304,
+0,
+25
+],
+"init_tomato/Grand_N600_S3_0.20_Ete": [
+false,
+321.2649,
+0,
+58
+],
+"init_tomato/Grand_N600_S3_0.20_Hiver": [
+false,
+305.9013,
+0,
+71
+],
+"init_tomato/Grand_N600_S3_0.25_Ete": [
+false,
+390.6179,
+0,
+65
+],
+"init_tomato/Grand_N600_S3_0.25_Hiver": [
+false,
+301.2805,
+0,
+93
+],
+"init_tomato/Grand_N600_S6_0.15_Ete": [
+false,
+803.1463,
+0,
+11
+],
+"init_tomato/Grand_N600_S6_0.15_Hiver": [
+false,
+797.7818,
+0,
+6
+],
+"init_tomato/Grand_N600_S6_0.20_Ete": [
+false,
+744.2545,
+0,
+26
+],
+"init_tomato/Grand_N600_S6_0.20_Hiver": [
+false,
+647.6115,
+0,
+44
+],
+"init_tomato/Grand_N600_S6_0.25_Ete": [
+false,
+809.9388,
+0,
+44
+],
+"init_tomato/Grand_N600_S6_0.25_Hiver": [
+false,
+868.9091,
+0,
+37
+],
+"init_tomato/Grand_N600_S9_0.15_Ete": [
+false,
+957.6318,
+0,
+5
+],
+"init_tomato/Grand_N600_S9_0.15_Hiver": [
+false,
+887.8997,
+0,
+4
+],
+"init_tomato/Grand_N600_S9_0.20_Ete": [
+false,
+988.3068,
+0,
+13
+],
+"init_tomato/Grand_N600_S9_0.20_Hiver": [
+false,
+924.9439,
+0,
+14
+],
+"init_tomato/Grand_N600_S9_0.25_Ete": [
+false,
+861.0699,
+0,
+41
+],
+"init_tomato/Grand_N600_S9_0.25_Hiver": [
+false,
+1122.6661,
+0,
+34
+],
+"init_tomato/Grand_N700_S3_0.15_Ete": [
+false,
+338.5022,
+0,
+44
+],
+"init_tomato/Grand_N700_S3_0.15_Hiver": [
+false,
+342.803,
+0,
+53
+],
+"init_tomato/Grand_N700_S3_0.20_Ete": [
+false,
+384.8079,
+0,
+64
+],
+"init_tomato/Grand_N700_S3_0.20_Hiver": [
+false,
+372.6779,
+0,
+73
+],
+"init_tomato/Grand_N700_S3_0.25_Ete": [
+false,
+338.8055,
+0,
+99
+],
+"init_tomato/Grand_N700_S6_0.15_Ete": [
+false,
+689.8343,
+0,
+20
+],
+"init_tomato/Grand_N700_S6_0.15_Hiver": [
+false,
+676.3849,
+0,
+29
+],
+"init_tomato/Grand_N700_S6_0.20_Ete": [
+false,
+658.528,
+0,
+54
+],
+"init_tomato/Grand_N700_S6_0.20_Hiver": [
+false,
+662.8255,
+0,
+48
+],
+"init_tomato/Grand_N700_S6_0.25_Ete": [
+false,
+724.5224,
+0,
+57
+],
+"init_tomato/Grand_N700_S6_0.25_Hiver": [
+false,
+766.542,
+0,
+55
+],
+"init_tomato/Grand_N700_S9_0.15_Ete": [
+false,
+923.7791,
+0,
+23
+],
+"init_tomato/Grand_N700_S9_0.15_Hiver": [
+false,
+1034.4434,
+0,
+6
+],
+"init_tomato/Grand_N700_S9_0.20_Ete": [
+false,
+947.0726,
+0,
+30
+],
+"init_tomato/Grand_N700_S9_0.20_Hiver": [
+false,
+954.4068,
+0,
+32
+],
+"init_tomato/Grand_N700_S9_0.25_Ete": [
+false,
+974.1869,
+0,
+52
+],
+"init_tomato/Grand_N700_S9_0.25_Hiver": [
+false,
+1001.1018,
+0,
+55
+],
+"init_tomato/Moyen_N150_S2_0.15_Ete": [
+false,
+134.2615,
+0,
+8
+],
+"init_tomato/Moyen_N150_S2_0.15_Hiver": [
+false,
+191.8601,
+0,
+2
+],
+"init_tomato/Moyen_N150_S2_0.20_Ete": [
+false,
+180.1882,
+0,
+11
+],
+"init_tomato/Moyen_N150_S2_0.20_Hiver": [
+false,
+199.8409,
+0,
+5
+],
+"init_tomato/Moyen_N150_S2_0.25_Ete": [
+false,
+97.7696,
+0,
+17
+],
+"init_tomato/Moyen_N150_S2_0.25_Hiver": [
+false,
+165.5295,
+0,
+15
+],
+"init_tomato/Moyen_N150_S4_0.15_Ete": [
+true,
+291.7063,
+0,
+0
+],
+"init_tomato/Moyen_N150_S4_0.15_Hiver": [
+false,
+197.0951,
+0,
+1
+],
+"init_tomato/Moyen_N150_S4_0.20_Ete": [
+true,
+271.8037,
+0,
+0
+],
+"init_tomato/Moyen_N150_S4_0.20_Hiver": [
+false,
+285.3142,
+0,
+5
+],
+"init_tomato/Moyen_N150_S4_0.25_Ete": [
+false,
+403.8832,
+0,
+3
+],
+"init_tomato/Moyen_N150_S4_0.25_Hiver": [
+false,
+346.1972,
+0,
+5
+],
+"init_tomato/Moyen_N150_S6_0.15_Ete": [
+true,
+231.4213,
+0,
+0
+],
+"init_tomato/Moyen_N150_S6_0.15_Hiver": [
+false,
+226.7599,
+0,
+1
+],
+"init_tomato/Moyen_N150_S6_0.20_Ete": [
+false,
+297.6004,
+0,
+5
+],
+"init_tomato/Moyen_N150_S6_0.20_Hiver": [
+true,
+388.545,
+0,
+0
+],
+"init_tomato/Moyen_N150_S6_0.25_Ete": [
+false,
+421.223,
+0,
+4
+],
+"init_tomato/Moyen_N200_S2_0.15_Ete": [
+false,
+266.334,
+0,
+1
+],
+"init_tomato/Moyen_N200_S2_0.15_Hiver": [
+false,
+199.8906,
+0,
+6
+],
+"init_tomato/Moyen_N200_S2_0.20_Ete": [
+false,
+221.4673,
+0,
+10
+],
+"init_tomato/Moyen_N200_S2_0.20_Hiver": [
+false,
+225.4403,
+0,
+13
+],
+"init_tomato/Moyen_N200_S2_0.25_Ete": [
+false,
+271.1055,
+0,
+4
+],
+"init_tomato/Moyen_N200_S2_0.25_Hiver": [
+false,
+210.2799,
+0,
+18
+],
+"init_tomato/Moyen_N200_S4_0.20_Ete": [
+false,
+445.6205,
+0,
+1
+],
+"init_tomato/Moyen_N200_S4_0.20_Hiver": [
+false,
+421.805,
+0,
+4
+],
+"init_tomato/Moyen_N200_S4_0.25_Ete": [
+false,
+415.5042,
+0,
+9
+],
+"init_tomato/Moyen_N200_S6_0.15_Ete": [
+true,
+338.2657,
+0,
+0
+],
+"init_tomato/Moyen_N200_S6_0.15_Hiver": [
+false,
+375.1453,
+0,
+1
+],
+"init_tomato/Moyen_N200_S6_0.20_Ete": [
+false,
+409.49,
+0,
+1
+],
+"init_tomato/Moyen_N200_S6_0.20_Hiver": [
+true,
+443.6527,
+0,
+0
+],
+"init_tomato/Moyen_N200_S6_0.25_Ete": [
+false,
+427.5386,
+0,
+12
+],
+"init_tomato/Moyen_N200_S6_0.25_Hiver": [
+false,
+415.6827,
+0,
+1
+],
+"init_tomato/Moyen_N250_S2_0.15_Ete": [
+false,
+142.1479,
+0,
+13
+],
+"init_tomato/Moyen_N250_S2_0.15_Hiver": [
+false,
+181.9615,
+0,
+16
+],
+"init_tomato/Moyen_N250_S2_0.20_Ete": [
+false,
+267.6936,
+0,
+7
+],
+"init_tomato/Moyen_N250_S2_0.20_Hiver": [
+false,
+208.687,
+0,
+16
+],
+"init_tomato/Moyen_N250_S2_0.25_Ete": [
+false,
+260.8839,
+0,
+19
+],
+"init_tomato/Moyen_N250_S2_0.25_Hiver": [
+false,
+240.4151,
+0,
+27
+],
+"init_tomato/Moyen_N250_S4_0.15_Ete": [
+false,
+442.5027,
+0,
+2
+],
+"init_tomato/Moyen_N250_S4_0.15_Hiver": [
+false,
+367.3369,
+0,
+3
+],
+"init_tomato/Moyen_N250_S4_0.20_Ete": [
+false,
+421.8579,
+0,
+9
+],
+"init_tomato/Moyen_N250_S4_0.20_Hiver": [
+false,
+541.4422,
+0,
+3
+],
+"init_tomato/Moyen_N250_S4_0.25_Ete": [
+false,
+504.7227,
+0,
+8
+],
+"init_tomato/Moyen_N250_S4_0.25_Hiver": [
+false,
+399.4351,
+0,
+18
+],
+"init_tomato/Moyen_N250_S6_0.15_Ete": [
+false,
+466.0484,
+0,
+1
+],
+"init_tomato/Moyen_N250_S6_0.15_Hiver": [
+true,
+431.0359,
+0,
+0
+],
+"init_tomato/Moyen_N250_S6_0.20_Ete": [
+false,
+531.6618,
+0,
+4
+],
+"init_tomato/Moyen_N250_S6_0.20_Hiver": [
+false,
+481.4872,
+0,
+2
+],
+"init_tomato/Moyen_N250_S6_0.25_Ete": [
+false,
+486.3483,
+0,
+19
+],
+"init_tomato/Moyen_N250_S6_0.25_Hiver": [
+false,
+597.0164,
+0,
+3
+],
+"init_tomato/Petit_N60_S1_0.15_Ete": [
+true,
+126.2207,
+0,
+0
+],
+"init_tomato/Petit_N60_S1_0.15_Hiver": [
+true,
+69.7236,
+0,
+0
+],
+"init_tomato/Petit_N60_S1_0.20_Ete": [
+true,
+83.6102,
+0,
+0
+],
+"init_tomato/Petit_N60_S1_0.20_Hiver": [
+true,
+119.632,
+0,
+0
+],
+"init_tomato/Petit_N60_S1_0.25_Ete": [
+false,
+43.8722,
+0,
+7
+],
+"init_tomato/Petit_N60_S1_0.25_Hiver": [
+false,
+43.7223,
+0,
+7
+],
+"init_tomato/Petit_N60_S2_0.15_Ete": [
+true,
+108.1093,
+0,
+0
+],
+"init_tomato/Petit_N60_S2_0.15_Hiver": [
+true,
+131.3923,
+0,
+0
+],
+"init_tomato/Petit_N60_S2_0.20_Ete": [
+true,
+108.9628,
+0,
+0
+],
+"init_tomato/Petit_N60_S2_0.20_Hiver": [
+true,
+107.1086,
+0,
+0
+],
+"init_tomato/Petit_N60_S2_0.25_Ete": [
+false,
+112.4221,
+0,
+5
+],
+"init_tomato/Petit_N60_S2_0.25_Hiver": [
+false,
+146.2444,
+0,
+2
+],
+"init_tomato/Petit_N60_S3_0.15_Ete": [
+true,
+85.9202,
+0,
+0
+],
+"init_tomato/Petit_N60_S3_0.15_Hiver": [
+true,
+140.6504,
+0,
+0
+],
+"init_tomato/Petit_N60_S3_0.20_Ete": [
+true,
+155.5263,
+0,
+0
+],
+"init_tomato/Petit_N60_S3_0.20_Hiver": [
+true,
+139.3049,
+0,
+0
+],
+"init_tomato/Petit_N60_S3_0.25_Ete": [
+true,
+202.319,
+0,
+0
+],
+"init_tomato/Petit_N60_S3_0.25_Hiver": [
+false,
+212.698,
+0,
+1
+],
+"init_tomato/Petit_N75_S1_0.15_Ete": [
+false,
+128.831,
+0,
+1
+],
+"init_tomato/Petit_N75_S1_0.15_Hiver": [
+true,
+98.8677,
+0,
+0
+],
+"init_tomato/Petit_N75_S1_0.20_Ete": [
+false,
+92.8423,
+0,
+4
+],
+"init_tomato/Petit_N75_S1_0.20_Hiver": [
+false,
+80.6954,
+0,
+8
+],
+"init_tomato/Petit_N75_S1_0.25_Ete": [
+false,
+164.3785,
+0,
+1
+],
+"init_tomato/Petit_N75_S1_0.25_Hiver": [
+false,
+80.8755,
+0,
+5
+],
+"init_tomato/Petit_N75_S2_0.15_Ete": [
+true,
+165.7905,
+0,
+0
+],
+"init_tomato/Petit_N75_S2_0.15_Hiver": [
+true,
+121.3619,
+0,
+0
+],
+"init_tomato/Petit_N75_S2_0.20_Ete": [
+true,
+179.8993,
+0,
+0
+],
+"init_tomato/Petit_N75_S2_0.20_Hiver": [
+true,
+162.9702,
+0,
+0
+],
+"init_tomato/Petit_N75_S2_0.25_Ete": [
+false,
+144.7753,
+0,
+1
+],
+"init_tomato/Petit_N75_S2_0.25_Hiver": [
+true,
+191.9616,
+0,
+0
+],
+"init_tomato/Petit_N75_S3_0.15_Ete": [
+true,
+164.1355,
+0,
+0
+],
+"init_tomato/Petit_N75_S3_0.15_Hiver": [
+true,
+182.2379,
+0,
+0
+],
+"init_tomato/Petit_N75_S3_0.20_Ete": [
+false,
+248.6215,
+0,
+1
+],
+"init_tomato/Petit_N75_S3_0.20_Hiver": [
+true,
+239.2006,
+0,
+0
+],
+"init_tomato/Petit_N75_S3_0.25_Ete": [
+true,
+187.4371,
+0,
+0
+],
+"init_tomato/Petit_N75_S3_0.25_Hiver": [
+false,
+222.0134,
+0,
+1
+],
+"init_tomato/Petit_N90_S1_0.15_Ete": [
+true,
+129.571,
+0,
+0
+],
+"init_tomato/Petit_N90_S1_0.15_Hiver": [
+false,
+80.9482,
+0,
+1
+],
+"init_tomato/Petit_N90_S1_0.20_Ete": [
+false,
+93.1034,
+0,
+7
+],
+"init_tomato/Petit_N90_S1_0.20_Hiver": [
+false,
+116.9879,
+0,
+2
+],
+"init_tomato/Petit_N90_S1_0.25_Ete": [
+false,
+136.1798,
+0,
+6
+],
+"init_tomato/Petit_N90_S1_0.25_Hiver": [
+false,
+95.8322,
+0,
+6
+],
+"init_tomato/Petit_N90_S2_0.15_Ete": [
+false,
+139.8473,
+0,
+2
+],
+"init_tomato/Petit_N90_S2_0.15_Hiver": [
+false,
+123.4224,
+0,
+1
+],
+"init_tomato/Petit_N90_S2_0.20_Ete": [
+false,
+111.2831,
+0,
+1
+],
+"init_tomato/Petit_N90_S2_0.20_Hiver": [
+false,
+181.1516,
+0,
+1
+],
+"init_tomato/Petit_N90_S2_0.25_Ete": [
+false,
+169.1694,
+0,
+3
+],
+"init_tomato/Petit_N90_S2_0.25_Hiver": [
+false,
+208.505,
+0,
+4
+],
+"init_tomato/Petit_N90_S3_0.15_Ete": [
+true,
+189.9878,
+0,
+0
+],
+"init_tomato/Petit_N90_S3_0.15_Hiver": [
+true,
+163.9999,
+0,
+0
+],
+"init_tomato/Petit_N90_S3_0.20_Ete": [
+false,
+208.7601,
+0,
+3
+],
+"init_tomato/Petit_N90_S3_0.20_Hiver": [
+false,
+181.2705,
+0,
+3
+],
+"init_tomato/Petit_N90_S3_0.25_Ete": [
+false,
+170.1516,
+0,
+5
+],
+"init_tomato/Petit_N90_S3_0.25_Hiver": [
+false,
+200.3156,
+0,
+2
+],
+"init_tomato/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1413.7885,
+0,
+116
+],
+"init_tomato/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1303.9066,
+0,
+122
+],
+"init_tomato/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1442.8138,
+0,
+157
+],
+"init_tomato/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1154.1316,
+0,
+223
+],
+"init_tomato/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+1348.836,
+0,
+251
+],
+"init_tomato/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+1452.4168,
+0,
+253
+],
+"init_tomato/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+1805.2276,
+0,
+93
+],
+"init_tomato/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+1536.3531,
+0,
+223
+],
+"init_tomato/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2244.1607,
+0,
+53
+],
+"init_tomato/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2177.4292,
+0,
+61
+],
+"init_tomato/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2375.0149,
+0,
+109
+],
+"init_tomato/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+1871.7575,
+0,
+220
+],
+"init_tomato/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+1892.0073,
+0,
+211
+],
+"init_tomato/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+1540.9889,
+0,
+171
+],
+"init_tomato/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+1346.947,
+0,
+229
+],
+"init_tomato/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+1437.6933,
+0,
+303
+],
+"init_tomato/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+1378.8512,
+0,
+334
+],
+"init_tomato/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+1411.168,
+0,
+427
+],
+"init_tomato/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2328.3384,
+0,
+152
+],
+"init_tomato/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2235.7548,
+0,
+150
+],
+"init_tomato/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+2220.4065,
+0,
+250
+],
+"init_tomato/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2281.5147,
+0,
+256
+],
+"init_tomato/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+2037.4259,
+0,
+374
+],
+"init_tomato/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+1968.1587,
+0,
+407
+],
+"init_tomato/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+1411.1701,
+0,
+342
+],
+"init_tomato/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+1430.5265,
+0,
+341
+],
+"init_tomato/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+1229.7303,
+0,
+519
+],
+"init_tomato/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+1484.984,
+0,
+622
+],
+"init_tomato/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+1738.4052,
+0,
+300
+],
+"init_tomato/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+1631.8398,
+0,
+346
+],
+"init_tomato/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+1756.0113,
+0,
+446
+],
+"init_tomato/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+1611.3103,
+0,
+630
+],
+"init_tomato/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+2177.0979,
+0,
+260
+],
+"init_tomato/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+1970.0996,
+0,
+300
+],
+"init_tomato/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+2200.0836,
+0,
+406
+],
+"init_tomato/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+2305.459,
+0,
+423
+],
+"init_tomato/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+1863.9736,
+0,
+572
+],
+"init_voronoi/Grand_N500_S3_0.15_Ete": [
+false,
+397.1257,
+0,
+15
+],
+"init_voronoi/Grand_N500_S3_0.15_Hiver": [
+false,
+486.1247,
+0,
+13
+],
+"init_voronoi/Grand_N500_S3_0.20_Ete": [
+false,
+471.4981,
+0,
+18
+],
+"init_voronoi/Grand_N500_S3_0.20_Hiver": [
+false,
+458.2725,
+0,
+24
+],
+"init_voronoi/Grand_N500_S3_0.25_Ete": [
+false,
+463.617,
+0,
+27
+],
+"init_voronoi/Grand_N500_S3_0.25_Hiver": [
+false,
+532.8986,
+0,
+32
+],
+"init_voronoi/Grand_N500_S6_0.15_Ete": [
+true,
+586.7476,
+0,
+0
+],
+"init_voronoi/Grand_N500_S6_0.15_Hiver": [
+true,
+644.1959,
+0,
+0
+],
+"init_voronoi/Grand_N500_S6_0.20_Ete": [
+true,
+731.6477,
+0,
+0
+],
+"init_voronoi/Grand_N500_S6_0.20_Hiver": [
+false,
+678.1101,
+0,
+3
+],
+"init_voronoi/Grand_N500_S6_0.25_Ete": [
+true,
+851.8785,
+0,
+0
+],
+"init_voronoi/Grand_N500_S6_0.25_Hiver": [
+false,
+844.3078,
+0,
+5
+],
+"init_voronoi/Grand_N500_S9_0.15_Hiver": [
+false,
+681.6908,
+0,
+7
+],
+"init_voronoi/Grand_N500_S9_0.20_Hiver": [
+false,
+863.3686,
+0,
+3
+],
+"init_voronoi/Grand_N600_S3_0.15_Ete": [
+false,
+458.8562,
+0,
+7
+],
+"init_voronoi/Grand_N600_S3_0.15_Hiver": [
+false,
+467.9652,
+0,
+7
+],
+"init_voronoi/Grand_N600_S3_0.20_Ete": [
+false,
+549.7949,
+0,
+11
+],
+"init_voronoi/Grand_N600_S3_0.20_Hiver": [
+false,
+504.8868,
+0,
+37
+],
+"init_voronoi/Grand_N600_S3_0.25_Ete": [
+false,
+596.3312,
+0,
+2
+],
+"init_voronoi/Grand_N600_S3_0.25_Hiver": [
+false,
+534.6932,
+0,
+46
+],
+"init_voronoi/Grand_N600_S6_0.15_Ete": [
+false,
+752.3651,
+0,
+3
+],
+"init_voronoi/Grand_N600_S6_0.15_Hiver": [
+false,
+758.6074,
+0,
+1
+],
+"init_voronoi/Grand_N600_S6_0.20_Ete": [
+true,
+855.6654,
+0,
+0
+],
+"init_voronoi/Grand_N600_S6_0.20_Hiver": [
+false,
+806.0356,
+0,
+5
+],
+"init_voronoi/Grand_N600_S6_0.25_Ete": [
+false,
+1007.6237,
+0,
+3
+],
+"init_voronoi/Grand_N600_S6_0.25_Hiver": [
+false,
+924.9738,
+0,
+8
+],
+"init_voronoi/Grand_N600_S9_0.15_Ete": [
+true,
+871.638,
+0,
+0
+],
+"init_voronoi/Grand_N600_S9_0.15_Hiver": [
+false,
+862.0855,
+0,
+1
+],
+"init_voronoi/Grand_N600_S9_0.20_Ete": [
+true,
+964.8119,
+0,
+0
+],
+"init_voronoi/Grand_N600_S9_0.20_Hiver": [
+true,
+956.8633,
+0,
+0
+],
+"init_voronoi/Grand_N600_S9_0.25_Ete": [
+true,
+1062.7322,
+0,
+0
+],
+"init_voronoi/Grand_N600_S9_0.25_Hiver": [
+false,
+1167.8673,
+0,
+4
+],
+"init_voronoi/Grand_N700_S3_0.15_Ete": [
+true,
+551.9072,
+0,
+0
+],
+"init_voronoi/Grand_N700_S3_0.15_Hiver": [
+false,
+403.4103,
+0,
+31
+],
+"init_voronoi/Grand_N700_S3_0.20_Ete": [
+false,
+595.6499,
+0,
+11
+],
+"init_voronoi/Grand_N700_S3_0.20_Hiver": [
+false,
+510.4806,
+0,
+36
+],
+"init_voronoi/Grand_N700_S3_0.25_Ete": [
+false,
+675.6406,
+0,
+29
+],
+"init_voronoi/Grand_N700_S6_0.15_Ete": [
+false,
+686.3543,
+0,
+8
+],
+"init_voronoi/Grand_N700_S6_0.15_Hiver": [
+false,
+729.5634,
+0,
+6
+],
+"init_voronoi/Grand_N700_S6_0.20_Ete": [
+false,
+777.7608,
+0,
+20
+],
+"init_voronoi/Grand_N700_S6_0.20_Hiver": [
+false,
+864.4374,
+0,
+4
+],
+"init_voronoi/Grand_N700_S6_0.25_Ete": [
+false,
+1059.404,
+0,
+7
+],
+"init_voronoi/Grand_N700_S6_0.25_Hiver": [
+false,
+942.035,
+0,
+22
+],
+"init_voronoi/Grand_N700_S9_0.15_Ete": [
+false,
+1013.9568,
+0,
+1
+],
+"init_voronoi/Grand_N700_S9_0.15_Hiver": [
+false,
+1042.239,
+0,
+1
+],
+"init_voronoi/Grand_N700_S9_0.20_Ete": [
+true,
+1052.7012,
+0,
+0
+],
+"init_voronoi/Grand_N700_S9_0.20_Hiver": [
+false,
+1122.1009,
+0,
+2
+],
+"init_voronoi/Grand_N700_S9_0.25_Ete": [
+false,
+1242.0442,
+0,
+6
+],
+"init_voronoi/Grand_N700_S9_0.25_Hiver": [
+false,
+1226.8906,
+0,
+9
+],
+"init_voronoi/Moyen_N150_S2_0.15_Ete": [
+true,
+202.9239,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S2_0.15_Hiver": [
+true,
+239.9484,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S2_0.20_Ete": [
+false,
+211.2133,
+0,
+3
+],
+"init_voronoi/Moyen_N150_S2_0.20_Hiver": [
+false,
+206.2954,
+0,
+1
+],
+"init_voronoi/Moyen_N150_S2_0.25_Ete": [
+true,
+256.4361,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S2_0.25_Hiver": [
+false,
+251.8485,
+0,
+1
+],
+"init_voronoi/Moyen_N150_S4_0.15_Ete": [
+true,
+264.4609,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S4_0.15_Hiver": [
+true,
+210.4865,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S4_0.20_Ete": [
+true,
+280.3164,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S4_0.20_Hiver": [
+true,
+313.4744,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S4_0.25_Ete": [
+true,
+366.0044,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S4_0.25_Hiver": [
+true,
+366.849,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S6_0.15_Ete": [
+true,
+213.2167,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S6_0.15_Hiver": [
+true,
+302.5937,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S6_0.20_Ete": [
+false,
+290.2901,
+0,
+2
+],
+"init_voronoi/Moyen_N150_S6_0.20_Hiver": [
+true,
+358.7067,
+0,
+0
+],
+"init_voronoi/Moyen_N150_S6_0.25_Ete": [
+false,
+412.994,
+0,
+1
+],
+"init_voronoi/Moyen_N200_S2_0.15_Ete": [
+true,
+275.5452,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S2_0.15_Hiver": [
+true,
+214.3288,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S2_0.20_Ete": [
+false,
+272.992,
+0,
+1
+],
+"init_voronoi/Moyen_N200_S2_0.20_Hiver": [
+false,
+308.1723,
+0,
+1
+],
+"init_voronoi/Moyen_N200_S2_0.25_Ete": [
+false,
+307.3935,
+0,
+2
+],
+"init_voronoi/Moyen_N200_S2_0.25_Hiver": [
+true,
+286.3606,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S4_0.20_Ete": [
+false,
+385.8694,
+0,
+1
+],
+"init_voronoi/Moyen_N200_S4_0.20_Hiver": [
+false,
+418.2843,
+0,
+3
+],
+"init_voronoi/Moyen_N200_S4_0.25_Ete": [
+false,
+438.7868,
+0,
+3
+],
+"init_voronoi/Moyen_N200_S6_0.15_Ete": [
+true,
+329.5738,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S6_0.15_Hiver": [
+true,
+322.0988,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S6_0.20_Ete": [
+true,
+360.3641,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S6_0.20_Hiver": [
+true,
+457.0704,
+0,
+0
+],
+"init_voronoi/Moyen_N200_S6_0.25_Ete": [
+false,
+464.3614,
+0,
+1
+],
+"init_voronoi/Moyen_N200_S6_0.25_Hiver": [
+false,
+420.9507,
+0,
+1
+],
+"init_voronoi/Moyen_N250_S2_0.15_Ete": [
+true,
+275.7128,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S2_0.15_Hiver": [
+false,
+277.1981,
+0,
+1
+],
+"init_voronoi/Moyen_N250_S2_0.20_Ete": [
+false,
+250.9436,
+0,
+1
+],
+"init_voronoi/Moyen_N250_S2_0.20_Hiver": [
+false,
+296.3893,
+0,
+1
+],
+"init_voronoi/Moyen_N250_S2_0.25_Ete": [
+false,
+350.4876,
+0,
+4
+],
+"init_voronoi/Moyen_N250_S2_0.25_Hiver": [
+false,
+339.1195,
+0,
+4
+],
+"init_voronoi/Moyen_N250_S4_0.15_Ete": [
+true,
+395.0612,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S4_0.15_Hiver": [
+true,
+393.526,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S4_0.20_Ete": [
+true,
+404.6639,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S4_0.20_Hiver": [
+true,
+417.7753,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S4_0.25_Ete": [
+true,
+558.9378,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S4_0.25_Hiver": [
+true,
+521.1531,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S6_0.15_Ete": [
+true,
+449.3624,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S6_0.15_Hiver": [
+true,
+417.4463,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S6_0.20_Ete": [
+false,
+509.2023,
+0,
+1
+],
+"init_voronoi/Moyen_N250_S6_0.20_Hiver": [
+true,
+444.9169,
+0,
+0
+],
+"init_voronoi/Moyen_N250_S6_0.25_Ete": [
+false,
+616.2382,
+0,
+3
+],
+"init_voronoi/Moyen_N250_S6_0.25_Hiver": [
+true,
+566.4531,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.15_Ete": [
+true,
+79.6607,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.15_Hiver": [
+true,
+71.8811,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.20_Ete": [
+true,
+97.8127,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.20_Hiver": [
+true,
+88.8808,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.25_Ete": [
+true,
+112.216,
+0,
+0
+],
+"init_voronoi/Petit_N60_S1_0.25_Hiver": [
+true,
+97.9414,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.15_Ete": [
+true,
+111.2434,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.15_Hiver": [
+true,
+134.8497,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.20_Ete": [
+true,
+123.4609,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.20_Hiver": [
+true,
+119.4344,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.25_Ete": [
+true,
+119.0056,
+0,
+0
+],
+"init_voronoi/Petit_N60_S2_0.25_Hiver": [
+true,
+154.401,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.15_Ete": [
+true,
+77.384,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.15_Hiver": [
+true,
+159.8405,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.20_Ete": [
+true,
+155.4014,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.20_Hiver": [
+true,
+140.8063,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.25_Ete": [
+true,
+167.8628,
+0,
+0
+],
+"init_voronoi/Petit_N60_S3_0.25_Hiver": [
+true,
+189.7829,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.15_Ete": [
+true,
+114.814,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.15_Hiver": [
+true,
+73.6042,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.20_Ete": [
+true,
+107.3361,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.20_Hiver": [
+true,
+110.7551,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.25_Ete": [
+true,
+152.1939,
+0,
+0
+],
+"init_voronoi/Petit_N75_S1_0.25_Hiver": [
+true,
+99.1904,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.15_Ete": [
+true,
+156.5923,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.15_Hiver": [
+true,
+116.3384,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.20_Ete": [
+true,
+135.2365,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.20_Hiver": [
+true,
+138.9566,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.25_Ete": [
+true,
+128.4446,
+0,
+0
+],
+"init_voronoi/Petit_N75_S2_0.25_Hiver": [
+true,
+163.1005,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.15_Ete": [
+true,
+171.6562,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.15_Hiver": [
+true,
+137.2899,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.20_Ete": [
+true,
+222.298,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.20_Hiver": [
+true,
+170.0673,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.25_Ete": [
+true,
+161.8516,
+0,
+0
+],
+"init_voronoi/Petit_N75_S3_0.25_Hiver": [
+true,
+237.7383,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.15_Ete": [
+true,
+85.3032,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.15_Hiver": [
+true,
+90.1083,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.20_Ete": [
+true,
+94.808,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.20_Hiver": [
+true,
+128.5814,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.25_Ete": [
+true,
+140.9216,
+0,
+0
+],
+"init_voronoi/Petit_N90_S1_0.25_Hiver": [
+false,
+132.8983,
+0,
+1
+],
+"init_voronoi/Petit_N90_S2_0.15_Ete": [
+true,
+162.9986,
+0,
+0
+],
+"init_voronoi/Petit_N90_S2_0.15_Hiver": [
+true,
+128.6898,
+0,
+0
+],
+"init_voronoi/Petit_N90_S2_0.20_Ete": [
+true,
+131.5731,
+0,
+0
+],
+"init_voronoi/Petit_N90_S2_0.20_Hiver": [
+true,
+173.0675,
+0,
+0
+],
+"init_voronoi/Petit_N90_S2_0.25_Ete": [
+false,
+173.7939,
+0,
+1
+],
+"init_voronoi/Petit_N90_S2_0.25_Hiver": [
+true,
+232.643,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.15_Ete": [
+true,
+171.8747,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.15_Hiver": [
+true,
+166.1098,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.20_Ete": [
+true,
+226.0273,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.20_Hiver": [
+true,
+193.9276,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.25_Ete": [
+true,
+202.1076,
+0,
+0
+],
+"init_voronoi/Petit_N90_S3_0.25_Hiver": [
+true,
+224.6033,
+0,
+0
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1751.7901,
+0,
+22
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1778.9086,
+0,
+24
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1830.0224,
+0,
+35
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1915.1449,
+0,
+70
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+2200.3203,
+0,
+59
+],
+"init_voronoi/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+2139.3141,
+0,
+86
+],
+"init_voronoi/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+2021.4557,
+0,
+22
+],
+"init_voronoi/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2384.2419,
+0,
+43
+],
+"init_voronoi/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2144.758,
+0,
+9
+],
+"init_voronoi/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2411.1861,
+0,
+10
+],
+"init_voronoi/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2518.2628,
+0,
+39
+],
+"init_voronoi/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+3013.0625,
+0,
+12
+],
+"init_voronoi/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2908.1052,
+0,
+25
+],
+"init_voronoi/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2297.0294,
+0,
+9
+],
+"init_voronoi/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+2266.6302,
+0,
+43
+],
+"init_voronoi/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2658.9474,
+0,
+22
+],
+"init_voronoi/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+2276.8563,
+0,
+135
+],
+"init_voronoi/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2594.2182,
+0,
+106
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2695.4001,
+0,
+20
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2728.4033,
+0,
+43
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+3128.0529,
+0,
+41
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+3035.7381,
+0,
+71
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+3279.4766,
+0,
+78
+],
+"init_voronoi/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+3310.4323,
+0,
+127
+],
+"init_voronoi/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2385.3856,
+0,
+48
+],
+"init_voronoi/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2361.319,
+0,
+107
+],
+"init_voronoi/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2563.6397,
+0,
+92
+],
+"init_voronoi/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2940.3748,
+0,
+162
+],
+"init_voronoi/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2640.2397,
+0,
+70
+],
+"init_voronoi/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2843.5591,
+0,
+74
+],
+"init_voronoi/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2880.2226,
+0,
+108
+],
+"init_voronoi/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+3435.7283,
+0,
+110
+],
+"init_voronoi/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+3294.4494,
+0,
+32
+],
+"init_voronoi/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+3094.2018,
+0,
+80
+],
+"init_voronoi/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3568.2958,
+0,
+73
+],
+"init_voronoi/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+3129.9448,
+0,
+187
+],
+"init_voronoi/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3644.7057,
+0,
+140
+],
+"naive/Petit_N60_S1_0.15_Ete": [
+true,
+76.3072,
+0,
+0
+],
+"naive/Petit_N60_S1_0.15_Hiver": [
+true,
+69.5966,
+0,
+0
+],
+"naive/Petit_N60_S1_0.20_Ete": [
+true,
+68.7214,
+0,
+0
+],
+"naive/Petit_N60_S1_0.20_Hiver": [
+true,
+73.6196,
+0,
+0
+],
+"naive/Petit_N60_S1_0.25_Hiver": [
+true,
+85.2237,
+0,
+0
+],
+"naive/Petit_N60_S2_0.15_Ete": [
+true,
+91.1904,
+0,
+0
+],
+"naive/Petit_N60_S2_0.15_Hiver": [
+true,
+95.7917,
+0,
+0
+],
+"naive/Petit_N60_S2_0.20_Ete": [
+true,
+88.1263,
+0,
+0
+],
+"naive/Petit_N60_S2_0.20_Hiver": [
+true,
+101.4188,
+0,
+0
+],
+"naive/Petit_N60_S2_0.25_Ete": [
+true,
+108.6486,
+0,
+0
+],
+"naive/Petit_N60_S3_0.15_Ete": [
+true,
+70.5051,
+0,
+0
+],
+"naive/Petit_N60_S3_0.15_Hiver": [
+true,
+100.2944,
+0,
+0
+],
+"naive/Petit_N60_S3_0.20_Ete": [
+true,
+138.8364,
+0,
+0
+],
+"naive/Petit_N60_S3_0.20_Hiver": [
+true,
+128.2682,
+0,
+0
+],
+"naive/Petit_N60_S3_0.25_Ete": [
+true,
+136.8759,
+0,
+0
+],
+"naive/Petit_N75_S1_0.15_Ete": [
+true,
+73.6185,
+0,
+0
+],
+"naive/Petit_N75_S1_0.15_Hiver": [
+true,
+72.7223,
+0,
+0
+],
+"naive/Petit_N75_S2_0.15_Ete": [
+true,
+123.3255,
+0,
+0
+],
+"naive/Petit_N75_S2_0.15_Hiver": [
+true,
+97.0068,
+0,
+0
+],
+"naive/Petit_N75_S2_0.20_Ete": [
+true,
+106.2161,
+0,
+0
+],
+"naive/Petit_N75_S3_0.15_Ete": [
+true,
+120.4786,
+0,
+0
+],
+"naive/Petit_N75_S3_0.15_Hiver": [
+true,
+102.6727,
+0,
+0
+],
+"naive/Petit_N75_S3_0.25_Hiver": [
+true,
+186.226,
+0,
+0
+],
+"naive/Petit_N90_S2_0.15_Ete": [
+true,
+132.9448,
+0,
+0
+],
+"voronoi_free/Grand_N500_S3_0.15_Ete": [
+false,
+370.7471,
+4,
+0
+],
+"voronoi_free/Grand_N500_S3_0.15_Hiver": [
+false,
+356.6286,
+5,
+0
+],
+"voronoi_free/Grand_N500_S3_0.20_Ete": [
+false,
+412.8669,
+4,
+0
+],
+"voronoi_free/Grand_N500_S3_0.20_Hiver": [
+false,
+393.4053,
+7,
+0
+],
+"voronoi_free/Grand_N500_S3_0.25_Ete": [
+false,
+428.2829,
+4,
+0
+],
+"voronoi_free/Grand_N500_S3_0.25_Hiver": [
+false,
+433.2856,
+9,
+0
+],
+"voronoi_free/Grand_N500_S6_0.15_Ete": [
+false,
+509.2491,
+4,
+0
+],
+"voronoi_free/Grand_N500_S6_0.15_Hiver": [
+false,
+513.5358,
+5,
+0
+],
+"voronoi_free/Grand_N500_S6_0.20_Ete": [
+false,
+582.0827,
+6,
+0
+],
+"voronoi_free/Grand_N500_S6_0.20_Hiver": [
+false,
+556.132,
+8,
+0
+],
+"voronoi_free/Grand_N500_S6_0.25_Ete": [
+false,
+652.0537,
+8,
+0
+],
+"voronoi_free/Grand_N500_S6_0.25_Hiver": [
+false,
+653.8355,
+13,
+0
+],
+"voronoi_free/Grand_N500_S9_0.15_Hiver": [
+false,
+592.2648,
+6,
+0
+],
+"voronoi_free/Grand_N500_S9_0.20_Hiver": [
+false,
+691.5274,
+8,
+0
+],
+"voronoi_free/Grand_N600_S3_0.15_Ete": [
+false,
+396.131,
+5,
+0
+],
+"voronoi_free/Grand_N600_S3_0.15_Hiver": [
+false,
+358.318,
+8,
+0
+],
+"voronoi_free/Grand_N600_S3_0.20_Ete": [
+false,
+420.6655,
+6,
+0
+],
+"voronoi_free/Grand_N600_S3_0.20_Hiver": [
+false,
+428.2005,
+8,
+0
+],
+"voronoi_free/Grand_N600_S3_0.25_Ete": [
+false,
+458.9899,
+7,
+0
+],
+"voronoi_free/Grand_N600_S3_0.25_Hiver": [
+false,
+463.7028,
+10,
+0
+],
+"voronoi_free/Grand_N600_S6_0.15_Ete": [
+false,
+566.0083,
+7,
+0
+],
+"voronoi_free/Grand_N600_S6_0.15_Hiver": [
+false,
+569.9506,
+10,
+0
+],
+"voronoi_free/Grand_N600_S6_0.20_Ete": [
+false,
+620.2629,
+8,
+0
+],
+"voronoi_free/Grand_N600_S6_0.20_Hiver": [
+false,
+641.2837,
+14,
+0
+],
+"voronoi_free/Grand_N600_S6_0.25_Ete": [
+false,
+702.0448,
+10,
+0
+],
+"voronoi_free/Grand_N600_S6_0.25_Hiver": [
+false,
+709.0673,
+11,
+0
+],
+"voronoi_free/Grand_N600_S9_0.15_Ete": [
+false,
+722.7393,
+4,
+0
+],
+"voronoi_free/Grand_N600_S9_0.15_Hiver": [
+false,
+692.6512,
+7,
+0
+],
+"voronoi_free/Grand_N600_S9_0.20_Ete": [
+false,
+793.6634,
+5,
+0
+],
+"voronoi_free/Grand_N600_S9_0.20_Hiver": [
+false,
+764.6367,
+11,
+0
+],
+"voronoi_free/Grand_N600_S9_0.25_Ete": [
+false,
+846.0445,
+9,
+0
+],
+"voronoi_free/Grand_N600_S9_0.25_Hiver": [
+false,
+908.7942,
+14,
+0
+],
+"voronoi_free/Grand_N700_S3_0.15_Ete": [
+false,
+411.0851,
+7,
+0
+],
+"voronoi_free/Grand_N700_S3_0.15_Hiver": [
+false,
+412.9692,
+7,
+0
+],
+"voronoi_free/Grand_N700_S3_0.20_Ete": [
+false,
+463.6091,
+6,
+0
+],
+"voronoi_free/Grand_N700_S3_0.20_Hiver": [
+false,
+487.9304,
+7,
+0
+],
+"voronoi_free/Grand_N700_S3_0.25_Ete": [
+false,
+521.2135,
+4,
+0
+],
+"voronoi_free/Grand_N700_S6_0.15_Ete": [
+false,
+588.8178,
+6,
+0
+],
+"voronoi_free/Grand_N700_S6_0.15_Hiver": [
+false,
+587.9164,
+10,
+0
+],
+"voronoi_free/Grand_N700_S6_0.20_Ete": [
+false,
+697.6838,
+10,
+0
+],
+"voronoi_free/Grand_N700_S6_0.20_Hiver": [
+false,
+687.599,
+11,
+0
+],
+"voronoi_free/Grand_N700_S6_0.25_Ete": [
+false,
+784.231,
+10,
+0
+],
+"voronoi_free/Grand_N700_S6_0.25_Hiver": [
+false,
+779.4405,
+12,
+0
+],
+"voronoi_free/Grand_N700_S9_0.15_Ete": [
+false,
+774.8608,
+8,
+0
+],
+"voronoi_free/Grand_N700_S9_0.15_Hiver": [
+false,
+720.7948,
+12,
+0
+],
+"voronoi_free/Grand_N700_S9_0.20_Ete": [
+false,
+841.0876,
+9,
+0
+],
+"voronoi_free/Grand_N700_S9_0.20_Hiver": [
+false,
+897.0003,
+12,
+0
+],
+"voronoi_free/Grand_N700_S9_0.25_Ete": [
+false,
+935.7364,
+9,
+0
+],
+"voronoi_free/Grand_N700_S9_0.25_Hiver": [
+false,
+951.9407,
+20,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.15_Ete": [
+false,
+177.7681,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.15_Hiver": [
+false,
+151.4936,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.20_Ete": [
+false,
+177.5703,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.20_Hiver": [
+false,
+178.1265,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.25_Ete": [
+false,
+192.2708,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S2_0.25_Hiver": [
+false,
+193.1321,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.15_Ete": [
+false,
+218.6367,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.15_Hiver": [
+false,
+187.7265,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.20_Ete": [
+false,
+211.8908,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.20_Hiver": [
+false,
+268.6101,
+2,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.25_Ete": [
+false,
+277.1758,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S4_0.25_Hiver": [
+false,
+292.1697,
+6,
+0
+],
+"voronoi_free/Moyen_N150_S6_0.15_Ete": [
+true,
+196.2274,
+0,
+0
+],
+"voronoi_free/Moyen_N150_S6_0.15_Hiver": [
+false,
+233.0504,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S6_0.20_Ete": [
+false,
+285.0509,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S6_0.20_Hiver": [
+false,
+290.1899,
+1,
+0
+],
+"voronoi_free/Moyen_N150_S6_0.25_Ete": [
+false,
+326.0122,
+2,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.15_Ete": [
+false,
+199.8199,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.15_Hiver": [
+false,
+173.0403,
+4,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.20_Ete": [
+false,
+195.8984,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.20_Hiver": [
+false,
+211.9795,
+4,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.25_Ete": [
+false,
+207.5836,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S2_0.25_Hiver": [
+false,
+226.5938,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S4_0.20_Ete": [
+false,
+322.1544,
+4,
+0
+],
+"voronoi_free/Moyen_N200_S4_0.20_Hiver": [
+false,
+324.9986,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S4_0.25_Ete": [
+false,
+337.615,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.15_Ete": [
+true,
+296.9222,
+0,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.15_Hiver": [
+false,
+276.0133,
+1,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.20_Ete": [
+false,
+326.7959,
+2,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.20_Hiver": [
+false,
+352.6563,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.25_Ete": [
+false,
+396.4656,
+3,
+0
+],
+"voronoi_free/Moyen_N200_S6_0.25_Hiver": [
+false,
+373.6831,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.15_Ete": [
+false,
+205.1852,
+2,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.15_Hiver": [
+false,
+222.0757,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.20_Ete": [
+false,
+218.359,
+3,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.20_Hiver": [
+false,
+235.1297,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.25_Ete": [
+false,
+253.9948,
+3,
+0
+],
+"voronoi_free/Moyen_N250_S2_0.25_Hiver": [
+false,
+267.385,
+5,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.15_Ete": [
+false,
+299.8668,
+3,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.15_Hiver": [
+false,
+302.2813,
+2,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.20_Ete": [
+false,
+314.9673,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.20_Hiver": [
+false,
+323.4,
+7,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.25_Ete": [
+false,
+378.2027,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S4_0.25_Hiver": [
+false,
+347.0066,
+8,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.15_Ete": [
+false,
+374.5565,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.15_Hiver": [
+false,
+323.4567,
+4,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.20_Ete": [
+false,
+385.1166,
+2,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.20_Hiver": [
+false,
+356.5732,
+7,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.25_Ete": [
+false,
+473.2288,
+3,
+0
+],
+"voronoi_free/Moyen_N250_S6_0.25_Hiver": [
+false,
+449.8226,
+7,
+0
+],
+"voronoi_free/Petit_N60_S1_0.15_Ete": [
+false,
+68.6822,
+2,
+0
+],
+"voronoi_free/Petit_N60_S1_0.15_Hiver": [
+false,
+60.1368,
+2,
+0
+],
+"voronoi_free/Petit_N60_S1_0.20_Ete": [
+true,
+70.417,
+0,
+0
+],
+"voronoi_free/Petit_N60_S1_0.20_Hiver": [
+false,
+60.7592,
+2,
+0
+],
+"voronoi_free/Petit_N60_S1_0.25_Ete": [
+false,
+88.1085,
+1,
+0
+],
+"voronoi_free/Petit_N60_S1_0.25_Hiver": [
+false,
+84.6121,
+2,
+0
+],
+"voronoi_free/Petit_N60_S2_0.15_Ete": [
+true,
+93.9457,
+0,
+0
+],
+"voronoi_free/Petit_N60_S2_0.15_Hiver": [
+true,
+105.314,
+0,
+0
+],
+"voronoi_free/Petit_N60_S2_0.20_Ete": [
+true,
+104.0699,
+0,
+0
+],
+"voronoi_free/Petit_N60_S2_0.20_Hiver": [
+false,
+103.5612,
+1,
+0
+],
+"voronoi_free/Petit_N60_S2_0.25_Ete": [
+false,
+111.8592,
+1,
+0
+],
+"voronoi_free/Petit_N60_S2_0.25_Hiver": [
+false,
+141.5322,
+3,
+0
+],
+"voronoi_free/Petit_N60_S3_0.15_Ete": [
+true,
+76.0299,
+0,
+0
+],
+"voronoi_free/Petit_N60_S3_0.15_Hiver": [
+true,
+141.3114,
+0,
+0
+],
+"voronoi_free/Petit_N60_S3_0.20_Ete": [
+true,
+142.1516,
+0,
+0
+],
+"voronoi_free/Petit_N60_S3_0.20_Hiver": [
+false,
+130.8839,
+2,
+0
+],
+"voronoi_free/Petit_N60_S3_0.25_Ete": [
+true,
+141.6865,
+0,
+0
+],
+"voronoi_free/Petit_N60_S3_0.25_Hiver": [
+false,
+170.0053,
+2,
+0
+],
+"voronoi_free/Petit_N75_S1_0.15_Ete": [
+false,
+75.6882,
+1,
+0
+],
+"voronoi_free/Petit_N75_S1_0.15_Hiver": [
+false,
+63.5221,
+1,
+0
+],
+"voronoi_free/Petit_N75_S1_0.20_Ete": [
+false,
+79.0199,
+1,
+0
+],
+"voronoi_free/Petit_N75_S1_0.20_Hiver": [
+false,
+75.4708,
+2,
+0
+],
+"voronoi_free/Petit_N75_S1_0.25_Ete": [
+false,
+103.764,
+2,
+0
+],
+"voronoi_free/Petit_N75_S1_0.25_Hiver": [
+false,
+80.7862,
+2,
+0
+],
+"voronoi_free/Petit_N75_S2_0.15_Ete": [
+false,
+123.4002,
+1,
+0
+],
+"voronoi_free/Petit_N75_S2_0.15_Hiver": [
+false,
+90.3139,
+2,
+0
+],
+"voronoi_free/Petit_N75_S2_0.20_Ete": [
+true,
+109.2537,
+0,
+0
+],
+"voronoi_free/Petit_N75_S2_0.20_Hiver": [
+true,
+135.9686,
+0,
+0
+],
+"voronoi_free/Petit_N75_S2_0.25_Ete": [
+false,
+114.1356,
+1,
+0
+],
+"voronoi_free/Petit_N75_S2_0.25_Hiver": [
+false,
+131.7305,
+2,
+0
+],
+"voronoi_free/Petit_N75_S3_0.15_Ete": [
+true,
+126.446,
+0,
+0
+],
+"voronoi_free/Petit_N75_S3_0.15_Hiver": [
+true,
+124.1808,
+0,
+0
+],
+"voronoi_free/Petit_N75_S3_0.20_Ete": [
+false,
+184.4339,
+1,
+0
+],
+"voronoi_free/Petit_N75_S3_0.20_Hiver": [
+true,
+161.3529,
+0,
+0
+],
+"voronoi_free/Petit_N75_S3_0.25_Ete": [
+true,
+146.187,
+0,
+0
+],
+"voronoi_free/Petit_N75_S3_0.25_Hiver": [
+false,
+191.4384,
+1,
+0
+],
+"voronoi_free/Petit_N90_S1_0.15_Ete": [
+true,
+78.0675,
+0,
+0
+],
+"voronoi_free/Petit_N90_S1_0.15_Hiver": [
+false,
+71.3978,
+1,
+0
+],
+"voronoi_free/Petit_N90_S1_0.20_Ete": [
+false,
+80.439,
+1,
+0
+],
+"voronoi_free/Petit_N90_S1_0.20_Hiver": [
+false,
+73.0088,
+2,
+0
+],
+"voronoi_free/Petit_N90_S1_0.25_Ete": [
+false,
+108.5068,
+1,
+0
+],
+"voronoi_free/Petit_N90_S1_0.25_Hiver": [
+false,
+92.8489,
+2,
+0
+],
+"voronoi_free/Petit_N90_S2_0.15_Ete": [
+false,
+138.2371,
+2,
+0
+],
+"voronoi_free/Petit_N90_S2_0.15_Hiver": [
+true,
+107.3619,
+0,
+0
+],
+"voronoi_free/Petit_N90_S2_0.20_Ete": [
+false,
+96.1288,
+1,
+0
+],
+"voronoi_free/Petit_N90_S2_0.20_Hiver": [
+false,
+146.2064,
+4,
+0
+],
+"voronoi_free/Petit_N90_S2_0.25_Ete": [
+false,
+143.9621,
+1,
+0
+],
+"voronoi_free/Petit_N90_S2_0.25_Hiver": [
+false,
+150.4997,
+3,
+0
+],
+"voronoi_free/Petit_N90_S3_0.15_Ete": [
+false,
+144.4692,
+2,
+0
+],
+"voronoi_free/Petit_N90_S3_0.15_Hiver": [
+true,
+122.9721,
+0,
+0
+],
+"voronoi_free/Petit_N90_S3_0.20_Ete": [
+false,
+162.3232,
+1,
+0
+],
+"voronoi_free/Petit_N90_S3_0.20_Hiver": [
+false,
+164.3526,
+2,
+0
+],
+"voronoi_free/Petit_N90_S3_0.25_Ete": [
+false,
+167.277,
+1,
+0
+],
+"voronoi_free/Petit_N90_S3_0.25_Hiver": [
+false,
+198.5915,
+3,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1483.9431,
+20,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1469.9019,
+27,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1610.3248,
+23,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1681.5244,
+38,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+1856.374,
+22,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+1832.2864,
+34,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+1626.0522,
+29,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2082.9046,
+30,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+1776.0083,
+20,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+1843.6083,
+29,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+1984.8563,
+33,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+2367.5639,
+32,
+0
+],
+"voronoi_free/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2309.5799,
+54,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+1825.5393,
+18,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+1741.2808,
+33,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+1970.8822,
+29,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+2016.0256,
+43,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+2253.9003,
+32,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2216.917,
+25,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2183.7894,
+40,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+2579.6429,
+39,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2589.3303,
+48,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+2837.0447,
+37,
+0
+],
+"voronoi_free/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+2844.6096,
+54,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+2088.4456,
+35,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+2034.5829,
+38,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+2342.1592,
+29,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+2580.2625,
+32,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2258.132,
+26,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2271.5161,
+45,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2647.9388,
+37,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+2989.037,
+36,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+2586.7015,
+31,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+2556.1588,
+50,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+2963.4876,
+33,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+2923.6555,
+48,
+0
+],
+"voronoi_free/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+3249.2716,
+42,
+0
+],
+"voronoi_stopped/Grand_N500_S3_0.15_Ete": [
+false,
+336.237,
+0,
+22
+],
+"voronoi_stopped/Grand_N500_S3_0.15_Hiver": [
+false,
+438.5307,
+0,
+19
+],
+"voronoi_stopped/Grand_N500_S3_0.20_Ete": [
+false,
+367.2212,
+0,
+40
+],
+"voronoi_stopped/Grand_N500_S3_0.20_Hiver": [
+false,
+375.7543,
+0,
+32
+],
+"voronoi_stopped/Grand_N500_S3_0.25_Ete": [
+false,
+395.4437,
+0,
+40
+],
+"voronoi_stopped/Grand_N500_S3_0.25_Hiver": [
+false,
+437.74,
+0,
+40
+],
+"voronoi_stopped/Grand_N500_S6_0.15_Ete": [
+false,
+583.2245,
+0,
+2
+],
+"voronoi_stopped/Grand_N500_S6_0.15_Hiver": [
+false,
+641.8617,
+0,
+1
+],
+"voronoi_stopped/Grand_N500_S6_0.20_Ete": [
+false,
+723.9888,
+0,
+1
+],
+"voronoi_stopped/Grand_N500_S6_0.20_Hiver": [
+false,
+659.1351,
+0,
+7
+],
+"voronoi_stopped/Grand_N500_S6_0.25_Ete": [
+false,
+779.1267,
+0,
+8
+],
+"voronoi_stopped/Grand_N500_S6_0.25_Hiver": [
+false,
+779.1592,
+0,
+12
+],
+"voronoi_stopped/Grand_N500_S9_0.15_Hiver": [
+false,
+657.8212,
+0,
+9
+],
+"voronoi_stopped/Grand_N500_S9_0.20_Hiver": [
+false,
+792.9672,
+0,
+9
+],
+"voronoi_stopped/Grand_N600_S3_0.15_Ete": [
+false,
+374.0637,
+0,
+20
+],
+"voronoi_stopped/Grand_N600_S3_0.15_Hiver": [
+false,
+375.2977,
+0,
+18
+],
+"voronoi_stopped/Grand_N600_S3_0.20_Ete": [
+false,
+394.3977,
+0,
+44
+],
+"voronoi_stopped/Grand_N600_S3_0.20_Hiver": [
+false,
+402.5867,
+0,
+49
+],
+"voronoi_stopped/Grand_N600_S3_0.25_Ete": [
+false,
+481.0645,
+0,
+44
+],
+"voronoi_stopped/Grand_N600_S3_0.25_Hiver": [
+false,
+449.27,
+0,
+58
+],
+"voronoi_stopped/Grand_N600_S6_0.15_Ete": [
+false,
+654.9953,
+0,
+13
+],
+"voronoi_stopped/Grand_N600_S6_0.15_Hiver": [
+false,
+745.1866,
+0,
+3
+],
+"voronoi_stopped/Grand_N600_S6_0.20_Ete": [
+false,
+799.5845,
+0,
+7
+],
+"voronoi_stopped/Grand_N600_S6_0.20_Hiver": [
+false,
+722.6006,
+0,
+12
+],
+"voronoi_stopped/Grand_N600_S6_0.25_Ete": [
+false,
+967.7319,
+0,
+11
+],
+"voronoi_stopped/Grand_N600_S6_0.25_Hiver": [
+false,
+872.6807,
+0,
+16
+],
+"voronoi_stopped/Grand_N600_S9_0.15_Ete": [
+false,
+857.0192,
+0,
+2
+],
+"voronoi_stopped/Grand_N600_S9_0.15_Hiver": [
+false,
+832.3781,
+0,
+3
+],
+"voronoi_stopped/Grand_N600_S9_0.20_Ete": [
+false,
+954.2907,
+0,
+1
+],
+"voronoi_stopped/Grand_N600_S9_0.20_Hiver": [
+false,
+929.9077,
+0,
+3
+],
+"voronoi_stopped/Grand_N600_S9_0.25_Ete": [
+false,
+1024.7149,
+0,
+3
+],
+"voronoi_stopped/Grand_N600_S9_0.25_Hiver": [
+false,
+1136.3651,
+0,
+8
+],
+"voronoi_stopped/Grand_N700_S3_0.15_Ete": [
+false,
+468.2519,
+0,
+15
+],
+"voronoi_stopped/Grand_N700_S3_0.15_Hiver": [
+false,
+298.3805,
+0,
+51
+],
+"voronoi_stopped/Grand_N700_S3_0.20_Ete": [
+false,
+417.1708,
+0,
+50
+],
+"voronoi_stopped/Grand_N700_S3_0.20_Hiver": [
+false,
+423.2734,
+0,
+50
+],
+"voronoi_stopped/Grand_N700_S3_0.25_Ete": [
+false,
+478.7237,
+0,
+79
+],
+"voronoi_stopped/Grand_N700_S6_0.15_Ete": [
+false,
+616.5804,
+0,
+17
+],
+"voronoi_stopped/Grand_N700_S6_0.15_Hiver": [
+false,
+666.3853,
+0,
+17
+],
+"voronoi_stopped/Grand_N700_S6_0.20_Ete": [
+false,
+701.3698,
+0,
+34
+],
+"voronoi_stopped/Grand_N700_S6_0.20_Hiver": [
+false,
+728.7565,
+0,
+19
+],
+"voronoi_stopped/Grand_N700_S6_0.25_Ete": [
+false,
+962.0975,
+0,
+20
+],
+"voronoi_stopped/Grand_N700_S6_0.25_Hiver": [
+false,
+901.2048,
+0,
+30
+],
+"voronoi_stopped/Grand_N700_S9_0.15_Ete": [
+false,
+974.4951,
+0,
+9
+],
+"voronoi_stopped/Grand_N700_S9_0.15_Hiver": [
+false,
+1026.1582,
+0,
+3
+],
+"voronoi_stopped/Grand_N700_S9_0.20_Ete": [
+false,
+1011.6944,
+0,
+5
+],
+"voronoi_stopped/Grand_N700_S9_0.20_Hiver": [
+false,
+1043.2336,
+0,
+11
+],
+"voronoi_stopped/Grand_N700_S9_0.25_Ete": [
+false,
+1130.9853,
+0,
+26
+],
+"voronoi_stopped/Grand_N700_S9_0.25_Hiver": [
+false,
+1108.2742,
+0,
+23
+],
+"voronoi_stopped/Moyen_N150_S2_0.15_Ete": [
+false,
+187.3719,
+0,
+3
+],
+"voronoi_stopped/Moyen_N150_S2_0.15_Hiver": [
+true,
+239.9484,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S2_0.20_Ete": [
+false,
+179.6905,
+0,
+7
+],
+"voronoi_stopped/Moyen_N150_S2_0.20_Hiver": [
+false,
+176.7576,
+0,
+4
+],
+"voronoi_stopped/Moyen_N150_S2_0.25_Ete": [
+false,
+235.1819,
+0,
+1
+],
+"voronoi_stopped/Moyen_N150_S2_0.25_Hiver": [
+false,
+229.1782,
+0,
+4
+],
+"voronoi_stopped/Moyen_N150_S4_0.15_Ete": [
+true,
+264.4609,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S4_0.15_Hiver": [
+true,
+210.4865,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S4_0.20_Ete": [
+false,
+278.0222,
+0,
+1
+],
+"voronoi_stopped/Moyen_N150_S4_0.20_Hiver": [
+true,
+313.4744,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S4_0.25_Ete": [
+true,
+366.0044,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S4_0.25_Hiver": [
+true,
+366.849,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S6_0.15_Ete": [
+true,
+213.2167,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S6_0.15_Hiver": [
+false,
+288.7967,
+0,
+1
+],
+"voronoi_stopped/Moyen_N150_S6_0.20_Ete": [
+false,
+282.2967,
+0,
+3
+],
+"voronoi_stopped/Moyen_N150_S6_0.20_Hiver": [
+true,
+358.7067,
+0,
+0
+],
+"voronoi_stopped/Moyen_N150_S6_0.25_Ete": [
+false,
+412.994,
+0,
+1
+],
+"voronoi_stopped/Moyen_N200_S2_0.15_Ete": [
+false,
+263.013,
+0,
+2
+],
+"voronoi_stopped/Moyen_N200_S2_0.15_Hiver": [
+true,
+214.3288,
+0,
+0
+],
+"voronoi_stopped/Moyen_N200_S2_0.20_Ete": [
+false,
+215.0245,
+0,
+7
+],
+"voronoi_stopped/Moyen_N200_S2_0.20_Hiver": [
+false,
+292.4519,
+0,
+3
+],
+"voronoi_stopped/Moyen_N200_S2_0.25_Ete": [
+false,
+233.7964,
+0,
+10
+],
+"voronoi_stopped/Moyen_N200_S2_0.25_Hiver": [
+false,
+282.5867,
+0,
+1
+],
+"voronoi_stopped/Moyen_N200_S4_0.20_Ete": [
+false,
+347.8307,
+0,
+5
+],
+"voronoi_stopped/Moyen_N200_S4_0.20_Hiver": [
+false,
+396.1505,
+0,
+4
+],
+"voronoi_stopped/Moyen_N200_S4_0.25_Ete": [
+false,
+416.9451,
+0,
+7
+],
+"voronoi_stopped/Moyen_N200_S6_0.15_Ete": [
+true,
+329.5738,
+0,
+0
+],
+"voronoi_stopped/Moyen_N200_S6_0.15_Hiver": [
+true,
+322.0988,
+0,
+0
+],
+"voronoi_stopped/Moyen_N200_S6_0.20_Ete": [
+true,
+360.3641,
+0,
+0
+],
+"voronoi_stopped/Moyen_N200_S6_0.20_Hiver": [
+true,
+457.0704,
+0,
+0
+],
+"voronoi_stopped/Moyen_N200_S6_0.25_Ete": [
+false,
+448.8871,
+0,
+4
+],
+"voronoi_stopped/Moyen_N200_S6_0.25_Hiver": [
+false,
+412.0545,
+0,
+2
+],
+"voronoi_stopped/Moyen_N250_S2_0.15_Ete": [
+false,
+232.3769,
+0,
+5
+],
+"voronoi_stopped/Moyen_N250_S2_0.15_Hiver": [
+false,
+226.1571,
+0,
+6
+],
+"voronoi_stopped/Moyen_N250_S2_0.20_Ete": [
+false,
+236.7901,
+0,
+5
+],
+"voronoi_stopped/Moyen_N250_S2_0.20_Hiver": [
+false,
+282.4134,
+0,
+4
+],
+"voronoi_stopped/Moyen_N250_S2_0.25_Ete": [
+false,
+292.8812,
+0,
+16
+],
+"voronoi_stopped/Moyen_N250_S2_0.25_Hiver": [
+false,
+277.319,
+0,
+10
+],
+"voronoi_stopped/Moyen_N250_S4_0.15_Ete": [
+false,
+385.3183,
+0,
+1
+],
+"voronoi_stopped/Moyen_N250_S4_0.15_Hiver": [
+true,
+393.526,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S4_0.20_Ete": [
+false,
+395.3121,
+0,
+1
+],
+"voronoi_stopped/Moyen_N250_S4_0.20_Hiver": [
+true,
+417.7753,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S4_0.25_Ete": [
+true,
+558.9378,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S4_0.25_Hiver": [
+false,
+500.7639,
+0,
+3
+],
+"voronoi_stopped/Moyen_N250_S6_0.15_Ete": [
+true,
+449.3624,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S6_0.15_Hiver": [
+true,
+417.4463,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S6_0.20_Ete": [
+false,
+485.3464,
+0,
+6
+],
+"voronoi_stopped/Moyen_N250_S6_0.20_Hiver": [
+true,
+444.9169,
+0,
+0
+],
+"voronoi_stopped/Moyen_N250_S6_0.25_Ete": [
+false,
+599.4686,
+0,
+6
+],
+"voronoi_stopped/Moyen_N250_S6_0.25_Hiver": [
+false,
+554.565,
+0,
+2
+],
+"voronoi_stopped/Petit_N60_S1_0.15_Ete": [
+false,
+71.1321,
+0,
+1
+],
+"voronoi_stopped/Petit_N60_S1_0.15_Hiver": [
+false,
+63.7219,
+0,
+1
+],
+"voronoi_stopped/Petit_N60_S1_0.20_Ete": [
+true,
+97.8127,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S1_0.20_Hiver": [
+true,
+88.8808,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S1_0.25_Ete": [
+true,
+112.216,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S1_0.25_Hiver": [
+false,
+90.9099,
+0,
+1
+],
+"voronoi_stopped/Petit_N60_S2_0.15_Ete": [
+true,
+111.2434,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S2_0.15_Hiver": [
+true,
+134.8497,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S2_0.20_Ete": [
+true,
+123.4609,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S2_0.20_Hiver": [
+true,
+119.4344,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S2_0.25_Ete": [
+true,
+119.0056,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S2_0.25_Hiver": [
+false,
+142.2229,
+0,
+1
+],
+"voronoi_stopped/Petit_N60_S3_0.15_Ete": [
+true,
+77.384,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S3_0.15_Hiver": [
+true,
+159.8405,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S3_0.20_Ete": [
+true,
+155.4014,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S3_0.20_Hiver": [
+true,
+140.8063,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S3_0.25_Ete": [
+true,
+167.8628,
+0,
+0
+],
+"voronoi_stopped/Petit_N60_S3_0.25_Hiver": [
+true,
+189.7829,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S1_0.15_Ete": [
+false,
+106.6911,
+0,
+1
+],
+"voronoi_stopped/Petit_N75_S1_0.15_Hiver": [
+true,
+73.6042,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S1_0.20_Ete": [
+false,
+100.8221,
+0,
+1
+],
+"voronoi_stopped/Petit_N75_S1_0.20_Hiver": [
+false,
+78.0108,
+0,
+2
+],
+"voronoi_stopped/Petit_N75_S1_0.25_Ete": [
+true,
+152.1939,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S1_0.25_Hiver": [
+true,
+99.1904,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S2_0.15_Ete": [
+true,
+156.5923,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S2_0.15_Hiver": [
+true,
+116.3384,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S2_0.20_Ete": [
+false,
+131.5611,
+0,
+1
+],
+"voronoi_stopped/Petit_N75_S2_0.20_Hiver": [
+true,
+138.9566,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S2_0.25_Ete": [
+true,
+128.4446,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S2_0.25_Hiver": [
+true,
+163.1005,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.15_Ete": [
+true,
+171.6562,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.15_Hiver": [
+true,
+137.2899,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.20_Ete": [
+true,
+222.298,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.20_Hiver": [
+true,
+170.0673,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.25_Ete": [
+true,
+161.8516,
+0,
+0
+],
+"voronoi_stopped/Petit_N75_S3_0.25_Hiver": [
+true,
+237.7383,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S1_0.15_Ete": [
+true,
+85.3032,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S1_0.15_Hiver": [
+true,
+90.1083,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S1_0.20_Ete": [
+true,
+94.808,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S1_0.20_Hiver": [
+false,
+82.1038,
+0,
+2
+],
+"voronoi_stopped/Petit_N90_S1_0.25_Ete": [
+true,
+140.9216,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S1_0.25_Hiver": [
+false,
+81.9851,
+0,
+4
+],
+"voronoi_stopped/Petit_N90_S2_0.15_Ete": [
+true,
+162.9986,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S2_0.15_Hiver": [
+true,
+128.6898,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S2_0.20_Ete": [
+true,
+131.5731,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S2_0.20_Hiver": [
+true,
+173.0675,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S2_0.25_Ete": [
+false,
+173.7939,
+0,
+1
+],
+"voronoi_stopped/Petit_N90_S2_0.25_Hiver": [
+true,
+232.643,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S3_0.15_Ete": [
+true,
+171.8747,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S3_0.15_Hiver": [
+true,
+166.1098,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S3_0.20_Ete": [
+false,
+221.6998,
+0,
+2
+],
+"voronoi_stopped/Petit_N90_S3_0.20_Hiver": [
+true,
+193.9276,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S3_0.25_Ete": [
+true,
+202.1076,
+0,
+0
+],
+"voronoi_stopped/Petit_N90_S3_0.25_Hiver": [
+false,
+219.0784,
+0,
+1
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.15_Ete": [
+false,
+1560.6423,
+0,
+53
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.15_Hiver": [
+false,
+1546.9153,
+0,
+53
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.20_Ete": [
+false,
+1626.0577,
+0,
+75
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.20_Hiver": [
+false,
+1709.1532,
+0,
+97
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.25_Ete": [
+false,
+1926.5945,
+0,
+114
+],
+"voronoi_stopped/TrèsGrand_N2000_S12_0.25_Hiver": [
+false,
+1851.7275,
+0,
+129
+],
+"voronoi_stopped/TrèsGrand_N2000_S15_0.15_Hiver": [
+false,
+1902.91,
+0,
+39
+],
+"voronoi_stopped/TrèsGrand_N2000_S15_0.25_Ete": [
+false,
+2126.467,
+0,
+92
+],
+"voronoi_stopped/TrèsGrand_N2000_S18_0.15_Ete": [
+false,
+2080.7227,
+0,
+24
+],
+"voronoi_stopped/TrèsGrand_N2000_S18_0.15_Hiver": [
+false,
+2381.1125,
+0,
+14
+],
+"voronoi_stopped/TrèsGrand_N2000_S18_0.20_Hiver": [
+false,
+2377.279,
+0,
+54
+],
+"voronoi_stopped/TrèsGrand_N2000_S18_0.25_Ete": [
+false,
+2863.3716,
+0,
+45
+],
+"voronoi_stopped/TrèsGrand_N2000_S18_0.25_Hiver": [
+false,
+2690.877,
+0,
+60
+],
+"voronoi_stopped/TrèsGrand_N3000_S12_0.15_Ete": [
+false,
+2005.3013,
+0,
+76
+],
+"voronoi_stopped/TrèsGrand_N3000_S12_0.15_Hiver": [
+false,
+1868.9283,
+0,
+89
+],
+"voronoi_stopped/TrèsGrand_N3000_S12_0.20_Ete": [
+false,
+2021.5024,
+0,
+153
+],
+"voronoi_stopped/TrèsGrand_N3000_S12_0.20_Hiver": [
+false,
+1807.7708,
+0,
+208
+],
+"voronoi_stopped/TrèsGrand_N3000_S12_0.25_Ete": [
+false,
+1981.6945,
+0,
+260
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.15_Ete": [
+false,
+2471.06,
+0,
+63
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.15_Hiver": [
+false,
+2492.0406,
+0,
+72
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.20_Ete": [
+false,
+2852.56,
+0,
+102
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.20_Hiver": [
+false,
+2649.3051,
+0,
+124
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.25_Ete": [
+false,
+2856.9166,
+0,
+165
+],
+"voronoi_stopped/TrèsGrand_N3000_S18_0.25_Hiver": [
+false,
+2875.601,
+0,
+195
+],
+"voronoi_stopped/TrèsGrand_N4000_S12_0.15_Ete": [
+false,
+1752.7925,
+0,
+189
+],
+"voronoi_stopped/TrèsGrand_N4000_S12_0.15_Hiver": [
+false,
+1912.4942,
+0,
+183
+],
+"voronoi_stopped/TrèsGrand_N4000_S12_0.20_Ete": [
+false,
+1860.7759,
+0,
+298
+],
+"voronoi_stopped/TrèsGrand_N4000_S12_0.25_Ete": [
+false,
+1870.1246,
+0,
+432
+],
+"voronoi_stopped/TrèsGrand_N4000_S15_0.15_Ete": [
+false,
+2182.4213,
+0,
+176
+],
+"voronoi_stopped/TrèsGrand_N4000_S15_0.15_Hiver": [
+false,
+2408.5593,
+0,
+142
+],
+"voronoi_stopped/TrèsGrand_N4000_S15_0.20_Ete": [
+false,
+2327.3799,
+0,
+266
+],
+"voronoi_stopped/TrèsGrand_N4000_S15_0.25_Ete": [
+false,
+2860.4198,
+0,
+269
+],
+"voronoi_stopped/TrèsGrand_N4000_S18_0.15_Ete": [
+false,
+2770.5266,
+0,
+107
+],
+"voronoi_stopped/TrèsGrand_N4000_S18_0.15_Hiver": [
+false,
+2658.4629,
+0,
+139
+],
+"voronoi_stopped/TrèsGrand_N4000_S18_0.20_Ete": [
+false,
+3036.0391,
+0,
+197
+],
+"voronoi_stopped/TrèsGrand_N4000_S18_0.20_Hiver": [
+false,
+2597.9499,
+0,
+282
+],
+"voronoi_stopped/TrèsGrand_N4000_S18_0.25_Ete": [
+false,
+2886.0218,
+0,
+332
+]
+}

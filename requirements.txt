@@ -1,0 +1,11 @@
+# Versions used for the paper (Python 3.14, Windows 11 and Linux).
+# Gurobi needs a licence for large models (academic licences are free).
+gurobipy==13.0.3
+numpy==2.5.3
+pandas==2.3.3
+networkx==3.7
+scipy==1.18.1
+geopandas==1.2.0
+shapely==2.1.2
+pyproj==3.8.0
+matplotlib==3.11.2

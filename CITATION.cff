@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these instances, please cite the paper."
+title: "Network Expansion Planning by Steiner Forests with Feeder Budgets"
+type: software
+repository-code: "https://github.com/Blackbull11/Network_Expansion_Planning_EDF"
+authors:
+  - given-names: Andrea
+    family-names: Signoretti
+    affiliation: "École Polytechnique"
+  - given-names: J. Ilan
+    family-names: Nengsu
+    affiliation: "École Polytechnique"
+  - given-names: Jean-Côme
+    family-names: Rouvillois
+    affiliation: "École Polytechnique"
+  - given-names: Sandie
+    family-names: Balaguer
+    affiliation: "EDF R&D"
+  - given-names: Cécile
+    family-names: Rottner
+    affiliation: "EDF R&D"

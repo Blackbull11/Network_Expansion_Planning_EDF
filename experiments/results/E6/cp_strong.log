@@ -1,0 +1,22 @@
+=== cp_strong: 8 instances, cfg={'time_limit': 300.0, 'threads': 3, 'cuts': True, 'strong_cuts': True, 'lo': True, 'backloop': False}, workers=1, stop_after=None
+[11:58:55] start compact_plus Moyen_N150_S2_0.15_Ete
+[11:59:15] done  compact_plus Moyen_N150_S2_0.15_Ete: OPTIMAL J=164.307 LB=164.307 t=18.8s failures=0
+[11:59:15] start compact_plus Moyen_N150_S2_0.20_Ete
+[11:59:23] done  compact_plus Moyen_N150_S2_0.20_Ete: OPTIMAL J=193.818 LB=193.818 t=7.1s failures=0
+[11:59:35] start compact_plus Moyen_N150_S2_0.25_Ete
+[12:00:03] done  compact_plus Moyen_N150_S2_0.25_Ete: OPTIMAL J=191.144 LB=191.144 t=27.6s failures=0
+[12:00:04] start compact_plus Moyen_N200_S2_0.25_Hiver
+[12:01:20] done  compact_plus Moyen_N200_S2_0.25_Hiver: OPTIMAL J=236.646 LB=236.646 t=74.5s failures=0
+[12:01:53] start compact_plus Moyen_N250_S6_0.25_Hiver
+[12:05:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:05:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:06:55] done  compact_plus Moyen_N250_S6_0.25_Hiver: FEASIBLE J=461.669 LB=451.94 t=300.9s failures=1
+[12:07:34] start compact_plus Grand_N500_S3_0.15_Hiver
+[12:10:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:10:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:12:36] done  compact_plus Grand_N500_S3_0.15_Hiver: FEASIBLE J=426.001 LB=398.239 t=300.7s failures=2
+[12:14:15] start compact_plus Grand_N600_S6_0.20_Ete
+[12:19:17] done  compact_plus Grand_N600_S6_0.20_Ete: FEASIBLE J=612.015 LB=592.073 t=300.9s failures=3
+[12:23:47] start compact_plus TrèsGrand_N2000_S12_0.15_Ete
+[12:28:49] done  compact_plus TrèsGrand_N2000_S12_0.15_Ete: NO_SOLUTION J=None LB=1343.224 t=300.3s failures=4
+=== fin

@@ -1,0 +1,26 @@
+=== naive_sym_none: 12 instances, cfg={'time_limit': 300.0, 'threads': 3}, workers=1, stop_after=None
+[20:42:29] start naive Petit_N60_S1_0.15_Ete
+[20:47:31] done  naive Petit_N60_S1_0.15_Ete: FEASIBLE J=78.281 LB=73.419 t=301.2s failures=1
+[20:47:32] start naive Petit_N60_S1_0.25_Hiver
+[20:52:34] done  naive Petit_N60_S1_0.25_Hiver: FEASIBLE J=85.224 LB=77.502 t=301.3s failures=2
+[20:52:35] start naive Petit_N60_S2_0.15_Ete
+[20:54:49] done  naive Petit_N60_S2_0.15_Ete: OPTIMAL J=91.19 LB=91.19 t=132.8s failures=2
+[20:54:50] start naive Petit_N60_S2_0.20_Hiver
+[20:59:52] done  naive Petit_N60_S2_0.20_Hiver: FEASIBLE J=101.419 LB=98.54 t=301.2s failures=3
+[20:59:53] start naive Petit_N60_S2_0.25_Ete
+[21:04:46] done  naive Petit_N60_S2_0.25_Ete: OPTIMAL J=108.649 LB=108.649 t=291.7s failures=3
+[21:04:46] start naive Petit_N60_S3_0.15_Ete
+[21:06:14] done  naive Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=86.6s failures=3
+[21:06:15] start naive Petit_N60_S3_0.20_Hiver
+[21:11:17] done  naive Petit_N60_S3_0.20_Hiver: FEASIBLE J=128.268 LB=122.198 t=301.2s failures=4
+[21:11:18] start naive Petit_N60_S3_0.25_Ete
+[21:16:20] done  naive Petit_N60_S3_0.25_Ete: FEASIBLE J=136.876 LB=134.265 t=301.2s failures=5
+[21:16:21] start naive Petit_N75_S1_0.15_Hiver
+[21:21:23] done  naive Petit_N75_S1_0.15_Hiver: FEASIBLE J=72.52 LB=62.145 t=301.2s failures=6
+[21:21:24] start naive Petit_N75_S2_0.20_Ete
+[21:24:08] done  naive Petit_N75_S2_0.20_Ete: OPTIMAL J=106.216 LB=106.216 t=163.4s failures=6
+[21:24:09] start naive Petit_N75_S3_0.25_Hiver
+[21:29:12] done  naive Petit_N75_S3_0.25_Hiver: FEASIBLE J=186.226 LB=146.91 t=301.1s failures=7
+[21:29:12] start naive Petit_N90_S2_0.15_Ete
+[21:34:14] done  naive Petit_N90_S2_0.15_Ete: FEASIBLE J=132.945 LB=105.324 t=301.1s failures=8
+=== fin

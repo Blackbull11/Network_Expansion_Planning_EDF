@@ -1,0 +1,55 @@
+\section{Problem statement}\label{sec:problem}
+
+\subsection{Data and feasible networks}
+Let $G=(V,E)$ be an undirected graph of candidate lines, with length $L_e>0$ for $e\in E$. Its nodes are
+partitioned into sources $\Vs$ (substations), prosumers $\Vc$ and transshipment nodes $\Vt$. Each prosumer
+$v\in\Vc$ has a net demand $D_v\in\mathbb{R}$: positive for a consumer, negative for a producer, possibly zero.
+Each source $s$ has a set $C_s$ of available feeders, $n_s=|C_s|$, and a capacity $K_s$; $C=\bigcup_{s}C_s$
+and $s_\kappa$ denotes the source of feeder $\kappa$. Two global parameters bound every feeder: its net power
+$\Pmax$ and the total length of its lines $\Lmax$.
+
+A \emph{network} is a set of lines $F\subseteq E$. It is \emph{feasible} if
+\begin{enumerate}
+\item[(i)] $F$ is a forest in which every tree contains exactly one source, and every prosumer belongs to a
+tree (radiality, full service);
+\item[(ii)] each tree is split into feeders: a feeder $\kappa\in C_s$ is the subtree hanging from one neighbour
+$h_\kappa$ of $s$, its \emph{head}, together with the line $\{s,h_\kappa\}$; at most $n_s$ feeders leave $s$;
+\item[(iii)] every feeder satisfies $\bigl|\sum_{v\in\kappa\cap\Vc} D_v\bigr|\le\Pmax$ and
+$\sum_{e\in\kappa}L_e\le\Lmax$;
+\item[(iv)] every source satisfies $\bigl|\sum_{v\in T_s\cap\Vc}D_v\bigr|\le K_s$, $T_s$ being its tree.
+\end{enumerate}
+The objective is to minimise the total length $J(F)=\sum_{e\in F}L_e$.
+
+Condition (iii) bounds the absolute value of the net power, because a feeder whose producers exceed its
+consumers carries a reverse flow on the same lines, whose rating is symmetric. Condition (iv) is implied by
+(ii)--(iii) whenever $n_s\Pmax\le K_s$, which is the case on the benchmark ($8\times8\le70$\,MW). Zero-demand
+prosumers (producers in winter) are connection points of the planned network and must be served. The
+prosumer--source distance limit of the reference model is implied by the tree-length budget, since the path
+from $s_\kappa$ to any node of $\kappa$ lies in $\kappa$.
+
+\paragraph*{Power--distance budget}
+The reference model also bounds a power--distance product per feeder,
+$\sum_{v\in\kappa} D_v\,\delta_v^{\kappa}\le PD$, where $\delta_v^\kappa$ is the shortest-path distance from
+$s_\kappa$ to $v$, as a surrogate of voltage-drop constraints. The models of this paper do not impose it;
+\cref{sec:pd} measures how often the networks we compute would violate it.
+
+\subsection{Complexity}
+Without feeder budgets and with one source, the problem is the Steiner tree problem in graphs, hence NP-hard.
+The budgets make even feasibility hard.
+
+\begin{proposition}\label{prop:np}
+Deciding whether an instance admits a feasible network is strongly NP-complete, even with a single source, no
+length budget and nonnegative demands. Hence no polynomial-time algorithm approximates the problem within any
+factor unless $\mathrm{P}=\mathrm{NP}$.
+\end{proposition}
+\begin{proof}
+Membership in NP is clear: conditions (i)--(iv) are checked in linear time. We reduce 3-PARTITION, which is
+strongly NP-complete: given $3m$ integers $a_1,\dots,a_{3m}$ with $\sum_i a_i=mB$ and $B/4<a_i<B/2$, can they
+be split into $m$ triples of sum $B$? Build one source $s$ with $n_s=m$ and $K_s=mB$, $m$ transshipment nodes
+$h_1,\dots,h_m$ linked to $s$, and one prosumer $v_i$ of demand $a_i$ linked to every $h_j$; all lengths are
+$1$, $\Lmax=+\infty$ and $\Pmax=B$. A partition into triples gives a feasible network: feeder $j$ is the star
+from $h_j$ to its triple. Conversely, a feasible network has at most $m$ feeders, each of power at most $B$,
+which together carry $mB$; every feeder therefore carries exactly $B$ and, since $B/4<a_i<B/2$, exactly three
+prosumers. The instance has size polynomial in $m$ and in the unary encoding of the $a_i$. Finally, an
+approximation algorithm would in particular decide feasibility.
+\end{proof}

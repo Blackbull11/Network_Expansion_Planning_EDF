@@ -1,0 +1,382 @@
+=== voronoi_free: 190 instances, cfg={'time_limit': 900, 'threads': 3}, workers=2, stop_after=None
+[16:33:19] start voronoi_free Petit_N60_S1_0.15_Ete
+[16:33:19] start voronoi_free Petit_N60_S2_0.15_Ete
+[16:33:20] done  voronoi_free Petit_N60_S1_0.15_Ete: HEURISTIC J=68.682 LB=None t=0.5s failures=0
+[16:33:20] done  voronoi_free Petit_N60_S2_0.15_Ete: HEURISTIC J=93.946 LB=None t=0.5s failures=0
+[16:33:20] start voronoi_free Petit_N60_S3_0.15_Ete
+[16:33:20] start voronoi_free Petit_N60_S1_0.15_Hiver
+[16:33:22] done  voronoi_free Petit_N60_S3_0.15_Ete: HEURISTIC J=76.03 LB=None t=0.5s failures=0
+[16:33:22] done  voronoi_free Petit_N60_S1_0.15_Hiver: HEURISTIC J=60.137 LB=None t=0.5s failures=0
+[16:33:22] start voronoi_free Petit_N60_S2_0.15_Hiver
+[16:33:22] start voronoi_free Petit_N60_S3_0.15_Hiver
+[16:33:24] done  voronoi_free Petit_N60_S2_0.15_Hiver: HEURISTIC J=105.314 LB=None t=0.4s failures=0
+[16:33:24] done  voronoi_free Petit_N60_S3_0.15_Hiver: HEURISTIC J=141.311 LB=None t=0.4s failures=0
+[16:33:24] start voronoi_free Petit_N75_S1_0.15_Hiver
+[16:33:24] start voronoi_free Petit_N75_S2_0.15_Hiver
+[16:33:25] done  voronoi_free Petit_N75_S1_0.15_Hiver: HEURISTIC J=63.522 LB=None t=0.4s failures=0
+[16:33:25] done  voronoi_free Petit_N75_S2_0.15_Hiver: HEURISTIC J=90.314 LB=None t=0.4s failures=0
+[16:33:25] start voronoi_free Petit_N75_S3_0.15_Hiver
+[16:33:25] start voronoi_free Petit_N60_S1_0.20_Ete
+[16:33:27] done  voronoi_free Petit_N75_S3_0.15_Hiver: HEURISTIC J=124.181 LB=None t=0.4s failures=0
+[16:33:27] done  voronoi_free Petit_N60_S1_0.20_Ete: HEURISTIC J=70.417 LB=None t=0.4s failures=0
+[16:33:27] start voronoi_free Petit_N60_S1_0.20_Hiver
+[16:33:27] start voronoi_free Petit_N60_S2_0.20_Ete
+[16:33:28] done  voronoi_free Petit_N60_S1_0.20_Hiver: HEURISTIC J=60.759 LB=None t=0.6s failures=0
+[16:33:28] done  voronoi_free Petit_N60_S2_0.20_Ete: HEURISTIC J=104.07 LB=None t=0.5s failures=0
+[16:33:28] start voronoi_free Petit_N60_S2_0.20_Hiver
+[16:33:28] start voronoi_free Petit_N60_S3_0.20_Ete
+[16:33:30] done  voronoi_free Petit_N60_S2_0.20_Hiver: HEURISTIC J=103.561 LB=None t=0.5s failures=0
+[16:33:30] done  voronoi_free Petit_N60_S3_0.20_Ete: HEURISTIC J=142.152 LB=None t=0.4s failures=0
+[16:33:30] start voronoi_free Petit_N60_S3_0.20_Hiver
+[16:33:30] start voronoi_free Petit_N75_S1_0.15_Ete
+[16:33:31] done  voronoi_free Petit_N60_S3_0.20_Hiver: HEURISTIC J=130.884 LB=None t=0.4s failures=0
+[16:33:31] done  voronoi_free Petit_N75_S1_0.15_Ete: HEURISTIC J=75.688 LB=None t=0.4s failures=0
+[16:33:31] start voronoi_free Petit_N75_S2_0.15_Ete
+[16:33:31] start voronoi_free Petit_N75_S3_0.15_Ete
+[16:33:33] done  voronoi_free Petit_N75_S2_0.15_Ete: HEURISTIC J=123.4 LB=None t=0.6s failures=0
+[16:33:33] done  voronoi_free Petit_N75_S3_0.15_Ete: HEURISTIC J=126.446 LB=None t=0.6s failures=0
+[16:33:33] start voronoi_free Petit_N90_S1_0.15_Ete
+[16:33:33] start voronoi_free Petit_N90_S1_0.15_Hiver
+[16:33:34] done  voronoi_free Petit_N90_S1_0.15_Ete: HEURISTIC J=78.068 LB=None t=0.4s failures=0
+[16:33:34] done  voronoi_free Petit_N90_S1_0.15_Hiver: HEURISTIC J=71.398 LB=None t=0.4s failures=0
+[16:33:34] start voronoi_free Petit_N90_S2_0.15_Ete
+[16:33:34] start voronoi_free Petit_N90_S2_0.15_Hiver
+[16:33:36] done  voronoi_free Petit_N90_S2_0.15_Ete: HEURISTIC J=138.237 LB=None t=0.4s failures=0
+[16:33:36] done  voronoi_free Petit_N90_S2_0.15_Hiver: HEURISTIC J=107.362 LB=None t=0.4s failures=0
+[16:33:36] start voronoi_free Petit_N90_S3_0.15_Ete
+[16:33:36] start voronoi_free Petit_N90_S3_0.15_Hiver
+[16:33:38] done  voronoi_free Petit_N90_S3_0.15_Ete: HEURISTIC J=144.469 LB=None t=0.5s failures=0
+[16:33:38] done  voronoi_free Petit_N90_S3_0.15_Hiver: HEURISTIC J=122.972 LB=None t=0.5s failures=0
+[16:33:38] start voronoi_free Petit_N60_S1_0.25_Hiver
+[16:33:38] start voronoi_free Petit_N60_S2_0.25_Hiver
+[16:33:39] done  voronoi_free Petit_N60_S1_0.25_Hiver: HEURISTIC J=84.612 LB=None t=0.4s failures=0
+[16:33:39] done  voronoi_free Petit_N60_S2_0.25_Hiver: HEURISTIC J=141.532 LB=None t=0.4s failures=0
+[16:33:39] start voronoi_free Petit_N60_S3_0.25_Hiver
+[16:33:39] start voronoi_free Petit_N75_S1_0.20_Hiver
+[16:33:41] done  voronoi_free Petit_N60_S3_0.25_Hiver: HEURISTIC J=170.005 LB=None t=0.6s failures=0
+[16:33:41] done  voronoi_free Petit_N75_S1_0.20_Hiver: HEURISTIC J=75.471 LB=None t=0.5s failures=0
+[16:33:41] start voronoi_free Petit_N75_S2_0.20_Hiver
+[16:33:41] start voronoi_free Petit_N75_S3_0.20_Hiver
+[16:33:42] done  voronoi_free Petit_N75_S2_0.20_Hiver: HEURISTIC J=135.969 LB=None t=0.5s failures=0
+[16:33:42] done  voronoi_free Petit_N75_S3_0.20_Hiver: HEURISTIC J=161.353 LB=None t=0.5s failures=0
+[16:33:42] start voronoi_free Petit_N60_S1_0.25_Ete
+[16:33:42] start voronoi_free Petit_N60_S2_0.25_Ete
+[16:33:44] done  voronoi_free Petit_N60_S1_0.25_Ete: HEURISTIC J=88.109 LB=None t=0.4s failures=0
+[16:33:44] done  voronoi_free Petit_N60_S2_0.25_Ete: HEURISTIC J=111.859 LB=None t=0.4s failures=0
+[16:33:44] start voronoi_free Petit_N60_S3_0.25_Ete
+[16:33:44] start voronoi_free Petit_N75_S1_0.20_Ete
+[16:33:45] done  voronoi_free Petit_N60_S3_0.25_Ete: HEURISTIC J=141.686 LB=None t=0.6s failures=0
+[16:33:45] done  voronoi_free Petit_N75_S1_0.20_Ete: HEURISTIC J=79.02 LB=None t=0.5s failures=0
+[16:33:45] start voronoi_free Petit_N75_S2_0.20_Ete
+[16:33:45] start voronoi_free Petit_N75_S3_0.20_Ete
+[16:33:47] done  voronoi_free Petit_N75_S3_0.20_Ete: HEURISTIC J=184.434 LB=None t=0.5s failures=0
+[16:33:47] start voronoi_free Petit_N75_S1_0.25_Ete
+[16:33:48] done  voronoi_free Petit_N75_S2_0.20_Ete: HEURISTIC J=109.254 LB=None t=0.5s failures=0
+[16:33:48] start voronoi_free Petit_N75_S2_0.25_Ete
+[16:33:49] done  voronoi_free Petit_N75_S1_0.25_Ete: HEURISTIC J=103.764 LB=None t=0.4s failures=0
+[16:33:49] start voronoi_free Petit_N75_S3_0.25_Ete
+[16:33:49] done  voronoi_free Petit_N75_S2_0.25_Ete: HEURISTIC J=114.136 LB=None t=0.4s failures=0
+[16:33:49] start voronoi_free Petit_N90_S1_0.20_Ete
+[16:33:50] done  voronoi_free Petit_N75_S3_0.25_Ete: HEURISTIC J=146.187 LB=None t=0.5s failures=0
+[16:33:50] start voronoi_free Petit_N90_S1_0.20_Hiver
+[16:33:51] done  voronoi_free Petit_N90_S1_0.20_Ete: HEURISTIC J=80.439 LB=None t=0.4s failures=0
+[16:33:51] start voronoi_free Petit_N90_S2_0.20_Ete
+[16:33:52] done  voronoi_free Petit_N90_S1_0.20_Hiver: HEURISTIC J=73.009 LB=None t=0.5s failures=0
+[16:33:52] start voronoi_free Petit_N90_S2_0.20_Hiver
+[16:33:52] done  voronoi_free Petit_N90_S2_0.20_Ete: HEURISTIC J=96.129 LB=None t=0.5s failures=0
+[16:33:52] start voronoi_free Petit_N90_S3_0.20_Ete
+[16:33:54] done  voronoi_free Petit_N90_S2_0.20_Hiver: HEURISTIC J=146.206 LB=None t=0.5s failures=0
+[16:33:54] done  voronoi_free Petit_N90_S3_0.20_Ete: HEURISTIC J=162.323 LB=None t=0.5s failures=0
+[16:33:54] start voronoi_free Petit_N90_S3_0.20_Hiver
+[16:33:54] start voronoi_free Petit_N75_S1_0.25_Hiver
+[16:33:55] done  voronoi_free Petit_N90_S3_0.20_Hiver: HEURISTIC J=164.353 LB=None t=0.4s failures=0
+[16:33:55] done  voronoi_free Petit_N75_S1_0.25_Hiver: HEURISTIC J=80.786 LB=None t=0.4s failures=0
+[16:33:55] start voronoi_free Petit_N75_S2_0.25_Hiver
+[16:33:55] start voronoi_free Petit_N75_S3_0.25_Hiver
+[16:33:57] done  voronoi_free Petit_N75_S2_0.25_Hiver: HEURISTIC J=131.731 LB=None t=0.4s failures=0
+[16:33:57] done  voronoi_free Petit_N75_S3_0.25_Hiver: HEURISTIC J=191.438 LB=None t=0.4s failures=0
+[16:33:57] start voronoi_free Petit_N90_S1_0.25_Ete
+[16:33:57] start voronoi_free Petit_N90_S1_0.25_Hiver
+[16:33:58] done  voronoi_free Petit_N90_S1_0.25_Ete: HEURISTIC J=108.507 LB=None t=0.5s failures=0
+[16:33:58] done  voronoi_free Petit_N90_S1_0.25_Hiver: HEURISTIC J=92.849 LB=None t=0.5s failures=0
+[16:33:58] start voronoi_free Petit_N90_S2_0.25_Ete
+[16:33:58] start voronoi_free Petit_N90_S2_0.25_Hiver
+[16:34:00] done  voronoi_free Petit_N90_S2_0.25_Ete: HEURISTIC J=143.962 LB=None t=0.5s failures=0
+[16:34:00] done  voronoi_free Petit_N90_S2_0.25_Hiver: HEURISTIC J=150.5 LB=None t=0.5s failures=0
+[16:34:00] start voronoi_free Petit_N90_S3_0.25_Ete
+[16:34:00] start voronoi_free Petit_N90_S3_0.25_Hiver
+[16:34:01] done  voronoi_free Petit_N90_S3_0.25_Ete: HEURISTIC J=167.277 LB=None t=0.4s failures=0
+[16:34:01] done  voronoi_free Petit_N90_S3_0.25_Hiver: HEURISTIC J=198.591 LB=None t=0.4s failures=0
+[16:34:01] start voronoi_free Moyen_N150_S2_0.15_Ete
+[16:34:01] start voronoi_free Moyen_N150_S2_0.15_Hiver
+[16:34:03] done  voronoi_free Moyen_N150_S2_0.15_Ete: HEURISTIC J=177.768 LB=None t=0.5s failures=0
+[16:34:03] done  voronoi_free Moyen_N150_S2_0.15_Hiver: HEURISTIC J=151.494 LB=None t=0.5s failures=0
+[16:34:03] start voronoi_free Moyen_N150_S4_0.15_Ete
+[16:34:03] start voronoi_free Moyen_N150_S4_0.15_Hiver
+[16:34:04] done  voronoi_free Moyen_N150_S4_0.15_Ete: HEURISTIC J=218.637 LB=None t=0.5s failures=0
+[16:34:04] done  voronoi_free Moyen_N150_S4_0.15_Hiver: HEURISTIC J=187.726 LB=None t=0.5s failures=0
+[16:34:04] start voronoi_free Moyen_N150_S6_0.15_Ete
+[16:34:04] start voronoi_free Moyen_N150_S6_0.15_Hiver
+[16:34:06] done  voronoi_free Moyen_N150_S6_0.15_Ete: HEURISTIC J=196.227 LB=None t=0.5s failures=0
+[16:34:06] done  voronoi_free Moyen_N150_S6_0.15_Hiver: HEURISTIC J=233.05 LB=None t=0.5s failures=0
+[16:34:06] start voronoi_free Moyen_N150_S2_0.20_Ete
+[16:34:06] start voronoi_free Moyen_N150_S2_0.20_Hiver
+[16:34:08] done  voronoi_free Moyen_N150_S2_0.20_Ete: HEURISTIC J=177.57 LB=None t=0.5s failures=0
+[16:34:08] done  voronoi_free Moyen_N150_S2_0.20_Hiver: HEURISTIC J=178.126 LB=None t=0.5s failures=0
+[16:34:08] start voronoi_free Moyen_N150_S4_0.20_Ete
+[16:34:08] start voronoi_free Moyen_N150_S4_0.20_Hiver
+[16:34:09] done  voronoi_free Moyen_N150_S4_0.20_Ete: HEURISTIC J=211.891 LB=None t=0.5s failures=0
+[16:34:09] done  voronoi_free Moyen_N150_S4_0.20_Hiver: HEURISTIC J=268.61 LB=None t=0.5s failures=0
+[16:34:09] start voronoi_free Moyen_N150_S6_0.20_Ete
+[16:34:09] start voronoi_free Moyen_N150_S6_0.20_Hiver
+[16:34:11] done  voronoi_free Moyen_N150_S6_0.20_Ete: HEURISTIC J=285.051 LB=None t=0.5s failures=0
+[16:34:11] done  voronoi_free Moyen_N150_S6_0.20_Hiver: HEURISTIC J=290.19 LB=None t=0.5s failures=0
+[16:34:11] start voronoi_free Moyen_N200_S2_0.15_Ete
+[16:34:11] start voronoi_free Moyen_N200_S2_0.15_Hiver
+[16:34:12] done  voronoi_free Moyen_N200_S2_0.15_Ete: HEURISTIC J=199.82 LB=None t=0.4s failures=0
+[16:34:12] done  voronoi_free Moyen_N200_S2_0.15_Hiver: HEURISTIC J=173.04 LB=None t=0.5s failures=0
+[16:34:12] start voronoi_free Moyen_N200_S6_0.15_Ete
+[16:34:12] start voronoi_free Moyen_N200_S6_0.15_Hiver
+[16:34:14] done  voronoi_free Moyen_N200_S6_0.15_Ete: HEURISTIC J=296.922 LB=None t=0.5s failures=0
+[16:34:14] done  voronoi_free Moyen_N200_S6_0.15_Hiver: HEURISTIC J=276.013 LB=None t=0.5s failures=0
+[16:34:14] start voronoi_free Moyen_N150_S2_0.25_Ete
+[16:34:14] start voronoi_free Moyen_N150_S2_0.25_Hiver
+[16:34:15] done  voronoi_free Moyen_N150_S2_0.25_Ete: HEURISTIC J=192.271 LB=None t=0.5s failures=0
+[16:34:15] done  voronoi_free Moyen_N150_S2_0.25_Hiver: HEURISTIC J=193.132 LB=None t=0.5s failures=0
+[16:34:15] start voronoi_free Moyen_N150_S4_0.25_Ete
+[16:34:15] start voronoi_free Moyen_N150_S4_0.25_Hiver
+[16:34:17] done  voronoi_free Moyen_N150_S4_0.25_Ete: HEURISTIC J=277.176 LB=None t=0.5s failures=0
+[16:34:17] done  voronoi_free Moyen_N150_S4_0.25_Hiver: HEURISTIC J=292.17 LB=None t=0.6s failures=0
+[16:34:17] start voronoi_free Moyen_N150_S6_0.25_Ete
+[16:34:17] start voronoi_free Moyen_N250_S2_0.15_Ete
+[16:34:19] done  voronoi_free Moyen_N150_S6_0.25_Ete: HEURISTIC J=326.012 LB=None t=0.4s failures=0
+[16:34:19] start voronoi_free Moyen_N250_S2_0.15_Hiver
+[16:34:19] done  voronoi_free Moyen_N250_S2_0.15_Ete: HEURISTIC J=205.185 LB=None t=0.5s failures=0
+[16:34:19] start voronoi_free Moyen_N250_S4_0.15_Ete
+[16:34:20] done  voronoi_free Moyen_N250_S2_0.15_Hiver: HEURISTIC J=222.076 LB=None t=0.4s failures=0
+[16:34:20] start voronoi_free Moyen_N250_S4_0.15_Hiver
+[16:34:21] done  voronoi_free Moyen_N250_S4_0.15_Ete: HEURISTIC J=299.867 LB=None t=0.6s failures=0
+[16:34:21] start voronoi_free Moyen_N250_S6_0.15_Ete
+[16:34:22] done  voronoi_free Moyen_N250_S4_0.15_Hiver: HEURISTIC J=302.281 LB=None t=0.5s failures=0
+[16:34:22] start voronoi_free Moyen_N250_S6_0.15_Hiver
+[16:34:22] done  voronoi_free Moyen_N250_S6_0.15_Ete: HEURISTIC J=374.557 LB=None t=0.5s failures=0
+[16:34:22] start voronoi_free Moyen_N200_S2_0.20_Ete
+[16:34:23] done  voronoi_free Moyen_N250_S6_0.15_Hiver: HEURISTIC J=323.457 LB=None t=0.4s failures=0
+[16:34:24] start voronoi_free Moyen_N200_S2_0.20_Hiver
+[16:34:24] done  voronoi_free Moyen_N200_S2_0.20_Ete: HEURISTIC J=195.898 LB=None t=0.5s failures=0
+[16:34:24] start voronoi_free Moyen_N200_S4_0.20_Ete
+[16:34:25] done  voronoi_free Moyen_N200_S2_0.20_Hiver: HEURISTIC J=211.98 LB=None t=0.5s failures=0
+[16:34:25] start voronoi_free Moyen_N200_S4_0.20_Hiver
+[16:34:26] done  voronoi_free Moyen_N200_S4_0.20_Ete: HEURISTIC J=322.154 LB=None t=0.5s failures=0
+[16:34:26] start voronoi_free Moyen_N200_S6_0.20_Ete
+[16:34:27] done  voronoi_free Moyen_N200_S4_0.20_Hiver: HEURISTIC J=324.999 LB=None t=0.5s failures=0
+[16:34:27] start voronoi_free Moyen_N200_S6_0.20_Hiver
+[16:34:27] done  voronoi_free Moyen_N200_S6_0.20_Ete: HEURISTIC J=326.796 LB=None t=0.5s failures=0
+[16:34:27] start voronoi_free Moyen_N200_S2_0.25_Ete
+[16:34:28] done  voronoi_free Moyen_N200_S6_0.20_Hiver: HEURISTIC J=352.656 LB=None t=0.5s failures=0
+[16:34:28] start voronoi_free Moyen_N200_S2_0.25_Hiver
+[16:34:29] done  voronoi_free Moyen_N200_S2_0.25_Ete: HEURISTIC J=207.584 LB=None t=0.4s failures=0
+[16:34:29] start voronoi_free Moyen_N200_S4_0.25_Ete
+[16:34:30] done  voronoi_free Moyen_N200_S2_0.25_Hiver: HEURISTIC J=226.594 LB=None t=0.6s failures=0
+[16:34:30] done  voronoi_free Moyen_N200_S4_0.25_Ete: HEURISTIC J=337.615 LB=None t=0.5s failures=0
+[16:34:30] start voronoi_free Moyen_N200_S6_0.25_Ete
+[16:34:30] start voronoi_free Moyen_N200_S6_0.25_Hiver
+[16:34:32] done  voronoi_free Moyen_N200_S6_0.25_Ete: HEURISTIC J=396.466 LB=None t=0.8s failures=0
+[16:34:32] done  voronoi_free Moyen_N200_S6_0.25_Hiver: HEURISTIC J=373.683 LB=None t=0.7s failures=0
+[16:34:32] start voronoi_free Moyen_N250_S2_0.20_Ete
+[16:34:32] start voronoi_free Moyen_N250_S2_0.20_Hiver
+[16:34:37] done  voronoi_free Moyen_N250_S2_0.20_Ete: HEURISTIC J=218.359 LB=None t=1.5s failures=0
+[16:34:37] done  voronoi_free Moyen_N250_S2_0.20_Hiver: HEURISTIC J=235.13 LB=None t=1.4s failures=0
+[16:34:37] start voronoi_free Moyen_N250_S4_0.20_Ete
+[16:34:37] start voronoi_free Moyen_N250_S4_0.20_Hiver
+[16:34:38] done  voronoi_free Moyen_N250_S4_0.20_Ete: HEURISTIC J=314.967 LB=None t=0.5s failures=0
+[16:34:38] done  voronoi_free Moyen_N250_S4_0.20_Hiver: HEURISTIC J=323.4 LB=None t=0.5s failures=0
+[16:34:38] start voronoi_free Moyen_N250_S6_0.20_Ete
+[16:34:38] start voronoi_free Moyen_N250_S6_0.20_Hiver
+[16:34:40] done  voronoi_free Moyen_N250_S6_0.20_Ete: HEURISTIC J=385.117 LB=None t=0.5s failures=0
+[16:34:40] done  voronoi_free Moyen_N250_S6_0.20_Hiver: HEURISTIC J=356.573 LB=None t=0.4s failures=0
+[16:34:40] start voronoi_free Moyen_N250_S2_0.25_Ete
+[16:34:40] start voronoi_free Moyen_N250_S2_0.25_Hiver
+[16:34:42] done  voronoi_free Moyen_N250_S2_0.25_Hiver: HEURISTIC J=267.385 LB=None t=0.6s failures=0
+[16:34:42] start voronoi_free Moyen_N250_S4_0.25_Ete
+[16:34:42] done  voronoi_free Moyen_N250_S2_0.25_Ete: HEURISTIC J=253.995 LB=None t=0.6s failures=0
+[16:34:42] start voronoi_free Moyen_N250_S4_0.25_Hiver
+[16:34:43] done  voronoi_free Moyen_N250_S4_0.25_Ete: HEURISTIC J=378.203 LB=None t=0.5s failures=0
+[16:34:43] start voronoi_free Moyen_N250_S6_0.25_Ete
+[16:34:44] done  voronoi_free Moyen_N250_S4_0.25_Hiver: HEURISTIC J=347.007 LB=None t=0.5s failures=0
+[16:34:44] start voronoi_free Moyen_N250_S6_0.25_Hiver
+[16:34:45] done  voronoi_free Moyen_N250_S6_0.25_Ete: HEURISTIC J=473.229 LB=None t=0.7s failures=0
+[16:34:45] start voronoi_free Grand_N500_S3_0.15_Hiver
+[16:34:46] done  voronoi_free Moyen_N250_S6_0.25_Hiver: HEURISTIC J=449.823 LB=None t=0.7s failures=0
+[16:34:46] start voronoi_free Grand_N500_S6_0.15_Hiver
+[16:34:47] done  voronoi_free Grand_N500_S3_0.15_Hiver: HEURISTIC J=356.629 LB=None t=0.5s failures=0
+[16:34:47] start voronoi_free Grand_N500_S9_0.15_Hiver
+[16:34:48] done  voronoi_free Grand_N500_S6_0.15_Hiver: HEURISTIC J=513.536 LB=None t=0.5s failures=0
+[16:34:48] start voronoi_free Grand_N500_S3_0.15_Ete
+[16:34:50] done  voronoi_free Grand_N500_S9_0.15_Hiver: HEURISTIC J=592.265 LB=None t=0.7s failures=0
+[16:34:50] start voronoi_free Grand_N500_S6_0.15_Ete
+[16:34:50] done  voronoi_free Grand_N500_S3_0.15_Ete: HEURISTIC J=370.747 LB=None t=0.6s failures=0
+[16:34:50] start voronoi_free Grand_N600_S3_0.15_Ete
+[16:34:51] done  voronoi_free Grand_N500_S6_0.15_Ete: HEURISTIC J=509.249 LB=None t=0.5s failures=0
+[16:34:51] start voronoi_free Grand_N600_S3_0.15_Hiver
+[16:34:52] done  voronoi_free Grand_N600_S3_0.15_Ete: HEURISTIC J=396.131 LB=None t=0.5s failures=0
+[16:34:52] start voronoi_free Grand_N600_S6_0.15_Ete
+[16:34:53] done  voronoi_free Grand_N600_S3_0.15_Hiver: HEURISTIC J=358.318 LB=None t=0.5s failures=0
+[16:34:53] done  voronoi_free Grand_N600_S6_0.15_Ete: HEURISTIC J=566.008 LB=None t=0.5s failures=0
+[16:34:53] start voronoi_free Grand_N600_S6_0.15_Hiver
+[16:34:53] start voronoi_free Grand_N600_S9_0.15_Ete
+[16:34:55] done  voronoi_free Grand_N600_S6_0.15_Hiver: HEURISTIC J=569.951 LB=None t=0.6s failures=0
+[16:34:55] done  voronoi_free Grand_N600_S9_0.15_Ete: HEURISTIC J=722.739 LB=None t=0.5s failures=0
+[16:34:55] start voronoi_free Grand_N600_S9_0.15_Hiver
+[16:34:55] start voronoi_free Grand_N500_S3_0.20_Ete
+[16:34:57] done  voronoi_free Grand_N600_S9_0.15_Hiver: HEURISTIC J=692.651 LB=None t=0.5s failures=0
+[16:34:57] done  voronoi_free Grand_N500_S3_0.20_Ete: HEURISTIC J=412.867 LB=None t=0.5s failures=0
+[16:34:57] start voronoi_free Grand_N500_S3_0.20_Hiver
+[16:34:57] start voronoi_free Grand_N500_S6_0.20_Ete
+[16:34:59] done  voronoi_free Grand_N500_S3_0.20_Hiver: HEURISTIC J=393.405 LB=None t=0.5s failures=0
+[16:34:59] done  voronoi_free Grand_N500_S6_0.20_Ete: HEURISTIC J=582.083 LB=None t=0.6s failures=0
+[16:34:59] start voronoi_free Grand_N500_S6_0.20_Hiver
+[16:34:59] start voronoi_free Grand_N500_S9_0.20_Hiver
+[16:35:01] done  voronoi_free Grand_N500_S9_0.20_Hiver: HEURISTIC J=691.527 LB=None t=0.5s failures=0
+[16:35:01] start voronoi_free Grand_N700_S3_0.15_Ete
+[16:35:01] done  voronoi_free Grand_N500_S6_0.20_Hiver: HEURISTIC J=556.132 LB=None t=0.6s failures=0
+[16:35:01] start voronoi_free Grand_N700_S6_0.15_Ete
+[16:35:03] done  voronoi_free Grand_N700_S3_0.15_Ete: HEURISTIC J=411.085 LB=None t=0.6s failures=0
+[16:35:03] start voronoi_free Grand_N700_S9_0.15_Ete
+[16:35:03] done  voronoi_free Grand_N700_S6_0.15_Ete: HEURISTIC J=588.818 LB=None t=0.6s failures=0
+[16:35:03] start voronoi_free Grand_N700_S3_0.15_Hiver
+[16:35:05] done  voronoi_free Grand_N700_S9_0.15_Ete: HEURISTIC J=774.861 LB=None t=0.6s failures=0
+[16:35:05] done  voronoi_free Grand_N700_S3_0.15_Hiver: HEURISTIC J=412.969 LB=None t=0.5s failures=0
+[16:35:05] start voronoi_free Grand_N700_S6_0.15_Hiver
+[16:35:05] start voronoi_free Grand_N700_S9_0.15_Hiver
+[16:35:06] done  voronoi_free Grand_N700_S6_0.15_Hiver: HEURISTIC J=587.916 LB=None t=0.5s failures=0
+[16:35:06] done  voronoi_free Grand_N700_S9_0.15_Hiver: HEURISTIC J=720.795 LB=None t=0.5s failures=0
+[16:35:06] start voronoi_free Grand_N600_S3_0.20_Ete
+[16:35:06] start voronoi_free Grand_N600_S3_0.20_Hiver
+[16:35:08] done  voronoi_free Grand_N600_S3_0.20_Hiver: HEURISTIC J=428.2 LB=None t=0.5s failures=0
+[16:35:08] start voronoi_free Grand_N600_S6_0.20_Ete
+[16:35:08] done  voronoi_free Grand_N600_S3_0.20_Ete: HEURISTIC J=420.666 LB=None t=0.6s failures=0
+[16:35:08] start voronoi_free Grand_N600_S6_0.20_Hiver
+[16:35:10] done  voronoi_free Grand_N600_S6_0.20_Ete: HEURISTIC J=620.263 LB=None t=0.5s failures=0
+[16:35:10] start voronoi_free Grand_N600_S9_0.20_Ete
+[16:35:11] done  voronoi_free Grand_N600_S6_0.20_Hiver: HEURISTIC J=641.284 LB=None t=0.6s failures=0
+[16:35:11] start voronoi_free Grand_N600_S9_0.20_Hiver
+[16:35:12] done  voronoi_free Grand_N600_S9_0.20_Ete: HEURISTIC J=793.663 LB=None t=0.5s failures=0
+[16:35:12] start voronoi_free Grand_N500_S3_0.25_Ete
+[16:35:13] done  voronoi_free Grand_N600_S9_0.20_Hiver: HEURISTIC J=764.637 LB=None t=0.6s failures=0
+[16:35:13] start voronoi_free Grand_N500_S6_0.25_Ete
+[16:35:14] done  voronoi_free Grand_N500_S3_0.25_Ete: HEURISTIC J=428.283 LB=None t=0.5s failures=0
+[16:35:14] start voronoi_free Grand_N500_S3_0.25_Hiver
+[16:35:15] done  voronoi_free Grand_N500_S6_0.25_Ete: HEURISTIC J=652.054 LB=None t=0.6s failures=0
+[16:35:15] start voronoi_free Grand_N500_S6_0.25_Hiver
+[16:35:16] done  voronoi_free Grand_N500_S3_0.25_Hiver: HEURISTIC J=433.286 LB=None t=0.6s failures=0
+[16:35:16] start voronoi_free Grand_N700_S3_0.20_Ete
+[16:35:17] done  voronoi_free Grand_N500_S6_0.25_Hiver: HEURISTIC J=653.835 LB=None t=0.7s failures=0
+[16:35:17] start voronoi_free Grand_N700_S3_0.20_Hiver
+[16:35:17] done  voronoi_free Grand_N700_S3_0.20_Ete: HEURISTIC J=463.609 LB=None t=0.5s failures=0
+[16:35:17] start voronoi_free Grand_N700_S6_0.20_Ete
+[16:35:18] done  voronoi_free Grand_N700_S3_0.20_Hiver: HEURISTIC J=487.93 LB=None t=0.6s failures=0
+[16:35:18] start voronoi_free Grand_N700_S6_0.20_Hiver
+[16:35:19] done  voronoi_free Grand_N700_S6_0.20_Ete: HEURISTIC J=697.684 LB=None t=0.5s failures=0
+[16:35:19] start voronoi_free Grand_N700_S9_0.20_Ete
+[16:35:20] done  voronoi_free Grand_N700_S6_0.20_Hiver: HEURISTIC J=687.599 LB=None t=0.5s failures=0
+[16:35:20] start voronoi_free Grand_N700_S9_0.20_Hiver
+[16:35:21] done  voronoi_free Grand_N700_S9_0.20_Ete: HEURISTIC J=841.088 LB=None t=0.4s failures=0
+[16:35:21] start voronoi_free Grand_N600_S3_0.25_Ete
+[16:35:22] done  voronoi_free Grand_N700_S9_0.20_Hiver: HEURISTIC J=897.0 LB=None t=0.5s failures=0
+[16:35:22] start voronoi_free Grand_N600_S3_0.25_Hiver
+[16:35:23] done  voronoi_free Grand_N600_S3_0.25_Ete: HEURISTIC J=458.99 LB=None t=0.6s failures=0
+[16:35:23] start voronoi_free Grand_N600_S6_0.25_Ete
+[16:35:23] done  voronoi_free Grand_N600_S3_0.25_Hiver: HEURISTIC J=463.703 LB=None t=0.4s failures=0
+[16:35:23] start voronoi_free Grand_N600_S6_0.25_Hiver
+[16:35:24] done  voronoi_free Grand_N600_S6_0.25_Ete: HEURISTIC J=702.045 LB=None t=0.5s failures=0
+[16:35:24] start voronoi_free Grand_N600_S9_0.25_Ete
+[16:35:25] done  voronoi_free Grand_N600_S6_0.25_Hiver: HEURISTIC J=709.067 LB=None t=0.5s failures=0
+[16:35:25] start voronoi_free Grand_N600_S9_0.25_Hiver
+[16:35:26] done  voronoi_free Grand_N600_S9_0.25_Ete: HEURISTIC J=846.044 LB=None t=0.7s failures=0
+[16:35:26] start voronoi_free Grand_N700_S6_0.25_Hiver
+[16:35:27] done  voronoi_free Grand_N600_S9_0.25_Hiver: HEURISTIC J=908.794 LB=None t=0.5s failures=0
+[16:35:27] start voronoi_free Grand_N700_S9_0.25_Hiver
+[16:35:28] done  voronoi_free Grand_N700_S6_0.25_Hiver: HEURISTIC J=779.441 LB=None t=0.5s failures=0
+[16:35:28] start voronoi_free Grand_N700_S3_0.25_Ete
+[16:35:29] done  voronoi_free Grand_N700_S9_0.25_Hiver: HEURISTIC J=951.941 LB=None t=0.6s failures=0
+[16:35:29] start voronoi_free Grand_N700_S6_0.25_Ete
+[16:35:30] done  voronoi_free Grand_N700_S3_0.25_Ete: HEURISTIC J=521.214 LB=None t=0.5s failures=0
+[16:35:30] start voronoi_free Grand_N700_S9_0.25_Ete
+[16:35:31] done  voronoi_free Grand_N700_S6_0.25_Ete: HEURISTIC J=784.231 LB=None t=0.5s failures=0
+[16:35:31] start voronoi_free TrèsGrand_N2000_S12_0.15_Ete
+[16:35:32] done  voronoi_free Grand_N700_S9_0.25_Ete: HEURISTIC J=935.736 LB=None t=0.5s failures=0
+[16:35:32] start voronoi_free TrèsGrand_N2000_S12_0.15_Hiver
+[16:35:33] done  voronoi_free TrèsGrand_N2000_S12_0.15_Ete: HEURISTIC J=1483.943 LB=None t=0.6s failures=0
+[16:35:33] start voronoi_free TrèsGrand_N2000_S15_0.15_Hiver
+[16:35:34] done  voronoi_free TrèsGrand_N2000_S12_0.15_Hiver: HEURISTIC J=1469.902 LB=None t=0.7s failures=0
+[16:35:34] start voronoi_free TrèsGrand_N2000_S18_0.15_Ete
+[16:35:35] done  voronoi_free TrèsGrand_N2000_S15_0.15_Hiver: HEURISTIC J=1626.052 LB=None t=0.6s failures=0
+[16:35:35] start voronoi_free TrèsGrand_N2000_S18_0.15_Hiver
+[16:35:36] done  voronoi_free TrèsGrand_N2000_S18_0.15_Ete: HEURISTIC J=1776.008 LB=None t=0.6s failures=0
+[16:35:36] start voronoi_free TrèsGrand_N2000_S12_0.20_Ete
+[16:35:37] done  voronoi_free TrèsGrand_N2000_S18_0.15_Hiver: HEURISTIC J=1843.608 LB=None t=0.5s failures=0
+[16:35:37] start voronoi_free TrèsGrand_N2000_S12_0.20_Hiver
+[16:35:38] done  voronoi_free TrèsGrand_N2000_S12_0.20_Ete: HEURISTIC J=1610.325 LB=None t=0.6s failures=0
+[16:35:38] start voronoi_free TrèsGrand_N2000_S18_0.20_Hiver
+[16:35:39] done  voronoi_free TrèsGrand_N2000_S12_0.20_Hiver: HEURISTIC J=1681.524 LB=None t=0.5s failures=0
+[16:35:39] start voronoi_free TrèsGrand_N3000_S12_0.15_Ete
+[16:35:41] done  voronoi_free TrèsGrand_N2000_S18_0.20_Hiver: HEURISTIC J=1984.856 LB=None t=0.8s failures=0
+[16:35:41] start voronoi_free TrèsGrand_N3000_S12_0.15_Hiver
+[16:35:41] done  voronoi_free TrèsGrand_N3000_S12_0.15_Ete: HEURISTIC J=1825.539 LB=None t=0.7s failures=0
+[16:35:41] start voronoi_free TrèsGrand_N3000_S18_0.15_Ete
+[16:35:43] done  voronoi_free TrèsGrand_N3000_S12_0.15_Hiver: HEURISTIC J=1741.281 LB=None t=0.6s failures=0
+[16:35:43] start voronoi_free TrèsGrand_N3000_S18_0.15_Hiver
+[16:35:43] done  voronoi_free TrèsGrand_N3000_S18_0.15_Ete: HEURISTIC J=2216.917 LB=None t=0.6s failures=0
+[16:35:43] start voronoi_free TrèsGrand_N2000_S12_0.25_Ete
+[16:35:45] done  voronoi_free TrèsGrand_N3000_S18_0.15_Hiver: HEURISTIC J=2183.789 LB=None t=0.6s failures=0
+[16:35:45] done  voronoi_free TrèsGrand_N2000_S12_0.25_Ete: HEURISTIC J=1856.374 LB=None t=0.5s failures=0
+[16:35:45] start voronoi_free TrèsGrand_N2000_S12_0.25_Hiver
+[16:35:45] start voronoi_free TrèsGrand_N2000_S15_0.25_Ete
+[16:35:47] done  voronoi_free TrèsGrand_N2000_S12_0.25_Hiver: HEURISTIC J=1832.286 LB=None t=0.7s failures=0
+[16:35:47] done  voronoi_free TrèsGrand_N2000_S15_0.25_Ete: HEURISTIC J=2082.905 LB=None t=0.6s failures=0
+[16:35:47] start voronoi_free TrèsGrand_N2000_S18_0.25_Ete
+[16:35:47] start voronoi_free TrèsGrand_N2000_S18_0.25_Hiver
+[16:35:49] done  voronoi_free TrèsGrand_N2000_S18_0.25_Ete: HEURISTIC J=2367.564 LB=None t=0.8s failures=0
+[16:35:49] done  voronoi_free TrèsGrand_N2000_S18_0.25_Hiver: HEURISTIC J=2309.58 LB=None t=0.6s failures=0
+[16:35:49] start voronoi_free TrèsGrand_N3000_S12_0.20_Ete
+[16:35:49] start voronoi_free TrèsGrand_N3000_S12_0.20_Hiver
+[16:35:51] done  voronoi_free TrèsGrand_N3000_S12_0.20_Hiver: HEURISTIC J=2016.026 LB=None t=0.8s failures=0
+[16:35:51] start voronoi_free TrèsGrand_N3000_S18_0.20_Ete
+[16:35:52] done  voronoi_free TrèsGrand_N3000_S12_0.20_Ete: HEURISTIC J=1970.882 LB=None t=0.9s failures=0
+[16:35:52] start voronoi_free TrèsGrand_N3000_S18_0.20_Hiver
+[16:35:53] done  voronoi_free TrèsGrand_N3000_S18_0.20_Ete: HEURISTIC J=2579.643 LB=None t=0.7s failures=0
+[16:35:53] start voronoi_free TrèsGrand_N4000_S12_0.15_Ete
+[16:35:54] done  voronoi_free TrèsGrand_N3000_S18_0.20_Hiver: HEURISTIC J=2589.33 LB=None t=0.9s failures=0
+[16:35:54] start voronoi_free TrèsGrand_N4000_S12_0.15_Hiver
+[16:35:55] done  voronoi_free TrèsGrand_N4000_S12_0.15_Ete: HEURISTIC J=2088.446 LB=None t=0.8s failures=0
+[16:35:55] start voronoi_free TrèsGrand_N4000_S15_0.15_Ete
+[16:35:56] done  voronoi_free TrèsGrand_N4000_S12_0.15_Hiver: HEURISTIC J=2034.583 LB=None t=0.7s failures=0
+[16:35:56] start voronoi_free TrèsGrand_N4000_S15_0.15_Hiver
+[16:35:57] done  voronoi_free TrèsGrand_N4000_S15_0.15_Ete: HEURISTIC J=2258.132 LB=None t=0.8s failures=0
+[16:35:57] start voronoi_free TrèsGrand_N4000_S18_0.15_Ete
+[16:35:58] done  voronoi_free TrèsGrand_N4000_S15_0.15_Hiver: HEURISTIC J=2271.516 LB=None t=0.9s failures=0
+[16:35:58] start voronoi_free TrèsGrand_N4000_S18_0.15_Hiver
+[16:36:00] done  voronoi_free TrèsGrand_N4000_S18_0.15_Ete: HEURISTIC J=2586.702 LB=None t=0.7s failures=0
+[16:36:00] start voronoi_free TrèsGrand_N3000_S12_0.25_Ete
+[16:36:01] done  voronoi_free TrèsGrand_N4000_S18_0.15_Hiver: HEURISTIC J=2556.159 LB=None t=0.7s failures=0
+[16:36:01] start voronoi_free TrèsGrand_N3000_S18_0.25_Ete
+[16:36:02] done  voronoi_free TrèsGrand_N3000_S12_0.25_Ete: HEURISTIC J=2253.9 LB=None t=0.7s failures=0
+[16:36:02] start voronoi_free TrèsGrand_N3000_S18_0.25_Hiver
+[16:36:03] done  voronoi_free TrèsGrand_N3000_S18_0.25_Ete: HEURISTIC J=2837.045 LB=None t=0.8s failures=0
+[16:36:03] start voronoi_free TrèsGrand_N4000_S12_0.20_Ete
+[16:36:04] done  voronoi_free TrèsGrand_N3000_S18_0.25_Hiver: HEURISTIC J=2844.61 LB=None t=0.8s failures=0
+[16:36:04] start voronoi_free TrèsGrand_N4000_S15_0.20_Ete
+[16:36:05] done  voronoi_free TrèsGrand_N4000_S12_0.20_Ete: HEURISTIC J=2342.159 LB=None t=0.8s failures=0
+[16:36:05] start voronoi_free TrèsGrand_N4000_S18_0.20_Ete
+[16:36:06] done  voronoi_free TrèsGrand_N4000_S15_0.20_Ete: HEURISTIC J=2647.939 LB=None t=0.8s failures=0
+[16:36:06] start voronoi_free TrèsGrand_N4000_S18_0.20_Hiver
+[16:36:07] done  voronoi_free TrèsGrand_N4000_S18_0.20_Ete: HEURISTIC J=2963.488 LB=None t=0.9s failures=0
+[16:36:07] start voronoi_free TrèsGrand_N4000_S12_0.25_Ete
+[16:36:09] done  voronoi_free TrèsGrand_N4000_S18_0.20_Hiver: HEURISTIC J=2923.655 LB=None t=0.9s failures=0
+[16:36:09] done  voronoi_free TrèsGrand_N4000_S12_0.25_Ete: HEURISTIC J=2580.263 LB=None t=0.9s failures=0
+[16:36:09] start voronoi_free TrèsGrand_N4000_S15_0.25_Ete
+[16:36:09] start voronoi_free TrèsGrand_N4000_S18_0.25_Ete
+[16:36:11] done  voronoi_free TrèsGrand_N4000_S18_0.25_Ete: HEURISTIC J=3249.272 LB=None t=0.8s failures=0
+[16:36:12] done  voronoi_free TrèsGrand_N4000_S15_0.25_Ete: HEURISTIC J=2989.037 LB=None t=0.8s failures=0
+=== fin

@@ -1,0 +1,26 @@
+=== bp_petit: 12 instances, cfg={'time_limit': 300.0, 'threads': 3}, workers=1, stop_after=None
+[23:40:26] start bp Petit_N60_S1_0.15_Ete
+[23:40:46] done  bp Petit_N60_S1_0.15_Ete: OPTIMAL J=76.307 LB=76.307 t=18.7s failures=0
+[23:40:47] start bp Petit_N60_S1_0.25_Hiver
+[23:42:29] done  bp Petit_N60_S1_0.25_Hiver: OPTIMAL J=85.224 LB=85.224 t=100.6s failures=0
+[23:42:29] start bp Petit_N60_S2_0.15_Ete
+[23:42:31] done  bp Petit_N60_S2_0.15_Ete: OPTIMAL J=91.19 LB=91.19 t=1.1s failures=0
+[23:42:32] start bp Petit_N60_S2_0.20_Hiver
+[23:42:36] done  bp Petit_N60_S2_0.20_Hiver: OPTIMAL J=101.419 LB=101.419 t=2.8s failures=0
+[23:42:36] start bp Petit_N60_S2_0.25_Ete
+[23:42:47] done  bp Petit_N60_S2_0.25_Ete: OPTIMAL J=108.649 LB=108.649 t=10.1s failures=0
+[23:42:48] start bp Petit_N60_S3_0.15_Ete
+[23:42:50] done  bp Petit_N60_S3_0.15_Ete: OPTIMAL J=70.505 LB=70.505 t=0.8s failures=0
+[23:42:50] start bp Petit_N60_S3_0.20_Hiver
+[23:42:53] done  bp Petit_N60_S3_0.20_Hiver: OPTIMAL J=128.268 LB=128.268 t=1.2s failures=0
+[23:42:53] start bp Petit_N60_S3_0.25_Ete
+[23:42:56] done  bp Petit_N60_S3_0.25_Ete: OPTIMAL J=136.876 LB=136.876 t=1.6s failures=0
+[23:42:56] start bp Petit_N75_S1_0.15_Hiver
+[23:47:57] done  bp Petit_N75_S1_0.15_Hiver: TIME_LIMIT J=72.52 LB=69.89 t=299.6s failures=1
+[23:47:57] start bp Petit_N75_S2_0.20_Ete
+[23:48:03] done  bp Petit_N75_S2_0.20_Ete: OPTIMAL J=106.216 LB=106.216 t=4.4s failures=1
+[23:48:03] start bp Petit_N75_S3_0.25_Hiver
+[23:48:40] done  bp Petit_N75_S3_0.25_Hiver: OPTIMAL J=186.226 LB=186.226 t=35.7s failures=1
+[23:48:41] start bp Petit_N90_S2_0.15_Ete
+[23:49:05] done  bp Petit_N90_S2_0.15_Ete: OPTIMAL J=132.945 LB=132.945 t=23.7s failures=1
+=== fin

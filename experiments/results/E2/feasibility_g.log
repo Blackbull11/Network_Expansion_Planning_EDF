@@ -1,0 +1,390 @@
+=== feasibility_g: 190 instances, cfg={'time_limit': 900.0, 'threads': 2, 'group_time': 30, 'budget': 300}, workers=1, stop_after=None
+[13:21:33] start feasibility_g Petit_N60_S1_0.15_Ete
+[13:21:35] done  feasibility_g Petit_N60_S1_0.15_Ete: BOUND J=None LB=None t=0.5s failures=0
+[13:21:36] start feasibility_g Petit_N60_S2_0.15_Ete
+[13:21:37] done  feasibility_g Petit_N60_S2_0.15_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:21:38] start feasibility_g Petit_N60_S3_0.15_Ete
+[13:21:39] done  feasibility_g Petit_N60_S3_0.15_Ete: BOUND J=None LB=None t=0.1s failures=0
+[13:21:40] start feasibility_g Petit_N60_S1_0.15_Hiver
+[13:21:42] done  feasibility_g Petit_N60_S1_0.15_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:21:42] start feasibility_g Petit_N60_S2_0.15_Hiver
+[13:21:44] done  feasibility_g Petit_N60_S2_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:21:44] start feasibility_g Petit_N60_S3_0.15_Hiver
+[13:21:46] done  feasibility_g Petit_N60_S3_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:21:46] start feasibility_g Petit_N75_S1_0.15_Hiver
+[13:21:48] done  feasibility_g Petit_N75_S1_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:21:48] start feasibility_g Petit_N75_S2_0.15_Hiver
+[13:21:50] done  feasibility_g Petit_N75_S2_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:21:51] start feasibility_g Petit_N75_S3_0.15_Hiver
+[13:21:52] done  feasibility_g Petit_N75_S3_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:21:53] start feasibility_g Petit_N60_S1_0.20_Ete
+[13:21:54] done  feasibility_g Petit_N60_S1_0.20_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:21:55] start feasibility_g Petit_N60_S1_0.20_Hiver
+[13:21:56] done  feasibility_g Petit_N60_S1_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:21:57] start feasibility_g Petit_N60_S2_0.20_Ete
+[13:21:58] done  feasibility_g Petit_N60_S2_0.20_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:21:59] start feasibility_g Petit_N60_S2_0.20_Hiver
+[13:22:00] done  feasibility_g Petit_N60_S2_0.20_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:22:01] start feasibility_g Petit_N60_S3_0.20_Ete
+[13:22:02] done  feasibility_g Petit_N60_S3_0.20_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:03] start feasibility_g Petit_N60_S3_0.20_Hiver
+[13:22:04] done  feasibility_g Petit_N60_S3_0.20_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:22:05] start feasibility_g Petit_N75_S1_0.15_Ete
+[13:22:06] done  feasibility_g Petit_N75_S1_0.15_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:07] start feasibility_g Petit_N75_S2_0.15_Ete
+[13:22:08] done  feasibility_g Petit_N75_S2_0.15_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:09] start feasibility_g Petit_N75_S3_0.15_Ete
+[13:22:10] done  feasibility_g Petit_N75_S3_0.15_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:11] start feasibility_g Petit_N90_S1_0.15_Ete
+[13:22:12] done  feasibility_g Petit_N90_S1_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:13] start feasibility_g Petit_N90_S1_0.15_Hiver
+[13:22:14] done  feasibility_g Petit_N90_S1_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:22:15] start feasibility_g Petit_N90_S2_0.15_Ete
+[13:22:17] done  feasibility_g Petit_N90_S2_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:17] start feasibility_g Petit_N90_S2_0.15_Hiver
+[13:22:19] done  feasibility_g Petit_N90_S2_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:22:19] start feasibility_g Petit_N90_S3_0.15_Ete
+[13:22:21] done  feasibility_g Petit_N90_S3_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:22] start feasibility_g Petit_N90_S3_0.15_Hiver
+[13:22:24] done  feasibility_g Petit_N90_S3_0.15_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:24] start feasibility_g Petit_N60_S1_0.25_Hiver
+[13:22:27] done  feasibility_g Petit_N60_S1_0.25_Hiver: BOUND J=None LB=None t=1.0s failures=0
+[13:22:27] start feasibility_g Petit_N60_S2_0.25_Hiver
+[13:22:29] done  feasibility_g Petit_N60_S2_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:30] start feasibility_g Petit_N60_S3_0.25_Hiver
+[13:22:32] done  feasibility_g Petit_N60_S3_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:32] start feasibility_g Petit_N75_S1_0.20_Hiver
+[13:22:34] done  feasibility_g Petit_N75_S1_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:35] start feasibility_g Petit_N75_S2_0.20_Hiver
+[13:22:37] done  feasibility_g Petit_N75_S2_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:37] start feasibility_g Petit_N75_S3_0.20_Hiver
+[13:22:39] done  feasibility_g Petit_N75_S3_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:22:40] start feasibility_g Petit_N60_S1_0.25_Ete
+[13:22:43] done  feasibility_g Petit_N60_S1_0.25_Ete: BOUND J=None LB=None t=0.5s failures=0
+[13:22:43] start feasibility_g Petit_N60_S2_0.25_Ete
+[13:22:45] done  feasibility_g Petit_N60_S2_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:46] start feasibility_g Petit_N60_S3_0.25_Ete
+[13:22:48] done  feasibility_g Petit_N60_S3_0.25_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:48] start feasibility_g Petit_N75_S1_0.20_Ete
+[13:22:50] done  feasibility_g Petit_N75_S1_0.20_Ete: BOUND J=None LB=None t=0.6s failures=0
+[13:22:51] start feasibility_g Petit_N75_S2_0.20_Ete
+[13:22:53] done  feasibility_g Petit_N75_S2_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:53] start feasibility_g Petit_N75_S3_0.20_Ete
+[13:22:55] done  feasibility_g Petit_N75_S3_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:22:56] start feasibility_g Petit_N75_S1_0.25_Ete
+[13:22:57] done  feasibility_g Petit_N75_S1_0.25_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:22:58] start feasibility_g Petit_N75_S2_0.25_Ete
+[13:23:00] done  feasibility_g Petit_N75_S2_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:00] start feasibility_g Petit_N75_S3_0.25_Ete
+[13:23:03] done  feasibility_g Petit_N75_S3_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:03] start feasibility_g Petit_N90_S1_0.20_Ete
+[13:23:05] done  feasibility_g Petit_N90_S1_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:06] start feasibility_g Petit_N90_S1_0.20_Hiver
+[13:23:08] done  feasibility_g Petit_N90_S1_0.20_Hiver: BOUND J=None LB=None t=0.5s failures=0
+[13:23:08] start feasibility_g Petit_N90_S2_0.20_Ete
+[13:23:10] done  feasibility_g Petit_N90_S2_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:11] start feasibility_g Petit_N90_S2_0.20_Hiver
+[13:23:13] done  feasibility_g Petit_N90_S2_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:13] start feasibility_g Petit_N90_S3_0.20_Ete
+[13:23:15] done  feasibility_g Petit_N90_S3_0.20_Ete: BOUND J=None LB=None t=0.5s failures=0
+[13:23:16] start feasibility_g Petit_N90_S3_0.20_Hiver
+[13:23:18] done  feasibility_g Petit_N90_S3_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:18] start feasibility_g Petit_N75_S1_0.25_Hiver
+[13:23:20] done  feasibility_g Petit_N75_S1_0.25_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:23:20] start feasibility_g Petit_N75_S2_0.25_Hiver
+[13:23:22] done  feasibility_g Petit_N75_S2_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:22] start feasibility_g Petit_N75_S3_0.25_Hiver
+[13:23:24] done  feasibility_g Petit_N75_S3_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:25] start feasibility_g Petit_N90_S1_0.25_Ete
+[13:23:26] done  feasibility_g Petit_N90_S1_0.25_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:23:27] start feasibility_g Petit_N90_S1_0.25_Hiver
+[13:23:29] done  feasibility_g Petit_N90_S1_0.25_Hiver: BOUND J=None LB=None t=1.1s failures=0
+[13:23:30] start feasibility_g Petit_N90_S2_0.25_Ete
+[13:23:32] done  feasibility_g Petit_N90_S2_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:32] start feasibility_g Petit_N90_S2_0.25_Hiver
+[13:23:34] done  feasibility_g Petit_N90_S2_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:35] start feasibility_g Petit_N90_S3_0.25_Ete
+[13:23:36] done  feasibility_g Petit_N90_S3_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:37] start feasibility_g Petit_N90_S3_0.25_Hiver
+[13:23:38] done  feasibility_g Petit_N90_S3_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:39] start feasibility_g Moyen_N150_S2_0.15_Ete
+[13:23:41] done  feasibility_g Moyen_N150_S2_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:23:41] start feasibility_g Moyen_N150_S2_0.15_Hiver
+[13:23:43] done  feasibility_g Moyen_N150_S2_0.15_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:44] start feasibility_g Moyen_N150_S4_0.15_Ete
+[13:23:45] done  feasibility_g Moyen_N150_S4_0.15_Ete: BOUND J=None LB=None t=0.3s failures=0
+[13:23:46] start feasibility_g Moyen_N150_S4_0.15_Hiver
+[13:23:48] done  feasibility_g Moyen_N150_S4_0.15_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:23:48] start feasibility_g Moyen_N150_S6_0.15_Ete
+[13:23:50] done  feasibility_g Moyen_N150_S6_0.15_Ete: BOUND J=None LB=None t=0.0s failures=0
+[13:23:50] start feasibility_g Moyen_N150_S6_0.15_Hiver
+[13:23:52] done  feasibility_g Moyen_N150_S6_0.15_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:23:53] start feasibility_g Moyen_N150_S2_0.20_Ete
+[13:23:56] done  feasibility_g Moyen_N150_S2_0.20_Ete: BOUND J=None LB=None t=1.4s failures=0
+[13:23:56] start feasibility_g Moyen_N150_S2_0.20_Hiver
+[13:24:00] done  feasibility_g Moyen_N150_S2_0.20_Hiver: BOUND J=None LB=None t=2.0s failures=0
+[13:24:00] start feasibility_g Moyen_N150_S4_0.20_Ete
+[13:24:02] done  feasibility_g Moyen_N150_S4_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:24:03] start feasibility_g Moyen_N150_S4_0.20_Hiver
+[13:24:04] done  feasibility_g Moyen_N150_S4_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:24:05] start feasibility_g Moyen_N150_S6_0.20_Ete
+[13:24:07] done  feasibility_g Moyen_N150_S6_0.20_Ete: BOUND J=None LB=None t=0.6s failures=0
+[13:24:07] start feasibility_g Moyen_N150_S6_0.20_Hiver
+[13:24:09] done  feasibility_g Moyen_N150_S6_0.20_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:42:19] start feasibility_g Moyen_N200_S2_0.15_Ete
+[13:42:24] done  feasibility_g Moyen_N200_S2_0.15_Ete: BOUND J=None LB=None t=4.0s failures=0
+[13:42:25] start feasibility_g Moyen_N200_S2_0.15_Hiver
+[13:42:27] done  feasibility_g Moyen_N200_S2_0.15_Hiver: BOUND J=None LB=None t=0.5s failures=0
+[13:42:27] start feasibility_g Moyen_N200_S6_0.15_Ete
+[13:42:29] done  feasibility_g Moyen_N200_S6_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:42:30] start feasibility_g Moyen_N200_S6_0.15_Hiver
+[13:42:31] done  feasibility_g Moyen_N200_S6_0.15_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:42:32] start feasibility_g Moyen_N150_S2_0.25_Ete
+[13:42:35] done  feasibility_g Moyen_N150_S2_0.25_Ete: BOUND J=None LB=None t=2.3s failures=0
+[13:42:36] start feasibility_g Moyen_N150_S2_0.25_Hiver
+[13:42:39] done  feasibility_g Moyen_N150_S2_0.25_Hiver: BOUND J=None LB=None t=1.8s failures=0
+[13:42:40] start feasibility_g Moyen_N150_S4_0.25_Ete
+[13:42:41] done  feasibility_g Moyen_N150_S4_0.25_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:42:42] start feasibility_g Moyen_N150_S4_0.25_Hiver
+[13:42:44] done  feasibility_g Moyen_N150_S4_0.25_Hiver: BOUND J=None LB=None t=0.3s failures=0
+[13:42:44] start feasibility_g Moyen_N150_S6_0.25_Ete
+[13:42:46] done  feasibility_g Moyen_N150_S6_0.25_Ete: BOUND J=None LB=None t=0.7s failures=0
+[13:42:47] start feasibility_g Moyen_N250_S2_0.15_Ete
+[13:42:49] done  feasibility_g Moyen_N250_S2_0.15_Ete: BOUND J=None LB=None t=0.5s failures=0
+[13:42:49] start feasibility_g Moyen_N250_S2_0.15_Hiver
+[13:42:52] done  feasibility_g Moyen_N250_S2_0.15_Hiver: BOUND J=None LB=None t=1.2s failures=0
+[13:42:52] start feasibility_g Moyen_N250_S4_0.15_Ete
+[13:42:54] done  feasibility_g Moyen_N250_S4_0.15_Ete: BOUND J=None LB=None t=0.7s failures=0
+[13:42:55] start feasibility_g Moyen_N250_S4_0.15_Hiver
+[13:42:57] done  feasibility_g Moyen_N250_S4_0.15_Hiver: BOUND J=None LB=None t=0.9s failures=0
+[13:42:58] start feasibility_g Moyen_N250_S6_0.15_Ete
+[13:42:59] done  feasibility_g Moyen_N250_S6_0.15_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:43:00] start feasibility_g Moyen_N250_S6_0.15_Hiver
+[13:43:01] done  feasibility_g Moyen_N250_S6_0.15_Hiver: BOUND J=None LB=None t=0.0s failures=0
+[13:43:02] start feasibility_g Moyen_N200_S2_0.20_Ete
+[13:43:06] done  feasibility_g Moyen_N200_S2_0.20_Ete: BOUND J=None LB=None t=3.0s failures=0
+[13:43:07] start feasibility_g Moyen_N200_S2_0.20_Hiver
+[13:43:08] done  feasibility_g Moyen_N200_S2_0.20_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:43:09] start feasibility_g Moyen_N200_S4_0.20_Ete
+[13:43:11] done  feasibility_g Moyen_N200_S4_0.20_Ete: BOUND J=None LB=None t=0.7s failures=0
+[13:43:11] start feasibility_g Moyen_N200_S4_0.20_Hiver
+[13:43:13] done  feasibility_g Moyen_N200_S4_0.20_Hiver: BOUND J=None LB=None t=0.8s failures=0
+[13:43:14] start feasibility_g Moyen_N200_S6_0.20_Ete
+[13:43:16] done  feasibility_g Moyen_N200_S6_0.20_Ete: BOUND J=None LB=None t=0.5s failures=0
+[13:43:16] start feasibility_g Moyen_N200_S6_0.20_Hiver
+[13:43:19] done  feasibility_g Moyen_N200_S6_0.20_Hiver: BOUND J=None LB=None t=0.6s failures=0
+[13:43:19] start feasibility_g Moyen_N200_S2_0.25_Ete
+[13:43:23] done  feasibility_g Moyen_N200_S2_0.25_Ete: BOUND J=None LB=None t=2.4s failures=0
+[13:43:24] start feasibility_g Moyen_N200_S2_0.25_Hiver
+[13:43:29] done  feasibility_g Moyen_N200_S2_0.25_Hiver: BOUND J=None LB=None t=3.7s failures=0
+[13:43:29] start feasibility_g Moyen_N200_S4_0.25_Ete
+[13:43:31] done  feasibility_g Moyen_N200_S4_0.25_Ete: BOUND J=None LB=None t=0.8s failures=0
+[13:43:32] start feasibility_g Moyen_N200_S6_0.25_Ete
+[13:43:34] done  feasibility_g Moyen_N200_S6_0.25_Ete: BOUND J=None LB=None t=0.6s failures=0
+[13:43:34] start feasibility_g Moyen_N200_S6_0.25_Hiver
+[13:43:36] done  feasibility_g Moyen_N200_S6_0.25_Hiver: BOUND J=None LB=None t=0.4s failures=0
+[13:43:37] start feasibility_g Moyen_N250_S2_0.20_Ete
+[13:43:39] done  feasibility_g Moyen_N250_S2_0.20_Ete: BOUND J=None LB=None t=0.6s failures=0
+[13:43:39] start feasibility_g Moyen_N250_S2_0.20_Hiver
+[13:43:41] done  feasibility_g Moyen_N250_S2_0.20_Hiver: BOUND J=None LB=None t=0.5s failures=0
+[13:43:42] start feasibility_g Moyen_N250_S4_0.20_Ete
+[13:43:45] done  feasibility_g Moyen_N250_S4_0.20_Ete: BOUND J=None LB=None t=1.2s failures=0
+[13:43:45] start feasibility_g Moyen_N250_S4_0.20_Hiver
+[13:43:48] done  feasibility_g Moyen_N250_S4_0.20_Hiver: BOUND J=None LB=None t=1.0s failures=0
+[13:43:48] start feasibility_g Moyen_N250_S6_0.20_Ete
+[13:43:50] done  feasibility_g Moyen_N250_S6_0.20_Ete: BOUND J=None LB=None t=0.4s failures=0
+[13:43:51] start feasibility_g Moyen_N250_S6_0.20_Hiver
+[13:43:53] done  feasibility_g Moyen_N250_S6_0.20_Hiver: BOUND J=None LB=None t=0.5s failures=0
+[13:43:53] start feasibility_g Moyen_N250_S2_0.25_Ete
+[13:44:00] done  feasibility_g Moyen_N250_S2_0.25_Ete: BOUND J=None LB=None t=5.8s failures=0
+[13:44:01] start feasibility_g Moyen_N250_S2_0.25_Hiver
+[13:44:11] done  feasibility_g Moyen_N250_S2_0.25_Hiver: BOUND J=None LB=None t=8.5s failures=0
+[13:44:11] start feasibility_g Moyen_N250_S4_0.25_Ete
+[13:44:14] done  feasibility_g Moyen_N250_S4_0.25_Ete: BOUND J=None LB=None t=0.9s failures=0
+[13:44:14] start feasibility_g Moyen_N250_S4_0.25_Hiver
+[13:44:17] done  feasibility_g Moyen_N250_S4_0.25_Hiver: BOUND J=None LB=None t=0.9s failures=0
+[13:44:17] start feasibility_g Moyen_N250_S6_0.25_Ete
+[13:44:19] done  feasibility_g Moyen_N250_S6_0.25_Ete: BOUND J=None LB=None t=0.6s failures=0
+[13:44:20] start feasibility_g Moyen_N250_S6_0.25_Hiver
+[13:44:22] done  feasibility_g Moyen_N250_S6_0.25_Hiver: BOUND J=None LB=None t=0.6s failures=0
+[13:44:23] start feasibility_g Grand_N500_S3_0.15_Hiver
+[13:44:27] done  feasibility_g Grand_N500_S3_0.15_Hiver: BOUND J=None LB=None t=2.3s failures=0
+[13:44:27] start feasibility_g Grand_N500_S6_0.15_Hiver
+[13:44:30] done  feasibility_g Grand_N500_S6_0.15_Hiver: BOUND J=None LB=None t=1.1s failures=0
+[13:44:31] start feasibility_g Grand_N500_S9_0.15_Hiver
+[13:44:33] done  feasibility_g Grand_N500_S9_0.15_Hiver: BOUND J=None LB=None t=0.9s failures=0
+[13:44:34] start feasibility_g Grand_N500_S3_0.15_Ete
+[13:44:39] done  feasibility_g Grand_N500_S3_0.15_Ete: BOUND J=None LB=None t=4.1s failures=0
+[13:44:40] start feasibility_g Grand_N500_S6_0.15_Ete
+[13:44:42] done  feasibility_g Grand_N500_S6_0.15_Ete: BOUND J=None LB=None t=0.7s failures=0
+[13:44:42] start feasibility_g Grand_N600_S3_0.15_Ete
+[13:44:46] done  feasibility_g Grand_N600_S3_0.15_Ete: BOUND J=None LB=None t=1.9s failures=0
+[13:44:46] start feasibility_g Grand_N600_S3_0.15_Hiver
+[13:44:50] done  feasibility_g Grand_N600_S3_0.15_Hiver: BOUND J=None LB=None t=2.3s failures=0
+[13:44:51] start feasibility_g Grand_N600_S6_0.15_Ete
+[13:44:54] done  feasibility_g Grand_N600_S6_0.15_Ete: BOUND J=None LB=None t=1.7s failures=0
+[13:44:55] start feasibility_g Grand_N600_S6_0.15_Hiver
+[13:45:00] done  feasibility_g Grand_N600_S6_0.15_Hiver: BOUND J=None LB=None t=2.5s failures=0
+[13:45:00] start feasibility_g Grand_N600_S9_0.15_Ete
+[13:45:04] done  feasibility_g Grand_N600_S9_0.15_Ete: BOUND J=None LB=None t=2.2s failures=0
+[13:45:04] start feasibility_g Grand_N600_S9_0.15_Hiver
+[13:45:08] done  feasibility_g Grand_N600_S9_0.15_Hiver: BOUND J=None LB=None t=2.1s failures=0
+[13:45:09] start feasibility_g Grand_N500_S3_0.20_Ete
+[13:45:37] done  feasibility_g Grand_N500_S3_0.20_Ete: BOUND J=None LB=None t=26.5s failures=0
+[13:45:38] start feasibility_g Grand_N500_S3_0.20_Hiver
+[13:45:42] done  feasibility_g Grand_N500_S3_0.20_Hiver: BOUND J=None LB=None t=2.9s failures=0
+[13:45:43] start feasibility_g Grand_N500_S6_0.20_Ete
+[13:45:47] done  feasibility_g Grand_N500_S6_0.20_Ete: BOUND J=None LB=None t=2.4s failures=0
+[13:45:47] start feasibility_g Grand_N500_S6_0.20_Hiver
+[13:45:50] done  feasibility_g Grand_N500_S6_0.20_Hiver: BOUND J=None LB=None t=1.1s failures=0
+[13:45:50] start feasibility_g Grand_N500_S9_0.20_Hiver
+[13:45:55] done  feasibility_g Grand_N500_S9_0.20_Hiver: BOUND J=None LB=None t=2.7s failures=0
+[13:45:55] start feasibility_g Grand_N700_S3_0.15_Ete
+[13:45:58] done  feasibility_g Grand_N700_S3_0.15_Ete: BOUND J=None LB=None t=1.2s failures=0
+[13:45:58] start feasibility_g Grand_N700_S6_0.15_Ete
+[13:46:02] done  feasibility_g Grand_N700_S6_0.15_Ete: BOUND J=None LB=None t=2.5s failures=0
+[13:46:03] start feasibility_g Grand_N700_S9_0.15_Ete
+[13:46:08] done  feasibility_g Grand_N700_S9_0.15_Ete: BOUND J=None LB=None t=3.7s failures=0
+[13:46:09] start feasibility_g Grand_N700_S3_0.15_Hiver
+[13:46:13] done  feasibility_g Grand_N700_S3_0.15_Hiver: BOUND J=None LB=None t=2.5s failures=0
+[13:46:13] start feasibility_g Grand_N700_S6_0.15_Hiver
+[13:46:17] done  feasibility_g Grand_N700_S6_0.15_Hiver: BOUND J=None LB=None t=2.6s failures=0
+[13:46:18] start feasibility_g Grand_N700_S9_0.15_Hiver
+[13:46:21] done  feasibility_g Grand_N700_S9_0.15_Hiver: BOUND J=None LB=None t=2.2s failures=0
+[13:46:22] start feasibility_g Grand_N600_S3_0.20_Ete
+[13:46:25] done  feasibility_g Grand_N600_S3_0.20_Ete: BOUND J=None LB=None t=1.9s failures=0
+[13:46:26] start feasibility_g Grand_N600_S3_0.20_Hiver
+[13:46:30] done  feasibility_g Grand_N600_S3_0.20_Hiver: BOUND J=None LB=None t=2.6s failures=0
+[13:46:31] start feasibility_g Grand_N600_S6_0.20_Ete
+[13:46:34] done  feasibility_g Grand_N600_S6_0.20_Ete: BOUND J=None LB=None t=2.2s failures=0
+[13:46:35] start feasibility_g Grand_N600_S6_0.20_Hiver
+[13:46:39] done  feasibility_g Grand_N600_S6_0.20_Hiver: BOUND J=None LB=None t=2.5s failures=0
+[13:46:39] start feasibility_g Grand_N600_S9_0.20_Ete
+[13:46:42] done  feasibility_g Grand_N600_S9_0.20_Ete: BOUND J=None LB=None t=1.0s failures=0
+[13:46:42] start feasibility_g Grand_N600_S9_0.20_Hiver
+[13:46:46] done  feasibility_g Grand_N600_S9_0.20_Hiver: BOUND J=None LB=None t=2.0s failures=0
+[13:46:46] start feasibility_g Grand_N500_S3_0.25_Ete
+[13:46:50] done  feasibility_g Grand_N500_S3_0.25_Ete: BOUND J=None LB=None t=2.7s failures=0
+[13:46:51] start feasibility_g Grand_N500_S6_0.25_Ete
+[13:46:54] done  feasibility_g Grand_N500_S6_0.25_Ete: BOUND J=None LB=None t=1.4s failures=0
+[13:46:54] start feasibility_g Grand_N500_S3_0.25_Hiver
+[13:47:28] done  feasibility_g Grand_N500_S3_0.25_Hiver: BOUND J=None LB=None t=31.8s failures=0
+[13:47:28] start feasibility_g Grand_N500_S6_0.25_Hiver
+[13:47:31] done  feasibility_g Grand_N500_S6_0.25_Hiver: BOUND J=None LB=None t=1.3s failures=0
+[13:47:32] start feasibility_g Grand_N700_S3_0.20_Ete
+[13:47:53] done  feasibility_g Grand_N700_S3_0.20_Ete: BOUND J=None LB=None t=19.7s failures=0
+[13:47:54] start feasibility_g Grand_N700_S3_0.20_Hiver
+[13:47:57] done  feasibility_g Grand_N700_S3_0.20_Hiver: BOUND J=None LB=None t=2.1s failures=0
+[13:47:58] start feasibility_g Grand_N700_S6_0.20_Ete
+[13:48:05] done  feasibility_g Grand_N700_S6_0.20_Ete: BOUND J=None LB=None t=5.3s failures=0
+[13:48:05] start feasibility_g Grand_N700_S6_0.20_Hiver
+[13:48:15] done  feasibility_g Grand_N700_S6_0.20_Hiver: BOUND J=None LB=None t=8.3s failures=0
+[13:48:16] start feasibility_g Grand_N700_S9_0.20_Ete
+[13:48:20] done  feasibility_g Grand_N700_S9_0.20_Ete: BOUND J=None LB=None t=3.0s failures=0
+[13:48:21] start feasibility_g Grand_N700_S9_0.20_Hiver
+[13:48:25] done  feasibility_g Grand_N700_S9_0.20_Hiver: BOUND J=None LB=None t=2.6s failures=0
+[13:48:26] start feasibility_g Grand_N600_S3_0.25_Ete
+[13:48:32] done  feasibility_g Grand_N600_S3_0.25_Ete: BOUND J=None LB=None t=3.9s failures=0
+[13:48:32] start feasibility_g Grand_N600_S3_0.25_Hiver
+[13:48:36] done  feasibility_g Grand_N600_S3_0.25_Hiver: BOUND J=None LB=None t=2.4s failures=0
+[13:48:37] start feasibility_g Grand_N600_S6_0.25_Ete
+[13:48:44] done  feasibility_g Grand_N600_S6_0.25_Ete: BOUND J=None LB=None t=3.1s failures=0
+[13:48:45] start feasibility_g Grand_N600_S6_0.25_Hiver
+[13:48:49] done  feasibility_g Grand_N600_S6_0.25_Hiver: BOUND J=None LB=None t=2.7s failures=0
+[13:48:49] start feasibility_g Grand_N600_S9_0.25_Ete
+[13:48:52] done  feasibility_g Grand_N600_S9_0.25_Ete: BOUND J=None LB=None t=1.0s failures=0
+[13:48:52] start feasibility_g Grand_N600_S9_0.25_Hiver
+[13:48:55] done  feasibility_g Grand_N600_S9_0.25_Hiver: BOUND J=None LB=None t=1.0s failures=0
+[13:48:55] start feasibility_g Grand_N700_S6_0.25_Hiver
+[13:49:00] done  feasibility_g Grand_N700_S6_0.25_Hiver: BOUND J=None LB=None t=2.8s failures=0
+[13:49:00] start feasibility_g Grand_N700_S9_0.25_Hiver
+[13:49:04] done  feasibility_g Grand_N700_S9_0.25_Hiver: BOUND J=None LB=None t=2.9s failures=0
+[13:49:05] start feasibility_g Grand_N700_S3_0.25_Ete
+[13:49:08] done  feasibility_g Grand_N700_S3_0.25_Ete: BOUND J=None LB=None t=1.7s failures=0
+[13:49:08] start feasibility_g Grand_N700_S6_0.25_Ete
+[13:49:13] done  feasibility_g Grand_N700_S6_0.25_Ete: BOUND J=None LB=None t=2.9s failures=0
+[13:49:13] start feasibility_g Grand_N700_S9_0.25_Ete
+[13:49:41] done  feasibility_g Grand_N700_S9_0.25_Ete: BOUND J=None LB=None t=26.2s failures=0
+[13:49:41] start feasibility_g TrèsGrand_N2000_S12_0.15_Ete
+[13:50:29] done  feasibility_g TrèsGrand_N2000_S12_0.15_Ete: BOUND J=None LB=None t=45.8s failures=0
+[13:50:30] start feasibility_g TrèsGrand_N2000_S12_0.15_Hiver
+[13:51:04] done  feasibility_g TrèsGrand_N2000_S12_0.15_Hiver: BOUND J=None LB=None t=33.0s failures=0
+[13:51:05] start feasibility_g TrèsGrand_N2000_S15_0.15_Hiver
+[13:52:16] done  feasibility_g TrèsGrand_N2000_S15_0.15_Hiver: BOUND J=None LB=None t=70.1s failures=0
+[13:52:16] start feasibility_g TrèsGrand_N2000_S18_0.15_Ete
+[13:52:55] done  feasibility_g TrèsGrand_N2000_S18_0.15_Ete: BOUND J=None LB=None t=37.2s failures=0
+[13:52:55] start feasibility_g TrèsGrand_N2000_S18_0.15_Hiver
+[13:53:21] done  feasibility_g TrèsGrand_N2000_S18_0.15_Hiver: BOUND J=None LB=None t=24.5s failures=0
+[13:53:21] start feasibility_g TrèsGrand_N2000_S12_0.20_Ete
+[13:53:57] done  feasibility_g TrèsGrand_N2000_S12_0.20_Ete: BOUND J=None LB=None t=33.9s failures=0
+[13:53:58] start feasibility_g TrèsGrand_N2000_S12_0.20_Hiver
+[13:59:00] done  feasibility_g TrèsGrand_N2000_S12_0.20_Hiver: BOUND J=None LB=None t=300.6s failures=0
+[13:59:00] start feasibility_g TrèsGrand_N2000_S18_0.20_Hiver
+[14:04:06] done  feasibility_g TrèsGrand_N2000_S18_0.20_Hiver: BOUND J=None LB=None t=304.8s failures=0
+[14:04:07] start feasibility_g TrèsGrand_N3000_S12_0.15_Ete
+[14:04:18] done  feasibility_g TrèsGrand_N3000_S12_0.15_Ete: BOUND J=None LB=None t=9.2s failures=0
+[14:04:18] start feasibility_g TrèsGrand_N3000_S12_0.15_Hiver
+[14:04:25] done  feasibility_g TrèsGrand_N3000_S12_0.15_Hiver: BOUND J=None LB=None t=4.8s failures=0
+[14:04:25] start feasibility_g TrèsGrand_N3000_S18_0.15_Ete
+[14:05:45] done  feasibility_g TrèsGrand_N3000_S18_0.15_Ete: BOUND J=None LB=None t=77.6s failures=0
+[14:05:45] start feasibility_g TrèsGrand_N3000_S18_0.15_Hiver
+[14:06:43] done  feasibility_g TrèsGrand_N3000_S18_0.15_Hiver: BOUND J=None LB=None t=56.4s failures=0
+[14:06:44] start feasibility_g TrèsGrand_N2000_S12_0.25_Ete
+[14:11:59] done  feasibility_g TrèsGrand_N2000_S12_0.25_Ete: BOUND J=None LB=None t=313.5s failures=0
+[14:12:00] start feasibility_g TrèsGrand_N2000_S12_0.25_Hiver
+[14:12:45] done  feasibility_g TrèsGrand_N2000_S12_0.25_Hiver: BOUND J=None LB=None t=42.5s failures=0
+[14:12:45] start feasibility_g TrèsGrand_N2000_S15_0.25_Ete
+[14:14:16] done  feasibility_g TrèsGrand_N2000_S15_0.25_Ete: BOUND J=None LB=None t=89.8s failures=0
+[14:14:17] start feasibility_g TrèsGrand_N2000_S18_0.25_Ete
+[14:14:41] done  feasibility_g TrèsGrand_N2000_S18_0.25_Ete: BOUND J=None LB=None t=22.8s failures=0
+[14:14:41] start feasibility_g TrèsGrand_N2000_S18_0.25_Hiver
+[14:14:52] done  feasibility_g TrèsGrand_N2000_S18_0.25_Hiver: BOUND J=None LB=None t=9.9s failures=0
+[14:14:53] start feasibility_g TrèsGrand_N3000_S12_0.20_Ete
+[14:15:00] done  feasibility_g TrèsGrand_N3000_S12_0.20_Ete: BOUND J=None LB=None t=5.6s failures=0
+[14:15:00] start feasibility_g TrèsGrand_N3000_S12_0.20_Hiver
+[14:15:05] done  feasibility_g TrèsGrand_N3000_S12_0.20_Hiver: BOUND J=None LB=None t=3.8s failures=0
+[14:15:06] start feasibility_g TrèsGrand_N3000_S18_0.20_Ete
+[14:16:56] done  feasibility_g TrèsGrand_N3000_S18_0.20_Ete: BOUND J=None LB=None t=109.0s failures=0
+[14:16:56] start feasibility_g TrèsGrand_N3000_S18_0.20_Hiver
+[14:18:10] done  feasibility_g TrèsGrand_N3000_S18_0.20_Hiver: BOUND J=None LB=None t=72.7s failures=0
+[14:18:11] start feasibility_g TrèsGrand_N4000_S12_0.15_Ete
+[14:19:28] done  feasibility_g TrèsGrand_N4000_S12_0.15_Ete: BOUND J=None LB=None t=76.0s failures=0
+[14:19:28] start feasibility_g TrèsGrand_N4000_S12_0.15_Hiver
+[14:20:30] done  feasibility_g TrèsGrand_N4000_S12_0.15_Hiver: BOUND J=None LB=None t=60.1s failures=0
+[14:20:30] start feasibility_g TrèsGrand_N4000_S15_0.15_Ete
+[14:22:41] done  feasibility_g TrèsGrand_N4000_S15_0.15_Ete: BOUND J=None LB=None t=129.7s failures=0
+[14:22:42] start feasibility_g TrèsGrand_N4000_S15_0.15_Hiver
+[14:23:43] done  feasibility_g TrèsGrand_N4000_S15_0.15_Hiver: BOUND J=None LB=None t=58.8s failures=0
+[14:23:43] start feasibility_g TrèsGrand_N4000_S18_0.15_Ete
+[14:24:48] done  feasibility_g TrèsGrand_N4000_S18_0.15_Ete: BOUND J=None LB=None t=63.2s failures=0
+[14:24:48] start feasibility_g TrèsGrand_N4000_S18_0.15_Hiver
+[14:26:08] done  feasibility_g TrèsGrand_N4000_S18_0.15_Hiver: BOUND J=None LB=None t=78.8s failures=0
+[14:26:09] start feasibility_g TrèsGrand_N3000_S12_0.25_Ete
+[14:26:17] done  feasibility_g TrèsGrand_N3000_S12_0.25_Ete: BOUND J=None LB=None t=6.8s failures=0
+[14:26:18] start feasibility_g TrèsGrand_N3000_S18_0.25_Ete
+[14:29:19] VEILLE détectée (142 s) : relance de ['TrèsGrand_N3000_S18_0.25_Ete']
+[14:29:21] start feasibility_g TrèsGrand_N3000_S18_0.25_Ete
+[14:32:56] done  feasibility_g TrèsGrand_N3000_S18_0.25_Ete: BOUND J=None LB=None t=212.4s failures=0
+[14:32:57] start feasibility_g TrèsGrand_N3000_S18_0.25_Hiver
+[14:36:07] VEILLE détectée (73 s) : relance de ['TrèsGrand_N3000_S18_0.25_Hiver']
+[14:36:08] start feasibility_g TrèsGrand_N3000_S18_0.25_Hiver
+[14:38:22] done  feasibility_g TrèsGrand_N3000_S18_0.25_Hiver: BOUND J=None LB=None t=131.2s failures=0
+[14:38:22] start feasibility_g TrèsGrand_N4000_S12_0.20_Ete
+[14:39:49] done  feasibility_g TrèsGrand_N4000_S12_0.20_Ete: BOUND J=None LB=None t=85.6s failures=0
+[14:39:49] start feasibility_g TrèsGrand_N4000_S15_0.20_Ete
+[14:41:25] done  feasibility_g TrèsGrand_N4000_S15_0.20_Ete: BOUND J=None LB=None t=94.6s failures=0
+[14:41:25] start feasibility_g TrèsGrand_N4000_S18_0.20_Ete
+[14:46:23] done  feasibility_g TrèsGrand_N4000_S18_0.20_Ete: BOUND J=None LB=None t=296.7s failures=0
+[14:46:24] start feasibility_g TrèsGrand_N4000_S18_0.20_Hiver
+[14:51:52] done  feasibility_g TrèsGrand_N4000_S18_0.20_Hiver: BOUND J=None LB=None t=327.2s failures=0
+[14:51:53] start feasibility_g TrèsGrand_N4000_S12_0.25_Ete
+[14:52:42] done  feasibility_g TrèsGrand_N4000_S12_0.25_Ete: BOUND J=None LB=None t=47.9s failures=0
+[14:52:43] start feasibility_g TrèsGrand_N4000_S15_0.25_Ete
+[15:07:31] VEILLE détectée (844 s) : relance de ['TrèsGrand_N4000_S15_0.25_Ete']
+[15:07:32] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:02] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[15:08:33] start feasibility_g TrèsGrand_N4000_S15_0.25_Ete
+[15:12:31] done  feasibility_g TrèsGrand_N4000_S15_0.25_Ete: BOUND J=None LB=None t=237.9s failures=0
+[15:12:32] start feasibility_g TrèsGrand_N4000_S18_0.25_Ete
+[15:18:01] done  feasibility_g TrèsGrand_N4000_S18_0.25_Ete: BOUND J=None LB=None t=328.1s failures=0
+=== fin

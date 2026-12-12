@@ -1,0 +1,501 @@
+=== E10 : 94 instances non résolues
+[12:38:08] start attack Moyen_N250_S4_0.15_Hiver
+[12:38:08] start attack Moyen_N250_S2_0.15_Ete
+[12:38:08] start attack Moyen_N250_S6_0.25_Hiver
+[12:40:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:40:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:40:40] done  attack Moyen_N250_S2_0.15_Ete: OPTIMAL J=196.41 LB=196.41 t=150.6s failures=0
+[12:41:40] done  attack Moyen_N250_S4_0.15_Hiver: OPTIMAL J=283.195 LB=283.195 t=210.5s failures=0
+[12:45:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:45:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:45:55] done  attack Moyen_N250_S6_0.25_Hiver: OPTIMAL J=461.669 LB=461.669 t=465.9s failures=0
+[12:48:08] start attack Moyen_N250_S4_0.20_Hiver
+[12:48:08] start attack Moyen_N250_S4_0.20_Ete
+[12:48:08] start attack Moyen_N250_S2_0.25_Hiver
+=== E10 : 91 instances non résolues
+workers = 2
+[12:48:13] start attack Moyen_N250_S4_0.20_Hiver
+[12:48:13] start attack Moyen_N250_S4_0.20_Ete
+[12:50:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:50:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:52:00] done  attack Moyen_N250_S4_0.20_Ete: OPTIMAL J=315.92 LB=315.92 t=225.3s failures=0
+[12:55:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:55:00] batterie 19 % (secteur) : aucun nouveau lancement
+[12:59:22] done  attack Moyen_N250_S4_0.20_Hiver: OPTIMAL J=336.922 LB=336.922 t=666.9s failures=0
+[12:59:55] start attack Moyen_N250_S2_0.25_Hiver
+[12:59:55] start attack Moyen_N250_S4_0.25_Hiver
+[13:05:00] batterie 18 % (secteur) : aucun nouveau lancement
+[13:05:00] batterie 18 % (secteur) : aucun nouveau lancement
+[13:29:57] done  attack Moyen_N250_S2_0.25_Hiver: FEASIBLE J=298.543 LB=297.592 t=1800.2s failures=1
+[13:29:57] done  attack Moyen_N250_S4_0.25_Hiver: FEASIBLE J=376.407 LB=369.938 t=1800.2s failures=2
+[13:29:58] start attack Moyen_N200_S2_0.15_Ete
+[13:29:58] start attack Moyen_N200_S2_0.20_Ete
+[13:30:04] erreur de licence sur Moyen_N200_S2_0.15_Ete : attente puis relance
+[13:30:04] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:33:38] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:34:08] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:34:38] erreur de licence sur Moyen_N200_S2_0.20_Ete : attente puis relance
+[13:34:39] VEILLE détectée (275 s) : relance de []
+[13:34:39] start attack Moyen_N200_S2_0.20_Ete
+[13:34:39] start attack Moyen_N200_S2_0.15_Ete
+[13:43:39] done  attack Moyen_N200_S2_0.15_Ete: OPTIMAL J=193.062 LB=193.062 t=534.9s failures=2
+[13:43:39] start attack Moyen_N250_S2_0.20_Hiver
+[13:44:29] done  attack Moyen_N200_S2_0.20_Ete: OPTIMAL J=204.876 LB=204.876 t=585.4s failures=2
+[13:44:30] start attack Moyen_N250_S2_0.15_Hiver
+[14:13:41] done  attack Moyen_N250_S2_0.20_Hiver: FEASIBLE J=243.252 LB=240.45 t=1800.1s failures=3
+[14:13:41] start attack Moyen_N250_S2_0.20_Ete
+[14:14:32] done  attack Moyen_N250_S2_0.15_Hiver: FEASIBLE J=234.536 LB=232.539 t=1800.2s failures=4
+[14:14:32] start attack Moyen_N250_S4_0.25_Ete
+[14:25:26] VEILLE détectée (450 s) : relance de ['Moyen_N250_S2_0.20_Ete', 'Moyen_N250_S4_0.25_Ete']
+[14:25:27] start attack Moyen_N250_S4_0.25_Ete
+[14:25:27] start attack Moyen_N250_S2_0.20_Ete
+[14:34:15] VEILLE détectée (479 s) : relance de ['Moyen_N250_S4_0.25_Ete', 'Moyen_N250_S2_0.20_Ete']
+[14:34:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:34:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:35:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:35:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:36:16] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:36:46] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:37:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:37:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:38:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:38:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:39:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:39:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:40:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:40:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:41:17] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:41:47] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:42:26] licence indisponible (schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - The target principal name is incorrect. (code 60, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:43:29] licence indisponible (Connection timed out after 10005 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:43:59] start attack Moyen_N250_S2_0.20_Ete
+[14:44:00] start attack Moyen_N250_S4_0.25_Ete
+[14:56:27] done  attack Moyen_N250_S2_0.20_Ete: OPTIMAL J=220.768 LB=220.768 t=745.5s failures=4
+[14:56:27] start attack Moyen_N250_S6_0.25_Ete
+[15:14:01] done  attack Moyen_N250_S4_0.25_Ete: FEASIBLE J=363.239 LB=359.432 t=1800.3s failures=5
+[15:14:02] start attack Moyen_N250_S6_0.15_Ete
+[15:20:12] done  attack Moyen_N250_S6_0.25_Ete: OPTIMAL J=485.513 LB=485.513 t=1422.9s failures=5
+[15:20:12] start attack Moyen_N250_S2_0.25_Ete
+[15:20:56] done  attack Moyen_N250_S6_0.15_Ete: OPTIMAL J=365.685 LB=365.685 t=413.0s failures=5
+[15:20:57] start attack Grand_N600_S9_0.15_Ete
+[15:25:00] batterie 25 % (sur batterie) : aucun nouveau lancement
+[15:25:00] batterie 25 % (sur batterie) : aucun nouveau lancement
+[15:30:00] batterie 18 % (sur batterie) : aucun nouveau lancement
+[15:30:00] batterie 18 % (sur batterie) : aucun nouveau lancement
+[15:35:00] batterie 13 % (sur batterie) : aucun nouveau lancement
+[15:35:00] batterie 13 % (sur batterie) : aucun nouveau lancement
+[15:40:00] batterie 7 % (sur batterie) : aucun nouveau lancement
+[15:40:00] batterie 7 % (sur batterie) : aucun nouveau lancement
+[16:07:07] VEILLE détectée (1554 s) : relance de ['Moyen_N250_S2_0.25_Ete', 'Grand_N600_S9_0.15_Ete']
+[16:07:08] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[17:49:41] start attack Grand_N600_S9_0.15_Ete
+[17:49:41] start attack Moyen_N250_S2_0.25_Ete
+[18:04:41] VEILLE détectée (895 s) : relance de ['Grand_N600_S9_0.15_Ete', 'Moyen_N250_S2_0.25_Ete']
+[18:04:42] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[18:06:33] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[18:07:04] start attack Moyen_N250_S2_0.25_Ete
+[18:07:04] start attack Grand_N600_S9_0.15_Ete
+[18:37:06] done  attack Moyen_N250_S2_0.25_Ete: FEASIBLE J=249.803 LB=244.03 t=1800.2s failures=6
+[18:37:07] start attack Grand_N600_S9_0.20_Hiver
+[18:37:19] done  attack Grand_N600_S9_0.15_Ete: FEASIBLE J=617.796 LB=612.216 t=1813.0s failures=7
+[18:37:19] start attack Grand_N600_S9_0.25_Ete
+[19:55:52] VEILLE détectée (3653 s) : relance de ['Grand_N600_S9_0.20_Hiver', 'Grand_N600_S9_0.25_Ete']
+[19:55:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:38:12] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:38:42] start attack Grand_N600_S9_0.25_Ete
+[20:38:43] start attack Grand_N600_S9_0.20_Hiver
+[20:53:07] VEILLE détectée (156 s) : relance de ['Grand_N600_S9_0.25_Ete', 'Grand_N600_S9_0.20_Hiver']
+[20:53:08] start attack Grand_N600_S9_0.20_Hiver
+[20:53:09] start attack Grand_N600_S9_0.25_Ete
+[21:23:18] done  attack Grand_N600_S9_0.25_Ete: FEASIBLE J=807.9 LB=801.946 t=1807.9s failures=8
+[21:23:19] start attack Grand_N700_S9_0.20_Hiver
+[21:23:49] done  attack Grand_N600_S9_0.20_Hiver: FEASIBLE J=750.334 LB=731.248 t=1838.5s failures=9
+[21:23:50] start attack Grand_N600_S9_0.25_Hiver
+[21:38:46] VEILLE détectée (363 s) : relance de ['Grand_N700_S9_0.20_Hiver', 'Grand_N600_S9_0.25_Hiver']
+[21:38:47] start attack Grand_N600_S9_0.25_Hiver
+[21:38:47] start attack Grand_N700_S9_0.20_Hiver
+[21:42:01] VEILLE détectée (56 s) : relance de ['Grand_N600_S9_0.25_Hiver', 'Grand_N700_S9_0.20_Hiver']
+[21:42:02] start attack Grand_N700_S9_0.20_Hiver
+[21:42:02] start attack Grand_N600_S9_0.25_Hiver
+[22:03:24] VEILLE détectée (1257 s) : relance de ['Grand_N700_S9_0.20_Hiver', 'Grand_N600_S9_0.25_Hiver']
+[22:03:25] start attack Grand_N600_S9_0.25_Hiver
+[22:03:25] start attack Grand_N700_S9_0.20_Hiver
+[22:04:08] VEILLE détectée (31 s) : relance de ['Grand_N600_S9_0.25_Hiver', 'Grand_N700_S9_0.20_Hiver']
+[22:04:09] start attack Grand_N700_S9_0.20_Hiver
+[22:04:09] start attack Grand_N600_S9_0.25_Hiver
+[22:16:02] VEILLE détectée (708 s) : relance de ['Grand_N700_S9_0.20_Hiver', 'Grand_N600_S9_0.25_Hiver']
+[22:16:03] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[22:18:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[22:18:56] start attack Grand_N600_S9_0.25_Hiver
+[22:18:56] start attack Grand_N700_S9_0.20_Hiver
+[22:49:01] done  attack Grand_N700_S9_0.20_Hiver: FEASIBLE J=889.717 LB=857.525 t=1803.3s failures=10
+[22:49:03] done  attack Grand_N600_S9_0.25_Hiver: FEASIBLE J=901.813 LB=865.685 t=1805.8s failures=11
+[23:25:00] batterie 20 % (sur batterie) : aucun nouveau lancement
+[10:50:00] batterie 11 % (sur batterie) : aucun nouveau lancement
+[11:00:00] batterie 9 % (secteur) : aucun nouveau lancement
+[11:28:20] start attack Grand_N500_S9_0.20_Hiver
+[11:28:20] start attack Grand_N500_S9_0.15_Hiver
+[11:58:24] done  attack Grand_N500_S9_0.15_Hiver: FEASIBLE J=589.677 LB=570.093 t=1802.1s failures=12
+[11:58:24] start attack Grand_N600_S9_0.15_Hiver
+[11:58:55] done  attack Grand_N500_S9_0.20_Hiver: FEASIBLE J=726.196 LB=696.398 t=1832.9s failures=13
+[11:58:55] start attack Grand_N700_S9_0.20_Ete
+[12:05:00] batterie 29 % (sur batterie) : aucun nouveau lancement
+[12:05:00] batterie 29 % (sur batterie) : aucun nouveau lancement
+[12:10:00] batterie 25 % (sur batterie) : aucun nouveau lancement
+[12:10:00] batterie 25 % (sur batterie) : aucun nouveau lancement
+[13:01:21] VEILLE détectée (2149 s) : relance de ['Grand_N600_S9_0.15_Hiver', 'Grand_N700_S9_0.20_Ete']
+[13:01:23] start attack Grand_N700_S9_0.20_Ete
+[13:01:23] start attack Grand_N600_S9_0.15_Hiver
+[13:09:10] VEILLE détectée (463 s) : relance de ['Grand_N700_S9_0.20_Ete', 'Grand_N600_S9_0.15_Hiver']
+[13:09:11] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:11:45] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:12:15] start attack Grand_N600_S9_0.15_Hiver
+[13:12:15] start attack Grand_N700_S9_0.20_Ete
+[13:42:22] done  attack Grand_N600_S9_0.15_Hiver: FEASIBLE J=657.138 LB=634.498 t=1804.1s failures=14
+[13:42:23] start attack Grand_N700_S9_0.25_Hiver
+[13:42:56] done  attack Grand_N700_S9_0.20_Ete: FEASIBLE J=800.246 LB=782.667 t=1837.6s failures=15
+[13:42:56] start attack Grand_N600_S9_0.20_Ete
+[14:10:00] batterie 27 % (sur batterie) : aucun nouveau lancement
+[14:10:00] batterie 27 % (sur batterie) : aucun nouveau lancement
+[14:12:34] done  attack Grand_N700_S9_0.25_Hiver: FEASIBLE J=1045.128 LB=987.107 t=1809.2s failures=16
+[14:13:13] done  attack Grand_N600_S9_0.20_Ete: FEASIBLE J=733.61 LB=703.914 t=1815.5s failures=17
+[14:24:14] start attack Grand_N700_S9_0.15_Hiver
+[14:24:14] start attack Grand_N700_S9_0.25_Ete
+[14:54:18] done  attack Grand_N700_S9_0.25_Ete: FEASIBLE J=952.94 LB=909.846 t=1802.9s failures=18
+[14:54:19] start attack Grand_N700_S9_0.15_Ete
+[14:54:37] done  attack Grand_N700_S9_0.15_Hiver: FEASIBLE J=736.112 LB=696.852 t=1821.1s failures=19
+[14:54:37] start attack Grand_N600_S6_0.20_Ete
+[15:24:22] done  attack Grand_N700_S9_0.15_Ete: FEASIBLE J=723.485 LB=685.955 t=1801.4s failures=20
+[15:24:22] start attack Grand_N500_S6_0.15_Ete
+[15:25:19] done  attack Grand_N600_S6_0.20_Ete: FEASIBLE J=614.672 LB=593.164 t=1840.3s failures=21
+[15:25:19] start attack Grand_N500_S6_0.20_Hiver
+[15:36:30] done  attack Grand_N500_S6_0.15_Ete: OPTIMAL J=451.868 LB=451.867 t=726.1s failures=21
+[15:36:30] start attack Grand_N500_S6_0.15_Hiver
+[16:08:25] VEILLE détectée (1019 s) : relance de ['Grand_N500_S6_0.20_Hiver', 'Grand_N500_S6_0.15_Hiver']
+[16:08:27] start attack Grand_N500_S6_0.15_Hiver
+[16:08:27] start attack Grand_N500_S6_0.20_Hiver
+[16:09:05] VEILLE détectée (34 s) : relance de ['Grand_N500_S6_0.15_Hiver', 'Grand_N500_S6_0.20_Hiver']
+[16:09:06] start attack Grand_N500_S6_0.20_Hiver
+[16:09:06] start attack Grand_N500_S6_0.15_Hiver
+[16:39:18] done  attack Grand_N500_S6_0.15_Hiver: FEASIBLE J=492.007 LB=486.57 t=1809.7s failures=22
+[16:39:19] start attack Grand_N600_S6_0.25_Hiver
+[16:39:25] done  attack Grand_N500_S6_0.20_Hiver: FEASIBLE J=567.795 LB=563.228 t=1816.8s failures=23
+[16:39:26] start attack Grand_N500_S6_0.25_Hiver
+[17:09:21] done  attack Grand_N600_S6_0.25_Hiver: FEASIBLE J=785.074 LB=755.007 t=1800.5s failures=24
+[17:09:30] done  attack Grand_N500_S6_0.25_Hiver: FEASIBLE J=709.141 LB=685.114 t=1802.9s failures=25
+[17:35:00] batterie 19 % (sur batterie) : aucun nouveau lancement
+[17:45:00] batterie 16 % (sur batterie) : aucun nouveau lancement
+[20:40:00] batterie 11 % (sur batterie) : aucun nouveau lancement
+[21:20:00] batterie 8 % (secteur) : aucun nouveau lancement
+[21:30:00] batterie 15 % (secteur) : aucun nouveau lancement
+[21:35:35] start attack Grand_N700_S6_0.25_Hiver
+[21:35:35] start attack Grand_N600_S6_0.15_Hiver
+[21:35:38] erreur de licence sur Grand_N700_S6_0.25_Hiver : attente puis relance
+[21:35:38] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:36:08] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:36:38] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:37:08] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:37:38] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:45:44] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:46:14] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:46:44] erreur de licence sur Grand_N600_S6_0.15_Hiver : attente puis relance
+[21:46:45] VEILLE détectée (667 s) : relance de []
+[21:55:00] batterie 19 % (sur batterie) : aucun nouveau lancement
+[22:05:00] batterie 17 % (sur batterie) : aucun nouveau lancement
+[22:15:00] batterie 16 % (sur batterie) : aucun nouveau lancement
+[23:20:00] batterie 5 % (sur batterie) : aucun nouveau lancement
+[12:41:19] start attack Grand_N600_S6_0.15_Hiver
+[12:41:19] start attack Grand_N700_S6_0.25_Hiver
+[12:41:21] erreur de licence sur Grand_N600_S6_0.15_Hiver : attente puis relance
+[12:41:21] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:41:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:42:21] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:42:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:43:21] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:43:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:44:21] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:44:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:45:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:45:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:46:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:46:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:47:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:47:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:48:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:48:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:49:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:49:52] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:50:22] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:50:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:51:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:51:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:52:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:52:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:53:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:53:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:54:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:54:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:55:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:55:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:56:23] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:56:53] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:57:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:57:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:58:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:58:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:59:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[12:59:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:00:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:00:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:01:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:01:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:02:24] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:02:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:03:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:03:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:04:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:04:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:05:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:05:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:06:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:06:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:07:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:07:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:08:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:08:55] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:09:25] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:09:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:10:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:10:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:11:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:11:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:12:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:12:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:13:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:13:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:14:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:14:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:15:26] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:15:56] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:16:27] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[13:16:57] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[14:46:10] erreur de licence sur Grand_N700_S6_0.25_Hiver : attente puis relance
+[14:46:11] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[18:17:34] VEILLE détectée (20173 s) : relance de []
+[18:17:34] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[18:18:05] start attack Grand_N700_S6_0.25_Hiver
+[18:18:05] start attack Grand_N600_S6_0.15_Hiver
+[18:48:17] done  attack Grand_N600_S6_0.15_Hiver: FEASIBLE J=574.227 LB=551.207 t=1809.6s failures=26
+[18:48:18] start attack Grand_N700_S6_0.20_Hiver
+[18:48:18] done  attack Grand_N700_S6_0.25_Hiver: FEASIBLE J=875.989 LB=828.01 t=1810.4s failures=27
+[18:48:18] start attack Grand_N600_S6_0.20_Hiver
+[19:18:26] done  attack Grand_N700_S6_0.20_Hiver: FEASIBLE J=722.503 LB=693.826 t=1803.2s failures=28
+[19:18:34] done  attack Grand_N600_S6_0.20_Hiver: FEASIBLE J=692.925 LB=657.589 t=1811.3s failures=29
+[19:25:00] batterie 26 % (sur batterie) : aucun nouveau lancement
+[19:35:00] batterie 24 % (sur batterie) : aucun nouveau lancement
+[20:30:00] batterie 13 % (sur batterie) : aucun nouveau lancement
+[20:40:00] batterie 11 % (sur batterie) : aucun nouveau lancement
+[20:50:00] batterie 10 % (sur batterie) : aucun nouveau lancement
+[19:15:54] start attack Grand_N500_S6_0.20_Ete
+[19:15:54] start attack Grand_N600_S6_0.25_Ete
+[19:46:05] done  attack Grand_N600_S6_0.25_Ete: FEASIBLE J=693.732 LB=669.932 t=1805.1s failures=30
+[19:46:05] start attack Grand_N700_S6_0.15_Hiver
+[19:46:23] done  attack Grand_N500_S6_0.20_Ete: FEASIBLE J=545.908 LB=537.141 t=1823.6s failures=31
+[19:46:24] start attack Grand_N500_S6_0.25_Ete
+[20:16:26] done  attack Grand_N500_S6_0.25_Ete: FEASIBLE J=624.3 LB=600.114 t=1801.1s failures=32
+[20:16:27] start attack Grand_N600_S6_0.15_Ete
+[20:16:34] done  attack Grand_N700_S6_0.15_Hiver: FEASIBLE J=634.716 LB=601.717 t=1827.3s failures=33
+[20:16:35] start attack Grand_N700_S6_0.20_Ete
+[20:46:31] done  attack Grand_N600_S6_0.15_Ete: FEASIBLE J=526.935 LB=514.205 t=1803.1s failures=34
+[20:46:32] start attack Grand_N700_S6_0.15_Ete
+[20:46:37] done  attack Grand_N700_S6_0.20_Ete: FEASIBLE J=716.627 LB=667.717 t=1801.1s failures=35
+[20:46:37] start attack Grand_N700_S6_0.25_Ete
+[20:57:55] erreur de licence sur Grand_N700_S6_0.15_Ete : attente puis relance
+[20:58:36] licence indisponible (Connection timed out after 10002 milliseconds (code 28, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[20:59:07] VEILLE détectée (72 s) : relance de ['Grand_N700_S6_0.25_Ete']
+[20:59:08] start attack Grand_N700_S6_0.25_Ete
+[20:59:08] start attack Grand_N700_S6_0.15_Ete
+[21:33:34] VEILLE détectée (2065 s) : relance de ['Grand_N700_S6_0.25_Ete', 'Grand_N700_S6_0.15_Ete']
+[21:33:35] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[21:40:16] start attack Grand_N700_S6_0.15_Ete
+[21:40:16] start attack Grand_N700_S6_0.25_Ete
+[22:10:21] done  attack Grand_N700_S6_0.15_Ete: FEASIBLE J=574.112 LB=557.214 t=1803.3s failures=36
+[22:10:22] start attack Grand_N500_S3_0.15_Hiver
+[22:10:35] done  attack Grand_N700_S6_0.25_Ete: PARTIAL J=None LB=747.969 t=1816.9s failures=37
+[22:10:35] start attack Grand_N600_S3_0.15_Hiver
+[22:30:00] batterie 19 % (secteur) : aucun nouveau lancement
+[22:30:00] batterie 19 % (secteur) : aucun nouveau lancement
+[22:35:00] batterie 18 % (secteur) : aucun nouveau lancement
+[22:35:00] batterie 18 % (secteur) : aucun nouveau lancement
+[22:40:00] batterie 16 % (secteur) : aucun nouveau lancement
+[22:40:00] batterie 16 % (secteur) : aucun nouveau lancement
+[22:40:27] done  attack Grand_N500_S3_0.15_Hiver: FEASIBLE J=418.916 LB=402.001 t=1803.9s failures=38
+[22:41:17] done  attack Grand_N600_S3_0.15_Hiver: FEASIBLE J=415.584 LB=396.723 t=1840.2s failures=39
+[22:44:25] start attack Grand_N600_S3_0.25_Ete
+[22:44:25] start attack Grand_N600_S3_0.20_Ete
+[22:50:00] batterie 19 % (secteur) : aucun nouveau lancement
+[22:50:00] batterie 19 % (secteur) : aucun nouveau lancement
+[22:55:00] batterie 19 % (secteur) : aucun nouveau lancement
+[22:55:00] batterie 19 % (secteur) : aucun nouveau lancement
+[23:00:00] batterie 18 % (secteur) : aucun nouveau lancement
+[23:00:00] batterie 18 % (secteur) : aucun nouveau lancement
+[23:05:00] batterie 16 % (secteur) : aucun nouveau lancement
+[23:05:00] batterie 16 % (secteur) : aucun nouveau lancement
+[23:10:00] batterie 15 % (secteur) : aucun nouveau lancement
+[23:10:00] batterie 15 % (secteur) : aucun nouveau lancement
+[23:14:35] done  attack Grand_N600_S3_0.20_Ete: FEASIBLE J=461.668 LB=430.041 t=1809.1s failures=40
+[23:15:00] batterie 15 % (secteur) : aucun nouveau lancement
+[23:15:00] batterie 15 % (secteur) : aucun nouveau lancement
+[23:15:02] done  attack Grand_N600_S3_0.25_Ete: FEASIBLE J=484.128 LB=466.003 t=1835.9s failures=41
+[23:19:43] start attack Grand_N500_S3_0.15_Ete
+[23:19:43] start attack Grand_N700_S3_0.15_Ete
+[23:25:00] batterie 19 % (secteur) : aucun nouveau lancement
+[23:25:00] batterie 19 % (secteur) : aucun nouveau lancement
+[23:30:00] batterie 19 % (secteur) : aucun nouveau lancement
+[23:30:00] batterie 19 % (secteur) : aucun nouveau lancement
+[23:35:00] batterie 18 % (secteur) : aucun nouveau lancement
+[23:35:00] batterie 18 % (secteur) : aucun nouveau lancement
+[23:40:00] batterie 17 % (secteur) : aucun nouveau lancement
+[23:40:00] batterie 17 % (secteur) : aucun nouveau lancement
+[23:45:00] batterie 16 % (secteur) : aucun nouveau lancement
+[23:45:00] batterie 16 % (secteur) : aucun nouveau lancement
+[23:49:51] done  attack Grand_N500_S3_0.15_Ete: FEASIBLE J=395.044 LB=374.375 t=1804.1s failures=42
+[23:49:54] done  attack Grand_N700_S3_0.15_Ete: FEASIBLE J=406.198 LB=388.646 t=1806.9s failures=43
+[23:50:00] batterie 16 % (secteur) : aucun nouveau lancement
+[23:54:02] start attack Grand_N600_S3_0.15_Ete
+[23:54:02] start attack Grand_N500_S3_0.25_Ete
+[00:00:00] batterie 19 % (secteur) : aucun nouveau lancement
+[00:00:00] batterie 19 % (secteur) : aucun nouveau lancement
+[00:05:00] batterie 19 % (secteur) : aucun nouveau lancement
+[00:05:00] batterie 19 % (secteur) : aucun nouveau lancement
+[00:10:00] batterie 18 % (secteur) : aucun nouveau lancement
+[00:10:00] batterie 18 % (secteur) : aucun nouveau lancement
+[00:15:00] batterie 17 % (secteur) : aucun nouveau lancement
+[00:15:00] batterie 17 % (secteur) : aucun nouveau lancement
+[00:20:00] batterie 16 % (secteur) : aucun nouveau lancement
+[00:20:00] batterie 16 % (secteur) : aucun nouveau lancement
+[00:24:34] done  attack Grand_N600_S3_0.15_Ete: FEASIBLE J=404.553 LB=382.879 t=1831.1s failures=44
+[00:24:39] done  attack Grand_N500_S3_0.25_Ete: FEASIBLE J=481.831 LB=451.408 t=1835.6s failures=45
+[00:27:24] start attack Grand_N500_S3_0.20_Ete
+[00:27:24] start attack Grand_N500_S3_0.20_Hiver
+[00:57:28] done  attack Grand_N500_S3_0.20_Ete: FEASIBLE J=483.0 LB=425.771 t=1802.3s failures=46
+[00:57:29] start attack Grand_N500_S3_0.25_Hiver
+[00:57:37] done  attack Grand_N500_S3_0.20_Hiver: PARTIAL J=None LB=518.452 t=1811.8s failures=47
+[00:57:38] start attack Grand_N600_S3_0.20_Hiver
+[02:07:11] VEILLE détectée (3636 s) : relance de ['Grand_N500_S3_0.25_Hiver', 'Grand_N600_S3_0.20_Hiver']
+[02:07:13] start attack Grand_N600_S3_0.20_Hiver
+[02:07:13] start attack Grand_N500_S3_0.25_Hiver
+[03:10:41] VEILLE détectée (3806 s) : relance de ['Grand_N600_S3_0.20_Hiver', 'Grand_N500_S3_0.25_Hiver']
+[03:10:46] start attack Grand_N500_S3_0.25_Hiver
+[03:10:46] start attack Grand_N600_S3_0.20_Hiver
+[08:44:20] VEILLE détectée (20012 s) : relance de ['Grand_N500_S3_0.25_Hiver', 'Grand_N600_S3_0.20_Hiver']
+[08:44:23] start attack Grand_N600_S3_0.20_Hiver
+[08:44:23] start attack Grand_N500_S3_0.25_Hiver
+[09:49:51] VEILLE détectée (3922 s) : relance de ['Grand_N600_S3_0.20_Hiver', 'Grand_N500_S3_0.25_Hiver']
+[09:49:51] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[10:33:54] licence indisponible (Could not resolve host: token.gurobi.com (code 6, command POST https://token.gurobi.com/api/v1/tokens)), nouvel essai dans 30 s
+[10:34:35] start attack Grand_N500_S3_0.25_Hiver
+[10:34:35] start attack Grand_N600_S3_0.20_Hiver
+[11:04:49] done  attack Grand_N600_S3_0.20_Hiver: PARTIAL J=None LB=617.881 t=1812.6s failures=48
+[11:04:50] start attack Grand_N700_S3_0.20_Ete
+[11:04:50] done  attack Grand_N500_S3_0.25_Hiver: PARTIAL J=None LB=583.462 t=1812.9s failures=49
+[11:04:50] start attack Grand_N700_S3_0.25_Ete
+=== E10 [saumon] : 12 instances non résolues
+workers = 4 (saumon, x86_64, Python 3.14.3)
+[11:04:57] start attack Grand_N700_S3_0.20_Ete
+[11:04:57] start attack TrèsGrand_N2000_S18_0.15_Hiver
+[11:04:57] start attack TrèsGrand_N3000_S18_0.15_Hiver
+[11:04:57] start attack TrèsGrand_N3000_S18_0.20_Ete
+[11:35:08] done  attack Grand_N700_S3_0.20_Ete: FEASIBLE J=500.725 LB=445.161 t=1809.2s failures=1
+[11:35:08] start attack TrèsGrand_N4000_S18_0.15_Hiver
+[11:35:14] done  attack TrèsGrand_N2000_S18_0.15_Hiver: FEASIBLE J=1890.516 LB=1761.378 t=1815.7s failures=2
+[11:35:15] start attack TrèsGrand_N4000_S18_0.25_Ete
+[11:35:34] done  attack TrèsGrand_N3000_S18_0.20_Ete: PARTIAL J=None LB=2380.739 t=1836.2s failures=3
+[11:35:35] start attack TrèsGrand_N4000_S15_0.15_Ete
+[11:35:40] done  attack TrèsGrand_N3000_S18_0.15_Hiver: PARTIAL J=None LB=2240.515 t=1841.2s failures=4
+[11:35:40] start attack TrèsGrand_N4000_S15_0.25_Ete
+[12:05:45] done  attack TrèsGrand_N4000_S15_0.25_Ete: PARTIAL J=None LB=2711.333 t=1803.7s failures=5
+[12:05:46] start attack TrèsGrand_N2000_S12_0.20_Ete
+=== E10 [saumon] : 12 instances non résolues
+workers = 4 (saumon, x86_64, Python 3.14.3)
+[12:11:53] start attack TrèsGrand_N4000_S18_0.15_Hiver
+[12:11:53] start attack TrèsGrand_N4000_S18_0.25_Ete
+[12:11:53] start attack TrèsGrand_N4000_S15_0.15_Ete
+[12:11:53] start attack TrèsGrand_N2000_S12_0.20_Ete
+[12:42:35] done  attack TrèsGrand_N2000_S12_0.20_Ete: PARTIAL J=None LB=1553.301 t=1840.2s failures=6
+[12:42:35] start attack TrèsGrand_N3000_S12_0.15_Hiver
+[12:47:26] done  attack TrèsGrand_N4000_S18_0.25_Ete: PARTIAL J=None LB=3059.051 t=2130.4s failures=7
+[12:47:27] start attack TrèsGrand_N4000_S12_0.15_Ete
+[12:50:34] done  attack TrèsGrand_N4000_S15_0.15_Ete: PARTIAL J=None LB=2025.292 t=2318.6s failures=8
+[12:50:34] start attack TrèsGrand_N4000_S12_0.25_Ete
+[12:51:23] done  attack TrèsGrand_N4000_S18_0.15_Hiver: KILLED J=None LB=None t=2370.3s failures=9
+[13:12:47] done  attack TrèsGrand_N3000_S12_0.15_Hiver: PARTIAL J=None LB=1825.065 t=1810.4s failures=10
+[13:21:26] done  attack TrèsGrand_N4000_S12_0.15_Ete: PARTIAL J=None LB=1776.299 t=2037.6s failures=11
+[13:25:29] done  attack TrèsGrand_N4000_S12_0.25_Ete: PARTIAL J=None LB=2408.995 t=2093.1s failures=12
+=== fin
+=== E10 [truite] : 11 instances non résolues
+workers = 4 (truite, x86_64, Python 3.14.3)
+[10:56:01] start attack Grand_N700_S3_0.25_Ete
+[10:56:01] start attack TrèsGrand_N2000_S18_0.20_Hiver
+[10:56:01] start attack TrèsGrand_N2000_S18_0.25_Ete
+[10:56:01] start attack TrèsGrand_N3000_S18_0.20_Hiver
+[11:26:14] done  attack TrèsGrand_N2000_S18_0.20_Hiver: PARTIAL J=None LB=2110.683 t=1811.2s failures=1
+[11:26:14] start attack TrèsGrand_N3000_S18_0.25_Ete
+[11:26:17] done  attack TrèsGrand_N2000_S18_0.25_Ete: PARTIAL J=None LB=2260.388 t=1814.2s failures=2
+[11:26:17] start attack TrèsGrand_N2000_S15_0.15_Hiver
+[11:26:36] done  attack Grand_N700_S3_0.25_Ete: FEASIBLE J=574.893 LB=522.455 t=1833.9s failures=3
+[11:26:37] start attack TrèsGrand_N4000_S15_0.15_Hiver
+[11:28:27] done  attack TrèsGrand_N3000_S18_0.20_Hiver: PARTIAL J=None LB=2760.692 t=1943.8s failures=4
+[11:28:27] start attack TrèsGrand_N2000_S12_0.15_Ete
+[11:56:36] done  attack TrèsGrand_N2000_S15_0.15_Hiver: PARTIAL J=None LB=1646.208 t=1818.1s failures=5
+[11:56:37] start attack TrèsGrand_N2000_S12_0.20_Hiver
+[11:56:56] done  attack TrèsGrand_N3000_S18_0.25_Ete: PARTIAL J=None LB=2698.373 t=1840.2s failures=6
+[11:56:56] start attack TrèsGrand_N2000_S12_0.25_Ete
+[11:59:09] done  attack TrèsGrand_N2000_S12_0.15_Ete: PARTIAL J=None LB=1379.887 t=1840.1s failures=7
+[11:59:09] start attack TrèsGrand_N3000_S12_0.25_Ete
+[11:59:12] done  attack TrèsGrand_N3000_S12_0.25_Ete: ERROR J=None LB=None t=0.0s failures=8
+[12:06:07] done  attack TrèsGrand_N4000_S15_0.15_Hiver: KILLED J=None LB=None t=2370.5s failures=9
+=== E10 [truite] : 16 instances non résolues
+workers = 4 (truite, x86_64, Python 3.14.3)
+[12:12:14] start attack TrèsGrand_N2000_S12_0.20_Hiver
+[12:12:14] start attack TrèsGrand_N2000_S12_0.25_Ete
+[12:12:14] start attack TrèsGrand_N3000_S12_0.25_Ete
+[12:12:14] start attack TrèsGrand_N4000_S18_0.20_Ete
+[12:42:46] done  attack TrèsGrand_N3000_S12_0.25_Ete: FEASIBLE J=2531.786 LB=2114.789 t=1831.2s failures=9
+[12:42:47] start attack TrèsGrand_N3000_S12_0.15_Ete
+[12:42:56] done  attack TrèsGrand_N2000_S12_0.20_Hiver: PARTIAL J=None LB=1930.161 t=1840.2s failures=10
+[12:42:56] done  attack TrèsGrand_N2000_S12_0.25_Ete: PARTIAL J=None LB=1840.487 t=1840.1s failures=11
+[12:42:56] start attack TrèsGrand_N3000_S12_0.20_Ete
+[12:42:56] start attack TrèsGrand_N4000_S12_0.20_Ete
+[12:44:03] done  attack TrèsGrand_N4000_S18_0.20_Ete: PARTIAL J=None LB=2730.036 t=1907.3s failures=12
+[12:44:03] start attack TrèsGrand_N4000_S15_0.20_Ete
+[13:12:51] done  attack TrèsGrand_N3000_S12_0.15_Ete: FEASIBLE J=1830.903 LB=1581.717 t=1802.7s failures=13
+[13:13:20] done  attack TrèsGrand_N3000_S12_0.20_Ete: FEASIBLE J=2069.456 LB=1839.964 t=1822.5s failures=14
+[13:13:38] done  attack TrèsGrand_N4000_S12_0.20_Ete: PARTIAL J=None LB=2046.821 t=1840.2s failures=15
+[13:14:45] done  attack TrèsGrand_N4000_S15_0.20_Ete: PARTIAL J=None LB=2357.759 t=1840.2s failures=16
+=== fin
+=== E10 [raie] : 11 instances non résolues
+workers = 4 (raie, x86_64, Python 3.14.3)
+[10:58:36] start attack TrèsGrand_N2000_S18_0.15_Ete
+[10:58:36] start attack TrèsGrand_N3000_S18_0.15_Ete
+[10:58:36] start attack TrèsGrand_N2000_S18_0.25_Hiver
+[10:58:36] start attack TrèsGrand_N4000_S18_0.15_Ete
+[11:28:39] done  attack TrèsGrand_N2000_S18_0.15_Ete: PARTIAL J=None LB=1694.779 t=1801.1s failures=1
+[11:28:39] start attack TrèsGrand_N4000_S18_0.20_Ete
+[11:28:49] done  attack TrèsGrand_N2000_S18_0.25_Hiver: FEASIBLE J=2608.843 LB=2395.529 t=1811.8s failures=2
+[11:28:50] start attack TrèsGrand_N2000_S15_0.25_Ete
+[11:29:18] done  attack TrèsGrand_N3000_S18_0.15_Ete: PARTIAL J=None LB=2033.024 t=1840.2s failures=3
+[11:29:18] start attack TrèsGrand_N4000_S15_0.20_Ete
+[11:35:09] done  attack TrèsGrand_N4000_S18_0.15_Ete: FEASIBLE J=2723.45 LB=2247.046 t=2191.2s failures=4
+[11:35:10] start attack TrèsGrand_N2000_S12_0.15_Hiver
+[11:58:51] done  attack TrèsGrand_N2000_S15_0.25_Ete: PARTIAL J=None LB=2078.752 t=1800.4s failures=5
+[11:58:52] start attack TrèsGrand_N3000_S12_0.15_Ete
+[11:58:53] done  attack TrèsGrand_N4000_S18_0.20_Ete: ERROR J=None LB=None t=0.0s failures=6
+[11:58:54] start attack TrèsGrand_N3000_S12_0.20_Ete
+[11:58:55] done  attack TrèsGrand_N3000_S12_0.15_Ete: ERROR J=None LB=None t=0.0s failures=7
+[11:58:55] start attack TrèsGrand_N4000_S12_0.20_Ete
+[11:58:56] done  attack TrèsGrand_N3000_S12_0.20_Ete: ERROR J=None LB=None t=0.0s failures=8
+[11:58:57] done  attack TrèsGrand_N4000_S12_0.20_Ete: ERROR J=None LB=None t=0.0s failures=9
+[11:59:08] done  attack TrèsGrand_N4000_S15_0.20_Ete: ERROR J=None LB=None t=0.0s failures=10
+[12:05:36] done  attack TrèsGrand_N2000_S12_0.15_Hiver: FEASIBLE J=1625.856 LB=1522.412 t=1825.3s failures=11
+=== fin

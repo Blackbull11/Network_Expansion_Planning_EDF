@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Graph Voronoi + Steiner. Free: no limit enforced; stopped: each feeder stops before its first violation.}
+\label{tab:voronoi}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Class & Inst. & Free: valid & Free: viol./inst. & Stopped: full & Stopped: cov. (\%) \\
+\midrule
+Small & 54 & 17 & 1.1 & 41 & 97.8 \\
+Medium & 50 & 2 & 3.0 & 19 & 93.8 \\
+Large & 49 & 0 & 8.3 & 0 & 83.2 \\
+Very large & 37 & 0 & 34.4 & 0 & 77.2 \\
+\bottomrule
+\end{tabular}}
+\end{table}

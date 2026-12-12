@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\footnotesize
+\caption{Formulations on the 190 instances, smallest first (900\,s, 3 threads, campaign stopped after 5 time limits).}
+\label{tab:formulations}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Run & Opt. & Med. time (s) & Max $|V^c|$ & Gap (\%) \\
+\midrule
+Feeder-indexed (P0) & 18 & 13 & 229.7 & 12 & 6.5 \\
+P0 + Voronoi start & 18 & 13 & 255.6 & 12 & 7.6 \\
+Compact (P1) & 79 & 74 & 4.8 & 38 & 1.5 \\
+P1 + Voronoi start & 79 & 74 & 5.8 & 38 & 1.4 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\parbox{\linewidth}{\scriptsize Gap: median final gap of the runs stopped by the time limit.}
+\end{table}

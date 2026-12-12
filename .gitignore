@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Rebuilt by `python -m nep.common` (index.json is kept: the analysis reads it)
+cache/*
+!cache/index.json
+
+# Rebuilt by `python -m experiments.analyze` (internal French report and its figures)
+experiments/figures/
+experiments/RAPPORT.md
+experiments/FICHES_E10.md
+
+# LaTeX build products (the generated tables/, figures/ and macros.tex are kept)
+paper/build/
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.pdf
+
+# Gurobi
+gurobi.log
+*.lic
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
