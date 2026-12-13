@@ -2,18 +2,27 @@
 
 We formulated the simplified distribution network expansion planning problem as a Steiner forest with feeder
 budgets, showed that its feasibility is strongly NP-complete, and replaced the feeder-indexed reference model
-by a compact model that tracks the downstream length and power of each arc. The decisive ingredient for proofs
-is the bound, not the networks: directed cuts with back cuts bring the root within a few percent of the
-optimum, after which a standard branch-and-cut proves all small and \OptM of the \CandM medium instances. With
-a cheap infeasibility screen, a heuristic portfolio and LNS exchanging networks with the solver, every
-instance of the benchmark, up to \MaxNodes nodes, receives an infeasibility proof, a network with a certified
-gap or, on \TotPART instances, a partial network without any violation.
+by a compact model that tracks the downstream length and power of each arc. What decides whether an instance can
+be proved optimal is the bound, not the network: heuristics and the solver find good networks within seconds,
+while the root bound only gets within a few percent of the optimum once back cuts are added. With them, all
+small instances, \OptM of the \CandM medium instances and \OptL large one are proved optimal. A simple counting
+argument on the degree of the sources proves \NbInfNew instances infeasible that pass the simpler reach and
+aggregate-power tests. Every
+other instance of the benchmark, up to \MaxNodes nodes, receives either a complete network with a certified gap
+(median \GapL\% on large and \GapXL\% on very large instances) or, on \TotPART instances, a partial network
+without any violation.
 
-Three directions follow. A branch-cut-and-price whose pricing uses directed cuts would bring the stronger
-feeder-based bound to the instances where the compact bound stalls. Regional Lagrangian bounds would give
-meaningful certificates on very large instances, where the global root does not finish. Finally, the
-power--distance budget can be embedded in \PC as a third downstream flow, which would make the networks
-directly compliant with the full reference model.
+A first, simple step would be to run phase~1 with back cuts and the same time limit for every class: it would
+separate the effect of the stronger cuts from that of the extra time, which our two phases mix. Beyond that, we
+see four directions to go further. A branch-cut-and-price, as for the CMST~\cite{Uchoa2008}, whose pricing uses
+directed cuts would bring the stronger feeder-based bound to the medium instances where the compact bound
+stalls. Regional Lagrangian bounds could give better certificates on very large instances, where the global
+root is expensive. On the instances that only have a partial network, a lexicographic objective, first serving
+as many prosumers as possible and then minimising the length, obtained in \PC by relaxing $x(\din(v))=1$ to
+$x(\din(v))\le1$ with a penalty, would turn a partial network into a result with a bound; an upper bound on the
+number of served prosumers below $|\Vc|$ would even prove the instance infeasible. Finally, the power--distance
+budget fits in \PC as a third downstream flow and the per-line power as a cap on $M^\pm_a$, which would make
+the networks respect every limit of the instance files.
 
 \ifdefined\usingieee
 \section*{Acknowledgment}

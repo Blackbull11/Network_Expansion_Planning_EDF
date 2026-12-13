@@ -1,0 +1,3 @@
+# Line endings of the launchers, whatever the git settings of the clone
+*.bat text eol=crlf
+*.sh  text eol=lf

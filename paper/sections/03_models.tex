@@ -15,8 +15,9 @@ flow $f_a^\kappa$ sends one unit from $s_\kappa$ to each prosumer of $\kappa$:
 & \textstyle f^\kappa(\dout(s_\kappa)) = \sum_v y_v^\kappa\\
 & f^\kappa(\din(v))-f^\kappa(\dout(v)) = y_v^\kappa\quad (v\in\Vc\cup\Vt)
 \end{align*}
-with $y^\kappa_v=0$ on transshipment nodes, $z^\kappa(\din(v))\le1$ and the arc-coupling inequalities of the
-reference model; node-disjointness is imposed by $\sum_\kappa z^\kappa(\din(v))\le1$. We use the absolute value
+with $y^\kappa_v=0$ on transshipment nodes, $z^\kappa(\din(v))\le1$, and $z^\kappa_{(u,v)}\le z^\kappa(\din(u))$
+for $u\ne s_\kappa$ (an arc of $\kappa$ leaves a node that $\kappa$ reaches); node-disjointness is imposed by
+$\sum_\kappa z^\kappa(\din(v))\le1$. We use the absolute value
 of \cref{sec:problem} for the power budget.
 
 \PO has $\Theta(|C|\,|A|)$ variables: with $8$ feeders per source, a 9-source instance holds 72 copies of the
@@ -38,24 +39,29 @@ $a=(i,j)$, the total length $g_a$ and the net power $p_a$ of the subtree beyond 
 \end{align}
 with $x\in\{0,1\}^A$, $g\ge0$ and $p$ free. On a head arc $(s,h)$, $U_a=\Lmax$ and $M^\pm_a=\Pmax$: these are
 exactly the feeder budgets. Elsewhere $U_a$ and $M^\pm_a$ are the largest values reachable from any source
-(below).
+(below). Since $p_a$ is the power that flows through the line of $a$, capping $M^\pm_a$ at $\Pmax$ on every
+arc would impose the per-line limit discussed in \cref{sec:problem}; we keep the feeder budget (iii).
 
 \begin{proposition}\label{prop:exact}
 The feasible solutions of \PC are exactly the feasible networks, oriented away from their sources, with the
 same cost.
 \end{proposition}
-\begin{proof}[Proof (sketch)]
-Let $x$ be feasible. By \eqref{c:in} every non-source node has at most one entering arc. Summing
-\eqref{c:len} over the nodes of a directed cycle $Q$ gives $-g(\dout(Q))=\sum_{a\in Q}L_a>0$, impossible with
-$g\ge0$; the support of $x$ is thus a forest of arborescences rooted at sources. By induction from the leaves,
-\eqref{c:len}--\eqref{c:link} force $g_a$ and $p_a$ to be the length and the power of the subtree beyond $a$;
-on a head arc these are the feeder length and power, bounded by \eqref{c:link}, and \eqref{c:src} bounds the
-number of feeders and the source power. Conversely, orienting a feasible network away from its sources and
-setting $g,p$ to the subtree values satisfies every constraint.
+\begin{proof}
+Let $x$ be feasible. By \eqref{c:link}, $g_a=0$ if $x_a=0$ and $g_a\ge L_a>0$ if $x_a=1$, and by \eqref{c:in}
+every non-source node has at most one entering arc. A transshipment node $w$ with no entering arc has
+$g(\dout(w))=0$ by \eqref{c:len}, hence no leaving arc: every root of the support is a source. Summing
+\eqref{c:len} over the node set $S$ of a directed cycle $Q$ of the support gives
+$-g(\dout(S))=\sum_{a\in Q}L_a>0$, impossible with $g\ge0$. The support of $x$ is thus a forest of
+arborescences rooted at sources. By induction from the leaves, \eqref{c:len}--\eqref{c:link} force $g_a$ and
+$p_a$ to be the length and the power of the subtree beyond $a$; on a head arc these are the feeder length and
+power, bounded by \eqref{c:link}, and \eqref{c:src} bounds the number of feeders and the source power.
+Conversely, orienting a feasible network away from its sources and setting $g,p$ to the subtree values
+satisfies every constraint, \eqref{c:link} included since $U_a$ and $M^\pm_a$ bound these values in any
+feasible network.
 \end{proof}
 
 \PC has $3|A|$ variables, no feeder index and hence no feeder symmetry. It is close in spirit to single-commodity
-flow formulations of capacitated trees~\cite{Gouveia1995}, with two resource flows instead of one.
+flow formulations of capacitated trees~\cite{Gavish1982,Gouveia1995}, with two resource flows instead of one.
 
 \paragraph*{Exact reductions}
 Before building \PC: nodes farther than $\Lmax$ from every source are removed; transshipment nodes of degree~1

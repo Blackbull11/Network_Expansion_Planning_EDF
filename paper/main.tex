@@ -11,7 +11,8 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{graphicx,booktabs,multirow,xcolor,xspace,float}
-\xspaceaddexceptions{\%}
+\usepackage{tikz}
+\xspaceaddexceptions{\% \,}
 \usepackage[hidelinks]{hyperref}
 \usepackage{cite}
 \usepackage[capitalise,nameinlink]{cleveref}
@@ -27,7 +28,7 @@
 \floatname{algorithm}{Algorithm}
 \crefname{algorithm}{Algorithm}{Algorithms}
 \newcommand{\kw}[1]{\textbf{#1}}
-\newenvironment{algo}{\small\begin{tabbing}\hspace*{1.1em}\=\hspace*{1.1em}\=\hspace*{1.1em}\=\kill}{\end{tabbing}}
+\newenvironment{algo}{\small\begin{tabbing}\hspace*{1.1em}\=\hspace*{1.1em}\=\hspace*{1.1em}\=\hspace*{1.1em}\=\kill}{\end{tabbing}}
 
 \newcommand{\Vs}{V^{s}}
 \newcommand{\Vc}{V^{c}}
@@ -72,7 +73,7 @@
 \IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
 \bibliography{refs}
 
-\appendix
+\ifdefined\usingieee\appendices\else\appendix\fi
 \input{sections/08_appendix}
 
 \end{document}

@@ -8,7 +8,7 @@ length of the lines built.
 
 Expansion planning models in the power-systems literature describe this choice with many operating details:
 load levels, losses, reliability, investment stages and distributed generation. They are solved either by
-mixed-integer linear programming (MILP), with dedicated radiality constraints~\cite{MunozDelgado2015}, or by
+mixed-integer linear programming (MILP), with dedicated radiality constraints~\cite{Lavorato2012,MunozDelgado2015}, or by
 metaheuristics such as genetic algorithms~\cite{Bagheri2015}. Both are demonstrated on test systems of 24 to
 138 nodes. At the scale of a real planning area, with several thousand candidate nodes
 after reduction and several hundred prosumers, the combinatorial core of the problem becomes the bottleneck:
@@ -19,25 +19,39 @@ only feasible to serve from the neighbouring substation.
 
 This paper follows the simplified deterministic model proposed by EDF R\&D for this purpose: the electrical
 behaviour is summarised by feeder budgets (length, net power) and the objective is the total line length.
-The resulting problem is a capacitated rooted Steiner forest. It generalises the Steiner tree problem, solved
-to optimality by branch-and-cut on directed cut formulations~\cite{KochMartin1998}, and capacitated tree
-design problems such as the capacitated minimum spanning tree, for which compact flow formulations are
-classical~\cite{Gouveia1995}.
+The resulting problem is a capacitated rooted Steiner forest, close to three families of problems. With one
+source and no budget it is the Steiner tree problem, solved to optimality by branch-and-cut on directed cut
+formulations~\cite{KochMartin1998,Ljubic2006}, whose cuts we reuse. When every node is a prosumer and only the
+power is bounded, it is close to the capacitated minimum spanning tree problem (CMST), in which each subtree
+hanging from the root has a bounded demand: single-commodity flow formulations~\cite{Gavish1982,Gouveia1995}
+and branch-cut-and-price~\cite{Uchoa2008} are the classical exact methods. Finally, a feeder plays the role of
+a route in a vehicle routing problem, which suggests the cluster-first heuristics that we
+use~\cite{GillettMiller1974,ClarkeWright1964}. Our problem combines Steiner nodes, several roots, a limit on
+the number of subtrees per root and two budgets per subtree, length and net power, the latter of either sign;
+we did not find this combination studied as such.
 
 \paragraph*{Contributions}
 \begin{enumerate}
 \item A formal statement of the problem, aligned with the reference model, and a proof that deciding
-feasibility is strongly NP-complete (\cref{sec:problem}).
+feasibility is strongly NP-complete, even with one source and no length budget (\cref{sec:problem}).
 \item A compact arc formulation without feeder index, in which two downstream flows carry the length and the
-power of each subtree. It describes exactly the feasible networks, removes the $n!$ feeder symmetry of the
-reference model and proves optimality on instances three times larger (\cref{sec:models}).
-\item A study of lower bounds showing that directed cuts are decisive only when the \emph{back} side of each
-minimum cut is added, and that Lagrangian bounds by node cannot help, as predicted by
-Geoffrion's theorem~\cite{Geoffrion1974} (\cref{sec:bounds}).
-\item A complete solution method that returns, for every instance of the benchmark, an infeasibility proof, an
-optimal network, a feasible network with a certified gap, or at least a partial network without any violation (\cref{sec:algorithm}), and a
-computational study on \NbInst public instances, including the effect of service-area decomposition, negative
-results and an a posteriori check of the power--distance budget (\cref{sec:experiments}).
+power of each subtree. It describes exactly the feasible networks and has no feeder symmetry. With the same
+time limit it proves optimality on instances of up to \FormCompactLargest prosumers instead of
+\FormNaiveLargest, with a median proof time of \FormCompactTime\,s instead of \FormNaiveTime\,s
+(\cref{sec:models}).
+\item A study of lower bounds. Directed cuts only become decisive when the \emph{back} side of each minimum cut
+is added: on medium instances the root bound goes from \RootMLP\% of the optimum to \RootMFront\% with front
+cuts and to \RootMStrong\% with both sides. Lagrangian bounds by node cannot beat the linear relaxation, as
+predicted by Geoffrion's theorem~\cite{Geoffrion1974,BonnansGaubert2026}, and the stronger Lagrangian bound by
+feeder is too slow to compute (\cref{sec:bounds}).
+\item A screening argument based on the degree of the sources, which proves \NbInfNew instances of the main set
+infeasible without any optimisation (\cref{sec:screen}).
+\item A complete solution method in two phases, a short pass on every instance and then 30 more minutes with back
+cuts on the instances still open, whose output is always certified (\cref{sec:algorithm}), and a computational
+study on the \NbInst public instances: \OptS, \OptM and \OptL optimality proofs on small, medium and large
+instances, certified gaps elsewhere, negative results, the effect of service-area decomposition and an a
+posteriori check of two limits that the model leaves out, the power--distance budget and the power of each
+line (\cref{sec:experiments}).
 \end{enumerate}
 Code, instances and all raw results are available at
 \url{https://github.com/Blackbull11/Network_Expansion_Planning_EDF}.
